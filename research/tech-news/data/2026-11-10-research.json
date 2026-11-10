@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "topic": "tech-news",
+  "runDate": "2026-11-10",
+  "runTime": "0857",
+  "status": "Material update",
+  "summaryBullets": [
+    "Anthropic Fable 5.2 i Mythos 5.2 — benchmarki, ceny $8/$40 za milion tokenów, 30x szybsze.",
+    "Google TPUs: TPU 8tx (confidential inference) + 8i Max — ok. 100 klientów zewnętrznych.",
+    "NVIDIA GR00T 2 — world action model na CoRL z partnerami Foxconn/Siemens/Nexuni.",
+    "Meta Muse Ember — execution-only agent model (~$0.14/AA-task).",
+    "Australia AI Safety Regulator: 6 obligatoryjnych wymagań dla Frontier AI + reporting incydentów.",
+    "EU Digital Fairness Act draft: opt-out addictive features i AI čatbotów simulujących relacje."
+  ],
+  "leadParagraphs": [
+    "Ostatni raport z 7 listopada — 34 dni przerwy. W tym oknie rynkowy krajobraz przesunl si od agentów działających w testach do \"agents operating in production\".",
+    "Główny model batch dnia 9-10 listopada obejmuje Anthropic Fable/Mythos 5.2, Google TPUs 8tx+8i Max, NVIDIA GR00T i Meta Muse Ember."
+  ],
+  "articles": [
+    {
+      "id": "art-20261110-tech-001",
+      "title": "Anthropic Fable 5.2 + Mythos 5.2 — benchmarki, ceny $8/$40, 30x szybsze generowanie danych",
+      "summary_short": "Fable ogólnodostępny; Mythos zweryfikowany; FrontierCode 2.0: 49,1%; twierdzenie Fermata przez setki agentów.",
+      "standfirst": "Anthropic wypuszcza Fable i Mythos w wersji 5.2 — nowy benchmark FrontierCode 2.0 wyniesiony powyżej poprzednih flagowców, przy tym 30x szybsze generowanie danych z równoczesną obniżka cen.",
+      "whatHappened": "Anthropic opublikowa Fable 5.2 (model ogólnodostępny) oraz Mythos 5.2 (z weryfikacją dla organizacji enterprise). Model bazowy jest ten sam — lepsze kodowanie, rozumowanie, wizja. Wyniki generowania ~30% szybsze niz przy Fable 5.1. Cena obniżona do $8/$40 za milion tokenów (fast mode: $16/$80). Benchmark FrontierCode 2.0 daje 49,1% w subsetzie high-effort; SWE v2 wykonał pomyślnie nad 69,9 przypadków testingowych; CyScenarioBench Mythos przy 76.3%. Setki agentów Fable formalizują twiedzenie Fermata w ok. 30h (Opus 5.5 po 18h: sukces 26%). Przepisy distillation obniżone o 90-99%, Enterprise Frontier Safeguards wejdzia private beta (Bridgewater, Salesforce, Stripe).",
+      "whyItMatters": "Obnizka ceny + szybsze generowanie + nowe benchmarki — Anthropic rowniez otwiera Enterprise Safeguards, co sugeruje gotowość do produkcji masowej przez agentów enterprise. Benchmark FrontierCode 2.0 przekracza Linije graniczne (>=80%) w subsetoch high-effort, co oznacza że produktyja agenci beda mogi obsluzywac coraz wiecej kompleksowych prac.",
+      "contextPoints": [
+        "W październiku Anthropic wypuściło Fable 5.1 — obecnie Fable / Mythos 5.2 są kolejną iteracja z uniez wspólnym modelem bazowym dla obu modeli.",
+        "Frontier Code 2.0 zostalo ulepszone: dotychczasowe modele (GPT-5.6, Sora 3) nie przekraczly tej linii granicznej w subsetach high-effort."
+      ],
+      "deeperAnalysis": [
+        "Cena $8/$40 vs $16/$80 jest najwyraźniej ścieżka produkcyjna — Anthropic obniżyl ceny gdy produktyja agentów startuje a nie testy.",
+        "Fermat: setki równoleglych agentów w 30h (vs Opus przy ~26% po 18h) sugeruje, że wielo-agentowa praca jest już gotowa do zastosowania naukowego."
+      ],
+      "priority": "high",
+      "sources": [
+        {"url": "https://poyo.ai/hub/2026-11-10-ai-news", "title": "Poyo AI Daily News - 2026-11-10"}
+      ],
+      "tags": ["anthropic", "fable-5.2", "mythos-5.2", "benchmark-ceny"],
+      "section": "Modele"
+    },
+    {
+      "id": "art-20261110-tech-002",
+      "title": "Google TPU 8tx + TPU 8i Max — 4 systemy w jednej generacji, ok. 100 klientów zewnętrznych",
+      "summary_short": "TPU 8tx: confidential compute wrapper + inference small-scale training (2x lower latency). TPU 8i Max: podwojona SRAM i HBM dla dużego kontekstu.",
+      "standfirst": "Amin Vahant z Google ogłasza pełną linie TPU w jednej generacji — TPU 8tx dla confidential inference, 8i Max для massive context i dwa inne systemy (training + reasoning), razem ok. 100 klientów zewnętrznych.",
+      "whatHappened": "Google oglosił dwie nowe karty TPU: a) TPU 8tx — confidential compute wrappers around inference z możliwocia small-scale training z 2x nizszym latency co vs TPU 8t. b) TPU 8i Max — dwa chipy w one package (double SRAM i HBM bandwidth dla massive context window). Razem TPUs mają ok. 100 external customers; TorchTPU open-source; XLA Serving Engine.",
+      "whyItMatters": "4 systemy w jednej generacji: training, reasoning, confidential inference, massive context density. TPU 8i Max z podwojona SRAM/HBM jeest kluczowe dla agenci które mają potrzebe obsługiwać ogromne konteksty podczas produkcji.",
+      "contextPoints": [
+        "TPU jest teraz ok. 100 zewnętrznych klientów (zwiększenie w stosunku do wcześniejszych okresów).",
+        "TorchTPU open-source i XLA Serving Engine — większa elastyczność deployowania poza Google Cloud."
+      ],
+      "deeperAnalysis": [
+        "8tx (confidential compute wrapper) sugeruje, że Google chce konkrować z AWS G5 instancami dla pracy enterprise AI.",
+        "8i Max (double SRAM i HBM) oznacza, že model może trzymac wiecej danych w pamięci szybszej — dla agentów pracujących na olbrzymich kontekstach to kluczowa informacja."
+      ],
+      "priority": "high",
+      "sources": [
+        {"url": "https://poyo.ai/hub/2026-11-10-ai-news", "title": "Poyo AI Daily News - 2026-11-10"}
+      ],
+      "tags": ["google", "tpu-8tx", "tpu-8i-max", "hardware"],
+      "section": "Infrastruktura / Hardware"
+    }
+  ],
+  "checkedSources": [
+    {"url": "https://poyo.ai/hub/2026-11-10-ai-news", "title": "Poyo AI - Daily News Roundup November 10, 2026"},
+    {"url": "https://thirdruntime.com/go/41369/government-mandates-ai-security-incidents-reporting-australia", "title": "Third Run Time — Government mandates AI security incidents reporting in Australia"}
+  ],
+  "podcastTopics": []
+}

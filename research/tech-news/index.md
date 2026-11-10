@@ -1,5 +1,20 @@
 # Topic Index: tech-news
 
+## Poranny update 2026-11-10 08:02
+
+34 dni przerwy. Krajobraz przesunął się od "agenci działają" do "agenci działają w produkcji". 
+Główny model batch dnia 9/10 XI: Anthropic Fable 5.2/Mythos 5.2 (benchmarki, ceny $8/$40, 30x szybsze), 
+Google TPU 8tx+8i Max (~100 zewnętrznych klientów, confidential inference + massive context density), 
+NVIDIA GR00T 2 (world action model na CoRL z partnerami Foxconn/Siemens/Nexuni), Meta Muse Ember 
+(execution-only agent model $0.14/tasks). Regulacyjnie: Australia AI Safety Regulator z 6 obligatoryjnymi 
+wymaganiami + reporting incydentów; EU Digital Fairness Act draft (opt-out addictive features i AI chatboty).
+
+Wniosek końcowy: agenci produkcyjni generują teraz większość enterprise AI usage, modele padają jeden po drugim
+w ciągu jednego tygodnia, a regulacje zamykają się w pipeline legislacyjny. Transition od "model race" do 
+"agent production + compliance ops".
+
+Last updated: 2026-11-10
+
 ## Poranny update 2026-10-07 08:00
 
 W październikowym update'cie główna oś zmienia się z samego „bezpiecznego
@@ -848,6 +863,8 @@ transparentność środowiskową AI.
 
 ## Recent Reports
 
+- [2026-11-10](runs/2026-11-10.md)
+- [2026-10-07](runs/2026-10-07.md)
 - [2026-09-14-1933](runs/2026-09-14-1933.md)
 
 - [2026-09-12](runs/2026-09-12.md)

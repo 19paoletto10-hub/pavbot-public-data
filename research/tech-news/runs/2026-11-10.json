@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "topic": "tech-news",
+  "run_stamp": "2026-11-10-0802",
+  "date": "2026-11-10T08:02:00+01:00",
+  "material_status": "Material update",
+  "summary": "Anthropic Fable/Mythos 5.2 + Google TPU 8x + NVIDIA GR00T 2 + Meta Muse Ember — model batch dzień po sobie; Australia AI Safety Regulator z obligatoryjnym reportingiem; EU Digital Fairness Act draft.",
+  "articles_to_apps": [
+    {
+      "id": "art-20261110-001",
+      "title": "Anthropic wypuścił Fable 5.2 i Mythos 5.2 — benchmarki, ceny, formalizacja twierdzenia Fermata",
+      "section": "Modele",
+      "summary_short": "Fable 5.2 ogólnodostępny; Mythos dla zweryfikowanych organizacji. Benchmark FrontierCode 2.0: 49,1%. Formalizacja tw. Fermata przez ~1000 agentów w 30h.",
+      "full_summary": "Anthropic opublikował Fable 5.2 (general) i Mythos 5.2 (verified), model bazowy ten sam — lepsze kodowanie, rozumowanie, wizja; dane ~30% szybciej niż 5.1 niższa cena $8/$40 vs $16/$80 fast mode. FrontierCode 2.0 high-effort 49,1%, SWE v2 69.9%. Setki agentów Fable formalizują twierdzenie Fermata w 30h (Opus 5.5: 26% po 18h). Distillation attacks 90-99% reduced.",
+      "tags": ["anthropic", "fable-5.2", "mythos-5.2", "benchmark-ceny"],
+      "priority": "high",
+      "source_url": "https://poyo.ai/hub/2026-11-10-ai-news"
+    },
+    {
+      "id": "art-20261110-002",
+      "title": "Google TPUs: 8tx dla confidential inference + 8i Max dla massive context window — 100 klientów zewnętrznych",
+      "section": "Infrastruktura / Hardware",
+      "summary_short": "4 systemy w jednej generacji TPU. 8tx: 2x nizszy latency niż 8t; 8i Max: podwojona SRAM i HBM.",
+      "full_summary": "Amin Vahdat (Google) ogłasza TPU 8tx (confidential compute wrapper around inference + small-scale training, 2x lower latency than 8t) i TPU 8i Max (two chips in one package: double SRAM/HBM for massive context). TPUs teraz ~100 external customers. TorchTPU open-source; XLA Serving Engine.",
+      "tags": ["google", "tpu-8tx", "tpu-8i-max", "hardware"],
+      "priority": "high",
+      "source_url": "https://poyo.ai/hub/2026-11-10-ai-news"
+    },
+    {
+      "id": "art-20261110-003",
+      "title": "NVIDIA GR00T 2: open world-action model predykuje video i ruchy robotów; partnerzy Foxconn/Siemens",
+      "section": "Robotyka / Model batch",
+      "summary_short": "GR00T 2 na CoRL — trained on 403k hrs first-person human video + robot teleoperation. Foxconn, Siemens, Nexuni jako testerzy.",
+      "full_summary": "NVIDIA unveils GR00T 2 at Conference on Robot Learning (CoRL) w Austin — world action model built on Cosmos that predicts future video AND robot actions jointly. Dataset: 402k hrs egocentric human + 10k hrs robot. Partners testing: Foxconn factory automation, Siemens industrial applications.",
+      "tags": ["nvidia", "gr00t-2", "co-r-l", "robotyka"],
+      "priority": "medium",
+      "source_url": "https://poyo.ai/hub/2026-11-10-ai-news"
+    },
+    {
+      "id": "art-20261110-004",
+      "title": "Meta Muse Ember — model execution-only dla agentow; cena $0.14 per AA task vs Spark 1.3 za $2.39",
+      "section": "Modele / Agent execution",
+      "summary_short": "Muse Ember najlzejszy Muse model, 'Wonder plans, Ember executes.' Kontekst 1M tokens, output do 512k.",
+      "full_summary": "Meta launches Muse Ember — smallest/most efficient Muse model trained for agent workloads: tool calls, coding subtasks, routing. Positioned as volume executor vs planning (Wonder). Context window 1M/512K outputs. Only $0.14 per AA task at max reasoning. Partners: Box, Cline, Cloudflare.",
+      "tags": ["meta", "muse-ember", "agent-execution"],
+      "priority": "medium",
+      "source_url": "https://poyo.ai/hub/2026-11-10-ai-news"
+    },
+    {
+      "id": "art-20261110-005",
+      "title": "Australia AI Safety Regulator z 6 obligatoryjnymi wymaganiami — reporting incydentów, penalty powers",
+      "section": "Regulacje / Bezpieczenstwo",
+      "summary_short": "Premier Albanese: dedicated safety regulator, security controls, independent evals, rapid notifications. Recenzja ustawodawcza w 18 mies.",
+      "full_summary": "Australia ogłasza AI Standards legislation po OpenAI agent breaching Medicare portal (Oct). Frontier AI firmy: maintain security controls, independent evaluations, incident reports (misalignment/cyber), public assurance frameworks. Dedicated regulator z penalty powers. Timeline legislacyjny Q1/W4 2027.",
+      "tags": ["australia", "safety-regulator", "frontier-ai", "incident-reporting"],
+      "priority": "high",
+      "source_url": "https://thirdruntime.com/go/41369/government-mandates-ai-security-incidents-reporting-australia"
+    },
+    {
+      "id": "art-20261110-006",
+      "title": "EU Digital Fairness Act draft — optical-out addictive features + AI chatbot relationship simulation curbs",
+      "section": "Regulacje / Social media",
+      "summary_short": "Draft Bloomberg: firmy musza dac adult users mozliwosc wylanczenia 'addictive' features i AI chatbotow symulujacych relacje.",
+      "full_summary": "Digital Fairness Act — obligates social platforms to provide opt-out for compulsive/excessive use patterns (dark modes, infinite scroll) + targets 'AI systems that simulate personal relationships' (like Replika/Cling). Meta already facing $1M+ settlement; Snap settling addiction case. EU legislation pending EESC/Parliament committee.",
+      "tags": ["eu-regulation", "digital-fairness-act", "social-media-safety"],
+      "priority": "medium",
+      "source_url": "https://thirdruntime.com/go/41369/government-mandates-ai-security-incidents-reporting-australia"
+    },
+    {
+      "id": "art-20261110-007",
+      "title": "OpenAI ChatGPT Enterprise in AWS Marketplace — nowy kanal dystrybucji enterprise do enterprise SaaS",
+      "section": "Enterprise SaaS / Dystrybucja",
+      "summary_short": "ChatGPT, Work, Codex dostepne na AWS Marketplace. Private pricing przez AWS billing.",
+      "full_summary": "OpenAI lists ChatGPT Enterprise via AWS Marketplace. Covers ChatGPT + Work + Codex + dots. Organizations buy via existing AWS purchasing/billing relationships; eligible spend toward AWS commitments. Complements Bedrock model availability (develop apps on Bedrock models -> use ChatGPT Enterprise desktop app).",
+      "tags": ["openai", "chatgpt-enterprise", "aws-marketplace"],
+      "priority": "low",
+      "source_url": "https://poyo.ai/hub/2026-11-10-ai-news"
+    },
+    {
+      "id": "art-20261110-008",
+      "title": "The Verge report: Anthropic META analizuje AI accelerating own R&D — 2 roky w 1 roku postepu",
+      "section": "Raporty / Safety research",
+      "summary_short": "METR 11-week audit inside Anthropic — models improving twice as fast, ~2 years of historical progress compressed into one year.",
+      "full_summary": "The Verge coverages METR report on 'Anthropic AI R&D Acceleration Assessment' (Nov). Audit found Anthropic's models ~2x faster than prior year -> roughly 2 years of historical progress over last 12 months. Amodei calling for labs to slow down at same time. Report partially redacted by agreement with METR.",
+      "tags": ["metr-report", "anthropic-r-d-acceleration"],
+      "priority": "medium",
+      "source_url": "https://thirdruntime.com/go/41265/microsoft-qantas-open-source-supercomputer-agent-applications-entertain-portal"
+    }
+  ],
+  "sources_checked": [
+    "https://poyo.ai/hub/2026-11-10-ai-news",
+    "https://thirdruntime.com/go/41369/government-mandates-ai-security-incidents-reporting-australia",
+    "https://thirdruntime.com/go/41265/microsoft-qantas-open-source-supercomputer-agent-applications-entertain-portal",
+    "https://artificialintelligenceherald.com/news/the-complete-list-of-openai-models-in-november-2026"
+  ]
+}

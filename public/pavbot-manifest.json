@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-10-24T20:12:13.958489+00:00",
+  "generatedAt": "2026-11-10T08:21:04.421858+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -137,6 +137,36 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "research/tech-news/runs/2026-11-10.md",
+      "type": "run",
+      "topic": "tech-news",
+      "title": "Daily Research Report — tech-news",
+      "path": "research/tech-news/runs/2026-11-10.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/runs/2026-11-10.md",
+      "sizeBytes": 5219,
+      "date": "2026-11-10"
+    },
+    {
+      "id": "research/tech-news/data/2026-11-10-research.json",
+      "type": "researchData",
+      "topic": "tech-news",
+      "title": "Research data",
+      "path": "research/tech-news/data/2026-11-10-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/data/2026-11-10-research.json",
+      "sizeBytes": 6092,
+      "date": "2026-11-10"
+    },
+    {
+      "id": "research/tech-news/pdfs/2026-11-10-tech-news.pdf",
+      "type": "pdf",
+      "topic": "tech-news",
+      "title": "2026-11-10-tech-news.pdf",
+      "path": "research/tech-news/pdfs/2026-11-10-tech-news.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/pdfs/2026-11-10-tech-news.pdf",
+      "sizeBytes": 70541,
+      "date": "2026-11-10"
+    },
     {
       "id": "research/puls-dnia-news/runs/2026-10-24-2100.md",
       "type": "run",
@@ -34470,7 +34500,7 @@
       "title": "Topic Index: tech-news",
       "path": "research/tech-news/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/index.md",
-      "sizeBytes": 99744
+      "sizeBytes": 100774
     },
     {
       "id": "research/tech-news/backlog.md",
@@ -34479,7 +34509,7 @@
       "title": "Topic Backlog: tech-news",
       "path": "research/tech-news/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/backlog.md",
-      "sizeBytes": 104803
+      "sizeBytes": 105280
     },
     {
       "id": "research/reddit-radar/index.md",

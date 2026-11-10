@@ -1,5 +1,12 @@
 # Topic Backlog: tech-news
 
+## Added 2026-11-10
+
+- [ ] Śledzić IPO Anthropic — live stream z Amodei i Jamie Dimon, oczekiwana wycena ~70 mld USD (Q4 2026).
+- [ ] Watch AI Safety Regulator Australia: 6 obowiązkowych wymagań dla Frontier AI + dedicated regulator.
+- [ ] EU Digital Fairness Act draft — obligacja opt-out addictive features i AI čatbotów generujących relacje.
+- [ ] Śledzić produkcję agentów enterprise — Menlo analytics: ~80% AI usage przez agent execution (nie chatboty).
+
 ## Added 2026-09-20
 
 - [ ] Verify Plugin4Shell remediation versions and official advisories for Codex, Claude Code, Copilot and Gemini CLI.
