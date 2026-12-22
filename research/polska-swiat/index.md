@@ -1,6 +1,13 @@
 # Topic Index: polska-swiat
+Last updated: 2026-11-10
 
-Last updated: 2026-10-23
+## Update 2026-11-10
+
+Abu Dhabi Talks (10–11 XI) — trilateralna sesja USA-Rosja-Ukraina z przedstawicielami obu stron; Kreml "pewną elastyczność" w sprawie Donbasu; Europa przygotowywuje niezależny traktat pokojowy. Front: ap upadku Siewierodoniecka, Rosja koncentruje się na Kramatorsku (56 ofiar); Ukraina ataki dronowe na rafinerie w Petersburgu. Sejm nr 68: przyjęto ustaw o podatku dochodowym, Karcie Nauczyciela i uniwersytetach; odwołano nową skalę podatkową dla wyższych zarobków. Sikorski: Ukraina "ma przewagę" + planowane wsparcie finansowe (8 mln zł na generatory). Polska buduje bazę logistyczną w Rzeszowie jako hub dla sił europejskich na Ukrainie.
+
+Raport: [2026-11-10](runs/2026-11-10.md)
+JSON: [2026-11-10](data/2026-11-10-research.json)
+PDF: [2026-11-10](pdfs/2026-11-10-polska-swiat.pdf)
 
 ## Update 2026-10-23
 

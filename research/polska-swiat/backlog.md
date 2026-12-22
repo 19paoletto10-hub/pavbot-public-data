@@ -1,5 +1,13 @@
 # Topic Backlog: polska-swiat
 
+## 2026-11-10 follow-up
+
+| Priority | Item | Reason | Next Step | Status |
+| --- | --- | --- | --- | --- |
+| High | Track Abu Dhabi trilateral talks format consolidation | First substantive USA-Russia-Ukraine round since early 2026; Russia shows "flexibility" on Donbas, EU prepares a parallel independent peace treaty | Check White House, Kremlin and Downing Street readouts for confirmed participants, agenda, ceasefire conditions; verify if NATO-Russia Council reconvenes | Open |
+| High | Monitor Kramatorsk frontline after Siverske fall | Russian offensive concentrates in Donbas (56 casualties); Siverske's loss opens a ~40 km advance path | Compare daily casualty reports from Institute for the Study of War and Ukrainian General Staff; watch for counteroffensive announcements | Open |
+| High | Track EU "independent peace treaty" with Kyiv format | European leaders signal an EU+Ukraine track separate from US-Russia dealmaking pressure on Ukraine | Check French Government statement, German foreign ministry, and EU Council meeting agenda for publication of a draft or roadmap | Open |
+
 ## 2026-10-23 follow-up
 
 | Priority | Item | Reason | Next Step | Status |
