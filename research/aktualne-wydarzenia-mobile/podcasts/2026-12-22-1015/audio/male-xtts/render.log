@@ -8,11 +8,11 @@
   return torch.load(f, map_location=map_location, **kwargs)
  > Using model: xtts
  > Text splitted to sentences.
-['Dzień dobry.', 'To poranny, źródłowany brief Pavbota o najważniejszych wydarzeniach w Polsce i na świecie.', 'Zaczynamy od spraw praktycznych.', 'Rządowe Centrum Bezpieczeństwa wskazuje na suszę hydrologiczną w całym kraju.', 'W bieżących komunikatach RCB pojawiają się także silny wiatr, neutralizacja niewybuchu oraz akcje szczepienia lisów.', 'Stopnie alarmowe CHARLIE, BRAVO-CRP i BRAVO są przedłużone do trzydziestego listopada.', 'To nie potwierdza nowego ataku na Polskę, ale uzasadnia śledzenie lokalnych komunikatów służb.', 'Według Associated Press Władimir Putin zadeklarował gotowość do trójstronnych rozmów z Donaldem Trumpem i Wołodymyrem Zełenskim w przyszłym miesiącu.', 'Zełenski mówił o potrzebie dalszej dyplomacji.', 'Ważne zastrzeżenie: sama deklaracja nie jest jeszcze rozejmem ani porozumieniem pokojowym.', 'Publicznie nie ma pełnego tekstu uzgodnień, który pozwalałby ocenić ich zakres.', 'Irańska telewizja państwowa informowała o atakach na siedem tankowców w rejonie cieśniny Ormuz.', 'Associated Press nie potwierdziła tych informacji niezależnie, dlatego przedstawiamy je jako twierdzenie strony konfliktu.', 'Rada Unii Europejskiej podkreśla potrzebę deeskalacji i ochrony swobody żeglugi w rejonie Ormuzu oraz Bab al-Mandab.', 'Dla gospodarki oznacza to ryzyko zakłóceń transportu i presji na ceny energii — ale nie przesądzajmy skutków na podstawie niepełnych danych.', 'Associated Press opisała kandydaturę dyplomatki Zjednoczonych Emiratów Arabskich na stanowisko sekretarza generalnego ONZ.', 'Wobec kandydatury pojawiają się pytania o możliwy konflikt interesów związany ze stanowiskiem ZEA wobec wojny w Sudanie.', 'To element politycznej oceny kandydatury, a nie prawomocne ustalenie odpowiedzialności.', 'Najważniejsze na dziś: lokalne komunikaty bezpieczeństwa w Polsce, ostrożność wobec deklaracji o rozmowach w sprawie Ukrainy oraz świadomość, że informacje z Ormuzu są częściowo niepotwierdzone.', 'To był poranny brief Pavbota.', 'Do usłyszenia.']
+['Dzień dobry.', 'To poranny, krótki przegląd najważniejszych wydarzeń.', 'Na początek Ukraina.', 'Kanał rozmów między Rosją, Ukrainą i Stanami Zjednoczonymi pozostaje otwarty, ale wojna nie zrobiła sobie przerwy na kawę.', 'Associated Press podała, że ruch kolejowy na moście Kerczeńskim wznowiono po ukraińskich uderzeniach.', 'Rzecznik Kremla mówi jednocześnie o gotowości do dalszych rozmów po Nowym Roku.', 'To ważne rozróżnienie: rozmowy trwają, lecz nie są jeszcze dowodem na deeskalację.', 'Drugi wątek dotyczy Morza Czarnego.', 'Według Reutersa, w Rumunii rozmieszczono sojuszniczy sprzęt antydronowy po serii śmiertelnych incydentów dotyczących statków handlowych.', 'Dla NATO oznacza to praktyczną ochronę wschodniej flanki i żeglugi, a nie tylko deklaracje na papierze.', 'Na Bliskim Wschodzie Donald Trump ma spotkać się z premierem Izraela Gadim Eisenkotem.', 'Associated Press informuje, że rozmowa obejmie Iran, Gazę, Syrię i Liban.', 'Izraelski minister obrony ostrzega, że jego państwo może użyć siły, jeśli Hamas nie zostanie rozbrojony.', 'Na tym etapie mówimy o zapowiedziach i stanowiskach, nie o zawartym porozumieniu.', 'W Azji Wschodniej Kim Dzong Un zapowiedział dalszą rozbudowę północnokoreańskich sił nuklearnych w planach na 2027 rok.', 'To przede wszystkim sygnał strategiczny i negocjacyjny, ale podnosi napięcie wokół ewentualnych rozmów z Waszyngtonem.', 'W Polsce poranny obraz jest przede wszystkim monitoringowy.', 'Polskie media relacjonują ocenę, że cyberataki i próby dywersji mogły być ze sobą powiązane.', 'W tym raporcie traktujemy to jako sygnał do sprawdzenia, a nie jako potwierdzoną atrybucję.', 'Media podają też maksymalne ceny paliw na dziś: pięć złotych i dziewięćdziesiąt trzy grosze za litr benzyny dziewięćdziesiąt pięć oraz sześć złotych i dziewięćdziesiąt trzy grosze za litr oleju napędowego.', 'Na koniec technologia.', 'Associated Press opisała kradzież chipów Nvidia o wartości około dwustu milionów dolarów oraz wzrost kradzieży sprzętu centrów danych.', 'To przypomnienie, że bezpieczeństwo sztucznej inteligencji nie kończy się na kodzie.', 'Obejmuje też magazyn, ciężarówkę i człowieka, który ma pilnować ciężarówki.', 'Czasem najbardziej zaawansowany system bezpieczeństwa zaczyna się od bardzo przyziemnego pytania: kto ma kluczyki?', 'To był poranny brief.', 'W kolejnych wydaniach warto sprawdzić, czy rozmowy ukraińskie dostaną konkretny harmonogram, czy ochrona Morza Czarnego zostanie rozszerzona oraz czy polskie służby opublikują techniczne informacje o cyberincydentach.', 'Do usłyszenia.']
 Traceback (most recent call last):
-  File "/Users/promaczek/.config/superpowers/worktrees/CODEX-Pavbot/mobile-news-automation/.agents/scripts/podcast/render_xtts.py", line 105, in <module>
+  File "/Users/promaczek/iCloud Drive (Archive)/Documents/CODEX-Pavbot/.agents/scripts/podcast/render_xtts.py", line 105, in <module>
     main()
-  File "/Users/promaczek/.config/superpowers/worktrees/CODEX-Pavbot/mobile-news-automation/.agents/scripts/podcast/render_xtts.py", line 96, in main
+  File "/Users/promaczek/iCloud Drive (Archive)/Documents/CODEX-Pavbot/.agents/scripts/podcast/render_xtts.py", line 96, in main
     tts.tts_to_file(**kwargs)
   File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/TTS/api.py", line 334, in tts_to_file
     wav = self.tts(
@@ -68,18 +68,18 @@ Traceback (most recent call last):
   File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
     return forward_call(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 390, in forward
-    attn_outputs = self.attn(
-                   ^^^^^^^^^^
+  File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 427, in forward
+    feed_forward_hidden_states = self.mlp(hidden_states)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^
   File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
     return forward_call(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 312, in forward
-    query, key, value = self.c_attn(hidden_states).split(self.split_size, dim=2)
-                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/transformers/models/gpt2/modeling_gpt2.py", line 356, in forward
+    hidden_states = self.c_proj(hidden_states)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
   File "/Users/promaczek/.cache/pavbot/venvs/xtts/lib/python3.11/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
     return self._call_impl(*args, **kwargs)
            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

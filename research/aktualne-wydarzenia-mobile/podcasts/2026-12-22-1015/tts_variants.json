@@ -1,0 +1,18 @@
+{
+  "runStamp": "2026-12-22-1015",
+  "status": "partial",
+  "variants": [
+    {
+      "id": "female-piper",
+      "status": "ok",
+      "output_file": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/podcast.mp3",
+      "duration_seconds": 150.875238,
+      "engine": "piper"
+    },
+    {
+      "id": "male-xtts",
+      "status": "failed",
+      "error": "controlled interruption during unattended render; no valid MP3 produced"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-22T08:40:26.840281+00:00",
+  "generatedAt": "2026-12-22T09:20:17.300720+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -274,6 +274,127 @@
       "date": "2026-12-22"
     },
     {
+      "id": "research/aktualne-wydarzenia-mobile/runs/2026-12-22-1015.md",
+      "type": "run",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "Poranny brief — 22 grudnia 2026, 10:15 CEST",
+      "path": "research/aktualne-wydarzenia-mobile/runs/2026-12-22-1015.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/runs/2026-12-22-1015.md",
+      "sizeBytes": 11590,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/tts_variants.json",
+      "type": "podcastTtsVariants",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "TTS variants metadata",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/tts_variants.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/tts_variants.json",
+      "sizeBytes": 473,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/sources.md",
+      "type": "podcastSources",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "sources.md",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/sources.md",
+      "sizeBytes": 1100,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/script.md",
+      "type": "podcastScript",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "Podcast: Aktualne wydarzenia — 22 grudnia 2026",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/script.md",
+      "sizeBytes": 2669,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/render.json",
+      "type": "podcastRender",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "render.json",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/render.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/render.json",
+      "sizeBytes": 624,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/draft.md",
+      "type": "podcastDraft",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "Draft podcastu — 22 grudnia 2026",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/draft.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/draft.md",
+      "sizeBytes": 373,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/podcast.mp3",
+      "type": "podcastAudioVariant",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "Podcast audio - female piper",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/female-piper/podcast.mp3",
+      "sizeBytes": 1200056,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/male-xtts/render.log",
+      "type": "podcastArtifact",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "render.log",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/male-xtts/render.log",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-12-22-1015/audio/male-xtts/render.log",
+      "sizeBytes": 9832,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/pdfs/2026-12-22-1015-newspaper.pdf",
+      "type": "pdf",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "2026-12-22-1015-newspaper.pdf",
+      "path": "research/aktualne-wydarzenia-mobile/pdfs/2026-12-22-1015-newspaper.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/2026-12-22-1015-newspaper.pdf",
+      "sizeBytes": 80558,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/pdfs/2026-12-22-1015-mobile-brief.pdf",
+      "type": "pdf",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "2026-12-22-1015-mobile-brief.pdf",
+      "path": "research/aktualne-wydarzenia-mobile/pdfs/2026-12-22-1015-mobile-brief.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/2026-12-22-1015-mobile-brief.pdf",
+      "sizeBytes": 70042,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
+      "id": "research/aktualne-wydarzenia-mobile/data/2026-12-22-1015-mobile-news.json",
+      "type": "mobileNewsData",
+      "topic": "aktualne-wydarzenia-mobile",
+      "title": "Mobile news data",
+      "path": "research/aktualne-wydarzenia-mobile/data/2026-12-22-1015-mobile-news.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/data/2026-12-22-1015-mobile-news.json",
+      "sizeBytes": 16301,
+      "date": "2026-12-22",
+      "time": "10:15"
+    },
+    {
       "id": "research/tech-news/runs/2026-11-10.md",
       "type": "run",
       "topic": "tech-news",
@@ -519,106 +640,6 @@
       "path": "research/polska-swiat/podcasts/2026-10-24/podcast.mp3",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-10-24/podcast.mp3",
       "sizeBytes": 3346264,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/runs/2026-10-24.md",
-      "type": "run",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Poranny brief — 24 października 2026",
-      "path": "research/aktualne-wydarzenia-mobile/runs/2026-10-24.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/runs/2026-10-24.md",
-      "sizeBytes": 5020,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/tts_variants.json",
-      "type": "podcastTtsVariants",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "TTS variants metadata",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/tts_variants.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/tts_variants.json",
-      "sizeBytes": 528,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/sources.md",
-      "type": "podcastSources",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "sources.md",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/sources.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/sources.md",
-      "sizeBytes": 1178,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/script.md",
-      "type": "podcastScript",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Aktualne wydarzenia — 24 października 2026",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/script.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/script.md",
-      "sizeBytes": 2192,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/render.json",
-      "type": "podcastRender",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "render.json",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/render.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/render.json",
-      "sizeBytes": 704,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/draft.md",
-      "type": "podcastDraft",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Draft podcastu — 24 października 2026",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/draft.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/draft.md",
-      "sizeBytes": 1369,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/podcast.mp3",
-      "type": "podcastAudioVariant",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Podcast audio - female piper",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/podcast.mp3",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/podcast.mp3",
-      "sizeBytes": 901758,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/male-xtts/render.log",
-      "type": "podcastArtifact",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "render.log",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/male-xtts/render.log",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/male-xtts/render.log",
-      "sizeBytes": 9244,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/render.log",
-      "type": "podcastArtifact",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "render.log",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/render.log",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-24/audio/female-piper/render.log",
-      "sizeBytes": 124,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/pdfs/2026-10-24-mobile-brief.pdf",
-      "type": "pdf",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "2026-10-24-mobile-brief.pdf",
-      "path": "research/aktualne-wydarzenia-mobile/pdfs/2026-10-24-mobile-brief.pdf",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/2026-10-24-mobile-brief.pdf",
-      "sizeBytes": 73045,
       "date": "2026-10-24"
     },
     {
@@ -4102,138 +4123,6 @@
       "sizeBytes": 2971,
       "date": "2026-10-08",
       "time": "17:40"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/runs/2026-10-08-1934.md",
-      "type": "run",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Aktualne wydarzenia — 8 października 2026, 19:34 CEST",
-      "path": "research/aktualne-wydarzenia-mobile/runs/2026-10-08-1934.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/runs/2026-10-08-1934.md",
-      "sizeBytes": 10652,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/tts_variants.json",
-      "type": "podcastTtsVariants",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "TTS variants metadata",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/tts_variants.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/tts_variants.json",
-      "sizeBytes": 512,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/sources.md",
-      "type": "podcastSources",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "sources.md",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/sources.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/sources.md",
-      "sizeBytes": 926,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/script.md",
-      "type": "podcastScript",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Aktualne wydarzenia — 8 października 2026",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/script.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/script.md",
-      "sizeBytes": 2217,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/male-xtts/render.json",
-      "type": "podcastRender",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "render.json",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/male-xtts/render.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/male-xtts/render.json",
-      "sizeBytes": 281,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/render.json",
-      "type": "podcastRender",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "render.json",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/render.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/render.json",
-      "sizeBytes": 380,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/draft.md",
-      "type": "podcastDraft",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Wieczorny brief — 8 października 2026",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/draft.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/draft.md",
-      "sizeBytes": 351,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/podcast.mp3",
-      "type": "podcastAudioVariant",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Podcast audio - female piper",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/podcast.mp3",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/podcast.mp3",
-      "sizeBytes": 988523,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/render.log",
-      "type": "podcastArtifact",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "render.log",
-      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/render.log",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/podcasts/2026-10-08-1934/audio/female-piper/render.log",
-      "sizeBytes": 0,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/pdfs/2026-10-08-1934-newspaper.pdf",
-      "type": "pdf",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "2026-10-08-1934-newspaper.pdf",
-      "path": "research/aktualne-wydarzenia-mobile/pdfs/2026-10-08-1934-newspaper.pdf",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/2026-10-08-1934-newspaper.pdf",
-      "sizeBytes": 80987,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/pdfs/2026-10-08-1934-mobile-brief.pdf",
-      "type": "pdf",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "2026-10-08-1934-mobile-brief.pdf",
-      "path": "research/aktualne-wydarzenia-mobile/pdfs/2026-10-08-1934-mobile-brief.pdf",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/2026-10-08-1934-mobile-brief.pdf",
-      "sizeBytes": 70634,
-      "date": "2026-10-08",
-      "time": "19:34"
-    },
-    {
-      "id": "research/aktualne-wydarzenia-mobile/data/2026-10-08-1934-mobile-news.json",
-      "type": "mobileNewsData",
-      "topic": "aktualne-wydarzenia-mobile",
-      "title": "Mobile news data",
-      "path": "research/aktualne-wydarzenia-mobile/data/2026-10-08-1934-mobile-news.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/data/2026-10-08-1934-mobile-news.json",
-      "sizeBytes": 17384,
-      "date": "2026-10-08",
-      "time": "19:34"
     },
     {
       "id": "research/tech-news/runs/2026-10-07.md",
