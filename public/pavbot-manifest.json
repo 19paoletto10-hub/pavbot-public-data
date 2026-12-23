@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-23T05:05:47.258408+00:00",
+  "generatedAt": "2026-12-23T08:03:51.742455+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -138,6 +138,17 @@
   ],
   "artifacts": [
     {
+      "id": "research/puls-dnia-news/runs/2026-12-23-0901.md",
+      "type": "run",
+      "topic": "puls-dnia-news",
+      "title": "Puls Dnia — 23 grudnia 2026, 09:01 CET",
+      "path": "research/puls-dnia-news/runs/2026-12-23-0901.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/runs/2026-12-23-0901.md",
+      "sizeBytes": 1838,
+      "date": "2026-12-23",
+      "time": "09:01"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-12-23-0605.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -147,6 +158,18 @@
       "sizeBytes": 1977,
       "date": "2026-12-23",
       "time": "06:05"
+    },
+    {
+      "id": "research/puls-dnia-news/data/2026-12-23-0901-pulse-news.json",
+      "type": "pulseNewsData",
+      "topic": "puls-dnia-news",
+      "title": "Pulse news data",
+      "path": "research/puls-dnia-news/data/2026-12-23-0901-pulse-news.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/data/2026-12-23-0901-pulse-news.json",
+      "sizeBytes": 19264,
+      "date": "2026-12-23",
+      "time": "09:01",
+      "itemCount": 14
     },
     {
       "id": "research/puls-dnia-news/data/2026-12-23-0605-pulse-news.json",
