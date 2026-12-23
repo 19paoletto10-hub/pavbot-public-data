@@ -1,0 +1,15 @@
+{
+  "variants": [
+    {
+      "id": "female-piper",
+      "status": "ok",
+      "output_file": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-23-1933/audio/female-piper/podcast.mp3"
+    },
+    {
+      "id": "male-xtts",
+      "status": "failed",
+      "output_file": null,
+      "error": "CPU-only inference did not complete in the unattended run; no MP3 was created."
+    }
+  ]
+}

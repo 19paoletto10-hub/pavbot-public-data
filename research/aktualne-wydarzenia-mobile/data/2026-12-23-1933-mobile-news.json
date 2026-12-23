@@ -1,0 +1,318 @@
+{
+  "schemaVersion": 1,
+  "topic": "aktualne-wydarzenia-mobile",
+  "runDate": "2026-12-23",
+  "runTime": "19:33",
+  "status": "Material update",
+  "headline": "Najważniejszą zmianą jest rosyjska, wielogodzinna fala rakietowo-dronowa na Ukrainę tuż przed zapowiedzianym świątecznym zawieszeniem broni. AP podała 17 zabitych, Reuters co najmniej 19; oba źródła opisują ofiary, szkody w infrastrukturze energetycznej i zakłócenia dostaw. Finlandia poinformowała o zestrzeleniu obiektu, który mógł być dronem albo pociskiem, po wejściu w jej przestrzeń powietrzną. W Polsce MON podpisało umowę na wielofunkcyjne radary kierowania ogniem Sajna, a RCB nadal wskazuje lokalne ryzyka hydrologiczne i suszę.",
+  "leadParagraphs": [
+    "Najważniejszą zmianą jest rosyjska, wielogodzinna fala rakietowo-dronowa na Ukrainę tuż przed zapowiedzianym świątecznym zawieszeniem broni. AP podała 17 zabitych, Reuters co najmniej 19; oba źródła opisują ofiary, szkody w infrastrukturze energetycznej i zakłócenia dostaw. Finlandia poinformowała o zestrzeleniu obiektu, który mógł być dronem albo pociskiem, po wejściu w jej przestrzeń powietrzną. W Polsce MON podpisało umowę na wielofunkcyjne radary kierowania ogniem Sajna, a RCB nadal wskazuje lokalne ryzyka hydrologiczne i suszę."
+  ],
+  "checkedSources": [
+    {
+      "title": "AP",
+      "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+    },
+    {
+      "title": "Reuters",
+      "url": "https://www.reuters.com/"
+    },
+    {
+      "title": "MON",
+      "url": "https://www.gov.pl/web/obrona-narodowa/aktualnosci5?sub=4"
+    },
+    {
+      "title": "RCB",
+      "url": "https://www.gov.pl/web/rcb/raport-dobowy3"
+    }
+  ],
+  "sections": [
+    {
+      "id": "ogolne",
+      "title": "Ogólne",
+      "summary": "Wieczorny obraz dnia zdominowały wojna, odporność infrastruktury i bezpieczeństwo wschodniej flanki.",
+      "articles": [
+        {
+          "id": "ogolne-1-atak-przed-swiateczna-przerwa",
+          "section": "Ogólne",
+          "title": "Atak przed świąteczną przerwą",
+          "lead": "Rosja uderzyła w Ukrainę tuż przed zapowiedzianym zawieszeniem broni.",
+          "facts": [
+            "AP podała 17 zabitych, Reuters co najmniej 19. AP Reuters",
+            "Uderzenia dotknęły infrastrukturę energetyczną i komunalną. Reuters"
+          ],
+          "analysis": "To test wiarygodności zapowiedzianej przerwy.",
+          "whyItMatters": "Skutki humanitarne i energetyczne mogą trwać dłużej niż sama operacja.",
+          "sources": [
+            {
+              "title": "AP",
+              "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+            },
+            {
+              "title": "Reuters",
+              "url": "https://new.streetinsider.com/Reuters/Russia%2Blaunches%2Bheavy%2Bmissile%2Battack%2Bon%2BUkraine%2Bhours%2Bbefore%2BChristmas%2Bceasefire/27508690.html"
+            }
+          ],
+          "tags": [
+            "Ogólne"
+          ],
+          "ttsText": "Rosja uderzyła w Ukrainę tuż przed zapowiedzianym zawieszeniem broni. AP podała 17 zabitych, Reuters co najmniej 19. AP Reuters Uderzenia dotknęły infrastrukturę energetyczną i komunalną. Reuters To test wiarygodności zapowiedzianej przerwy. Skutki humanitarne i energetyczne mogą trwać dłużej niż sama operacja.",
+          "priority": "High"
+        },
+        {
+          "id": "ogolne-2-wschodnia-flanka-pod-obserwacja",
+          "section": "Ogólne",
+          "title": "Wschodnia flanka pod obserwacją",
+          "lead": "Finlandia zestrzeliła obiekt po wejściu w jej przestrzeń powietrzną.",
+          "facts": [
+            "Obiekt mógł być dronem lub pociskiem. AP",
+            "Władze nie podały jeszcze jego pochodzenia. AP"
+          ],
+          "analysis": "Incydent wymaga technicznego i politycznego wyjaśnienia.",
+          "whyItMatters": "Każde naruszenie przestrzeni NATO zwiększa presję na procedury reakcji.",
+          "sources": [
+            {
+              "title": "AP",
+              "url": "https://apnews.com/article/603278f644684531da03dd1a8e61dfe6"
+            }
+          ],
+          "tags": [
+            "Ogólne"
+          ],
+          "ttsText": "Finlandia zestrzeliła obiekt po wejściu w jej przestrzeń powietrzną. Obiekt mógł być dronem lub pociskiem. AP Władze nie podały jeszcze jego pochodzenia. AP Incydent wymaga technicznego i politycznego wyjaśnienia. Każde naruszenie przestrzeni NATO zwiększa presję na procedury reakcji.",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": "polska",
+      "title": "Polska",
+      "summary": "W Polsce najważniejsze są dziś modernizacja obrony powietrznej i lokalny monitoring wód.",
+      "articles": [
+        {
+          "id": "polska-1-radary-sajna-dla-obrony",
+          "section": "Polska",
+          "title": "Radary Sajna dla obrony",
+          "lead": "MON podpisało umowę na wielofunkcyjne radary kierowania ogniem.",
+          "facts": [
+            "Umowę podpisano 23 grudnia w Kobyłce. MON",
+            "Radary są elementem zdolności kierowania ogniem. MON"
+          ],
+          "analysis": "To działanie modernizacyjne, a nie reakcja na nowy incydent.",
+          "whyItMatters": "Lepsze wykrywanie i kierowanie ogniem wzmacnia warstwową obronę.",
+          "sources": [
+            {
+              "title": "MON",
+              "url": "https://www.gov.pl/web/obrona-narodowa/aktualnosci5?sub=4"
+            }
+          ],
+          "tags": [
+            "Polska"
+          ],
+          "ttsText": "MON podpisało umowę na wielofunkcyjne radary kierowania ogniem. Umowę podpisano 23 grudnia w Kobyłce. MON Radary są elementem zdolności kierowania ogniem. MON To działanie modernizacyjne, a nie reakcja na nowy incydent. Lepsze wykrywanie i kierowanie ogniem wzmacnia warstwową obronę.",
+          "priority": "High"
+        },
+        {
+          "id": "polska-2-hydrologia-bez-nowej-eskalacji-militarnej",
+          "section": "Polska",
+          "title": "Hydrologia bez nowej eskalacji militarnej",
+          "lead": "RCB utrzymuje lokalne ostrzeżenia hydrologiczne i suszę.",
+          "facts": [
+            "Susza obejmuje wiele województw. RCB",
+            "Nie znaleziono nowego publicznego potwierdzenia incydentu militarnego w Polsce. RCB"
+          ],
+          "analysis": "Dwa rodzaje ryzyka wymagają osobnego języka.",
+          "whyItMatters": "Ułatwia odbiorcom ocenę realnych lokalnych zagrożeń.",
+          "sources": [
+            {
+              "title": "RCB",
+              "url": "https://www.gov.pl/web/rcb/raport-dobowy3"
+            }
+          ],
+          "tags": [
+            "Polska"
+          ],
+          "ttsText": "RCB utrzymuje lokalne ostrzeżenia hydrologiczne i suszę. Susza obejmuje wiele województw. RCB Nie znaleziono nowego publicznego potwierdzenia incydentu militarnego w Polsce. RCB Dwa rodzaje ryzyka wymagają osobnego języka. Ułatwia odbiorcom ocenę realnych lokalnych zagrożeń.",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": "polityka",
+      "title": "Polityka",
+      "summary": "Wieczorny przegląd nie przyniósł nowej, zweryfikowanej decyzji krajowej o porównywalnej wadze.",
+      "articles": [
+        {
+          "id": "polityka-1-co-sprawdzono-bez-przeomu",
+          "section": "Polityka",
+          "title": "Co sprawdzono bez przełomu",
+          "lead": "Nie znaleziono nowego komunikatu rządu lub parlamentu zmieniającego obraz dnia.",
+          "facts": [
+            "Sprawdzono kanały instytucji publicznych i źródła newsowe.",
+            "Najmocniejszy polski fakt dnia dotyczy MON i radarów. MON"
+          ],
+          "analysis": "Brak przełomu jest wynikiem selekcji, nie twierdzeniem o braku prac.",
+          "whyItMatters": "Ogranicza spekulacyjny szum.",
+          "sources": [
+            {
+              "title": "MON",
+              "url": "https://www.gov.pl/web/obrona-narodowa/aktualnosci5?sub=4"
+            }
+          ],
+          "tags": [
+            "Polityka"
+          ],
+          "ttsText": "Nie znaleziono nowego komunikatu rządu lub parlamentu zmieniającego obraz dnia. Sprawdzono kanały instytucji publicznych i źródła newsowe. Najmocniejszy polski fakt dnia dotyczy MON i radarów. MON Brak przełomu jest wynikiem selekcji, nie twierdzeniem o braku prac. Ogranicza spekulacyjny szum.",
+          "priority": "High"
+        },
+        {
+          "id": "polityka-2-monitoring-po-swietach",
+          "section": "Polityka",
+          "title": "Monitoring po świętach",
+          "lead": "Po przerwie należy wrócić do decyzji wykonawczych i bezpieczeństwa.",
+          "facts": [
+            "Do śledzenia pozostają komunikaty KPRM, MON, RCB i Sejmu.",
+            "Rozwój sytuacji na wschodniej flance może zmienić agendę. AP"
+          ],
+          "analysis": "Kolejne komunikaty będą ważniejsze niż prognozy.",
+          "whyItMatters": "Pozwala utrzymać brief oparty na faktach.",
+          "sources": [
+            {
+              "title": "AP",
+              "url": "https://apnews.com/article/603278f644684531da03dd1a8e61dfe6"
+            }
+          ],
+          "tags": [
+            "Polityka"
+          ],
+          "ttsText": "Po przerwie należy wrócić do decyzji wykonawczych i bezpieczeństwa. Do śledzenia pozostają komunikaty KPRM, MON, RCB i Sejmu. Rozwój sytuacji na wschodniej flance może zmienić agendę. AP Kolejne komunikaty będą ważniejsze niż prognozy. Pozwala utrzymać brief oparty na faktach.",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": "sprawy-zagraniczne",
+      "title": "Sprawy zagraniczne",
+      "summary": "Konflikt rosyjsko-ukraiński pozostaje osią najważniejszych zmian międzynarodowych.",
+      "articles": [
+        {
+          "id": "sprawy-zagraniczne-1-bilans-uderzen-pozostaje-otwarty",
+          "section": "Sprawy zagraniczne",
+          "title": "Bilans uderzeń pozostaje otwarty",
+          "lead": "Dwa wiarygodne źródła podają różne, rosnące bilanse ofiar.",
+          "facts": [
+            "AP: 17 zabitych i dziesiątki rannych. AP",
+            "Reuters: co najmniej 19 zabitych. Reuters"
+          ],
+          "analysis": "Różnica wynika z momentu zbierania danych.",
+          "whyItMatters": "Nie należy sztucznie ujednolicać rozwijającego się bilansu.",
+          "sources": [
+            {
+              "title": "AP",
+              "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+            },
+            {
+              "title": "Reuters",
+              "url": "https://new.streetinsider.com/Reuters/Russia%2Blaunches%2Bheavy%2Bmissile%2Battack%2Bon%2BUkraine%2Bhours%2Bbefore%2BChristmas%2Bceasefire/27508690.html"
+            }
+          ],
+          "tags": [
+            "Sprawy zagraniczne"
+          ],
+          "ttsText": "Dwa wiarygodne źródła podają różne, rosnące bilanse ofiar. AP: 17 zabitych i dziesiątki rannych. AP Reuters: co najmniej 19 zabitych. Reuters Różnica wynika z momentu zbierania danych. Nie należy sztucznie ujednolicać rozwijającego się bilansu.",
+          "priority": "High"
+        },
+        {
+          "id": "sprawy-zagraniczne-2-rozejm-jako-test-kanaow-dyplomatycznych",
+          "section": "Sprawy zagraniczne",
+          "title": "Rozejm jako test kanałów dyplomatycznych",
+          "lead": "Zapowiedziana przerwa świąteczna ma obowiązywać po obu stronach.",
+          "facts": [
+            "Kreml deklaruje wzajemne przestrzeganie przerwy. Reuters",
+            "Atak nastąpił jeszcze przed jej rozpoczęciem. AP"
+          ],
+          "analysis": "Deklaracja nie jest jeszcze wykonaniem porozumienia.",
+          "whyItMatters": "Przerwa może stworzyć przestrzeń dla działań humanitarnych.",
+          "sources": [
+            {
+              "title": "Reuters",
+              "url": "https://new.streetinsider.com/Reuters/Russia%2Blaunches%2Bheavy%2Bmissile%2Battack%2Bon%2BUkraine%2Bhours%2Bbefore%2BChristmas%2Bceasefire/27508690.html"
+            },
+            {
+              "title": "AP",
+              "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+            }
+          ],
+          "tags": [
+            "Sprawy zagraniczne"
+          ],
+          "ttsText": "Zapowiedziana przerwa świąteczna ma obowiązywać po obu stronach. Kreml deklaruje wzajemne przestrzeganie przerwy. Reuters Atak nastąpił jeszcze przed jej rozpoczęciem. AP Deklaracja nie jest jeszcze wykonaniem porozumienia. Przerwa może stworzyć przestrzeń dla działań humanitarnych.",
+          "priority": "High"
+        }
+      ]
+    },
+    {
+      "id": "technologia",
+      "title": "Technologia",
+      "summary": "Technologia występuje dziś jako zdolność obronna i infrastruktura krytyczna.",
+      "articles": [
+        {
+          "id": "technologia-1-radar-zamiast-nagowka-o-gadzecie",
+          "section": "Technologia",
+          "title": "Radar zamiast nagłówka o gadżecie",
+          "lead": "Umowa na radary Sajna pokazuje praktyczny wymiar technologii obronnej.",
+          "facts": [
+            "MON wskazało wielofunkcyjne radary kierowania ogniem. MON",
+            "System ma wspierać proces wykrywania i kierowania ogniem. MON"
+          ],
+          "analysis": "Wartość technologii mierzy się integracją z całym systemem.",
+          "whyItMatters": "Odporność zależy od sensorów, łączności i decyzji.",
+          "sources": [
+            {
+              "title": "MON",
+              "url": "https://www.gov.pl/web/obrona-narodowa/aktualnosci5?sub=4"
+            }
+          ],
+          "tags": [
+            "Technologia"
+          ],
+          "ttsText": "Umowa na radary Sajna pokazuje praktyczny wymiar technologii obronnej. MON wskazało wielofunkcyjne radary kierowania ogniem. MON System ma wspierać proces wykrywania i kierowania ogniem. MON Wartość technologii mierzy się integracją z całym systemem. Odporność zależy od sensorów, łączności i decyzji.",
+          "priority": "High"
+        },
+        {
+          "id": "technologia-2-infrastruktura-pod-presja",
+          "section": "Technologia",
+          "title": "Infrastruktura pod presją",
+          "lead": "Uderzenia w Ukrainie ponownie objęły sieci energetyczne i komunalne.",
+          "facts": [
+            "Reuters opisał szkody w energii, wodzie i ogrzewaniu. Reuters",
+            "AP odnotowała zamknięcie kluczowego mostu w Kijowie. AP"
+          ],
+          "analysis": "Celami są nie tylko obiekty wojskowe, ale ciągłość usług.",
+          "whyItMatters": "Odporność cywilna wymaga redundancji i szybkich napraw.",
+          "sources": [
+            {
+              "title": "Reuters",
+              "url": "https://new.streetinsider.com/Reuters/Russia%2Blaunches%2Bheavy%2Bmissile%2Battack%2Bon%2BUkraine%2Bhours%2Bbefore%2BChristmas%2Bceasefire/27508690.html"
+            },
+            {
+              "title": "AP",
+              "url": "https://apnews.com/article/16ed459d78e231239a6012df8f8ef2d6"
+            }
+          ],
+          "tags": [
+            "Technologia"
+          ],
+          "ttsText": "Uderzenia w Ukrainie ponownie objęły sieci energetyczne i komunalne. Reuters opisał szkody w energii, wodzie i ogrzewaniu. Reuters AP odnotowała zamknięcie kluczowego mostu w Kijowie. AP Celami są nie tylko obiekty wojskowe, ale ciągłość usług. Odporność cywilna wymaga redundancji i szybkich napraw.",
+          "priority": "High"
+        }
+      ]
+    }
+  ],
+  "audioArtifacts": [
+    {
+      "variant": "female-piper",
+      "path": "research/aktualne-wydarzenia-mobile/podcasts/2026-12-23-1933/audio/female-piper/podcast.mp3"
+    }
+  ]
+}
