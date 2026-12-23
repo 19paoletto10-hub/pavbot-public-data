@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-23T08:03:51.742455+00:00",
+  "generatedAt": "2026-12-23T08:36:20.748363+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -184,6 +184,66 @@
       "itemCount": 14
     },
     {
+      "id": "research/polska-swiat/podcasts/2026-12-23/sources.md",
+      "type": "podcastSources",
+      "topic": "polska-swiat",
+      "title": "Źródła i weryfikacja — 23 grudnia 2026",
+      "path": "research/polska-swiat/podcasts/2026-12-23/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-23/sources.md",
+      "sizeBytes": 1623,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-23/script.md",
+      "type": "podcastScript",
+      "topic": "polska-swiat",
+      "title": "script.md",
+      "path": "research/polska-swiat/podcasts/2026-12-23/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-23/script.md",
+      "sizeBytes": 5648,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-23/render.json",
+      "type": "podcastRender",
+      "topic": "polska-swiat",
+      "title": "render.json",
+      "path": "research/polska-swiat/podcasts/2026-12-23/render.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-23/render.json",
+      "sizeBytes": 281,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-23/draft.md",
+      "type": "podcastDraft",
+      "topic": "polska-swiat",
+      "title": "Polska i świat — 23 grudnia 2026",
+      "path": "research/polska-swiat/podcasts/2026-12-23/draft.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-23/draft.md",
+      "sizeBytes": 799,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-23/brief.pdf",
+      "type": "podcastBriefPdf",
+      "topic": "polska-swiat",
+      "title": "Podcast brief PDF",
+      "path": "research/polska-swiat/podcasts/2026-12-23/brief.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-23/brief.pdf",
+      "sizeBytes": 70853,
+      "date": "2026-12-23"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-23/podcast.mp3",
+      "type": "podcastAudio",
+      "topic": "polska-swiat",
+      "title": "Podcast audio",
+      "path": "research/polska-swiat/podcasts/2026-12-23/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-23/podcast.mp3",
+      "sizeBytes": 2639117,
+      "date": "2026-12-23"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-12-22-2056.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -299,33 +359,93 @@
       "itemCount": 14
     },
     {
-      "id": "research/polska-swiat/runs/2026-12-22.md",
-      "type": "run",
+      "id": "research/polska-swiat/podcasts/2026-12-22/sources.md",
+      "type": "podcastSources",
       "topic": "polska-swiat",
-      "title": "Daily Research Report: Polska i Świat",
-      "path": "research/polska-swiat/runs/2026-12-22.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/runs/2026-12-22.md",
-      "sizeBytes": 8227,
+      "title": "Źródła — 22 grudnia 2026",
+      "path": "research/polska-swiat/podcasts/2026-12-22/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/sources.md",
+      "sizeBytes": 2050,
       "date": "2026-12-22"
     },
     {
-      "id": "research/polska-swiat/data/2026-12-22-research.json",
-      "type": "researchData",
+      "id": "research/polska-swiat/podcasts/2026-12-22/script.md",
+      "type": "podcastScript",
       "topic": "polska-swiat",
-      "title": "Research data",
-      "path": "research/polska-swiat/data/2026-12-22-research.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/data/2026-12-22-research.json",
-      "sizeBytes": 9020,
+      "title": "Polska i świat — podcast wiadomości, 22 grudnia 2026",
+      "path": "research/polska-swiat/podcasts/2026-12-22/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/script.md",
+      "sizeBytes": 6173,
       "date": "2026-12-22"
     },
     {
-      "id": "research/polska-swiat/pdfs/2026-12-22-polska-swiat.pdf",
-      "type": "pdf",
+      "id": "research/polska-swiat/podcasts/2026-12-22/render.json",
+      "type": "podcastRender",
       "topic": "polska-swiat",
-      "title": "2026-12-22-polska-swiat.pdf",
-      "path": "research/polska-swiat/pdfs/2026-12-22-polska-swiat.pdf",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-12-22-polska-swiat.pdf",
-      "sizeBytes": 76998,
+      "title": "render.json",
+      "path": "research/polska-swiat/podcasts/2026-12-22/render.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/render.json",
+      "sizeBytes": 512,
+      "date": "2026-12-22"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-22/draft.md",
+      "type": "podcastDraft",
+      "topic": "polska-swiat",
+      "title": "Draft podcastu — Polska i świat, 22 grudnia 2026",
+      "path": "research/polska-swiat/podcasts/2026-12-22/draft.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/draft.md",
+      "sizeBytes": 1172,
+      "date": "2026-12-22"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-22/brief.pdf",
+      "type": "podcastBriefPdf",
+      "topic": "polska-swiat",
+      "title": "Podcast brief PDF",
+      "path": "research/polska-swiat/podcasts/2026-12-22/brief.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/brief.pdf",
+      "sizeBytes": 72217,
+      "date": "2026-12-22"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-22/podcast.mp3",
+      "type": "podcastAudio",
+      "topic": "polska-swiat",
+      "title": "Podcast audio",
+      "path": "research/polska-swiat/podcasts/2026-12-22/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/podcast.mp3",
+      "sizeBytes": 2864759,
+      "date": "2026-12-22"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-22/qa/page-3.png",
+      "type": "podcastArtifact",
+      "topic": "polska-swiat",
+      "title": "page-3.png",
+      "path": "research/polska-swiat/podcasts/2026-12-22/qa/page-3.png",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/qa/page-3.png",
+      "sizeBytes": 80760,
+      "date": "2026-12-22"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-22/qa/page-2.png",
+      "type": "podcastArtifact",
+      "topic": "polska-swiat",
+      "title": "page-2.png",
+      "path": "research/polska-swiat/podcasts/2026-12-22/qa/page-2.png",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/qa/page-2.png",
+      "sizeBytes": 164257,
+      "date": "2026-12-22"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-22/qa/page-1.png",
+      "type": "podcastArtifact",
+      "topic": "polska-swiat",
+      "title": "page-1.png",
+      "path": "research/polska-swiat/podcasts/2026-12-22/qa/page-1.png",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-22/qa/page-1.png",
+      "sizeBytes": 255435,
       "date": "2026-12-22"
     },
     {
@@ -480,6 +600,26 @@
       "date": "2026-11-10"
     },
     {
+      "id": "research/polska-swiat/runs/2026-11-10.md",
+      "type": "run",
+      "topic": "polska-swiat",
+      "title": "Daily Research Report: Polska i Świat",
+      "path": "research/polska-swiat/runs/2026-11-10.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/runs/2026-11-10.md",
+      "sizeBytes": 9027,
+      "date": "2026-11-10"
+    },
+    {
+      "id": "research/polska-swiat/data/2026-11-10-research.json",
+      "type": "researchData",
+      "topic": "polska-swiat",
+      "title": "Research data",
+      "path": "research/polska-swiat/data/2026-11-10-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/data/2026-11-10-research.json",
+      "sizeBytes": 2156,
+      "date": "2026-11-10"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-10-24-2100.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -618,26 +758,6 @@
       "itemCount": 14
     },
     {
-      "id": "research/polska-swiat/runs/2026-10-24.md",
-      "type": "run",
-      "topic": "polska-swiat",
-      "title": "Daily Research Report: Polska i Świat",
-      "path": "research/polska-swiat/runs/2026-10-24.md",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/runs/2026-10-24.md",
-      "sizeBytes": 12296,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/polska-swiat/data/2026-10-24-research.json",
-      "type": "researchData",
-      "topic": "polska-swiat",
-      "title": "Research data",
-      "path": "research/polska-swiat/data/2026-10-24-research.json",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/data/2026-10-24-research.json",
-      "sizeBytes": 13327,
-      "date": "2026-10-24"
-    },
-    {
       "id": "research/polska-swiat/podcasts/2026-10-24/sources.md",
       "type": "podcastSources",
       "topic": "polska-swiat",
@@ -694,17 +814,7 @@
       "title": "Podcast audio",
       "path": "research/polska-swiat/podcasts/2026-10-24/podcast.mp3",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-10-24/podcast.mp3",
-      "sizeBytes": 4153730,
-      "date": "2026-10-24"
-    },
-    {
-      "id": "research/polska-swiat/pdfs/2026-10-24-polska-swiat.pdf",
-      "type": "pdf",
-      "topic": "polska-swiat",
-      "title": "2026-10-24-polska-swiat.pdf",
-      "path": "research/polska-swiat/pdfs/2026-10-24-polska-swiat.pdf",
-      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-24-polska-swiat.pdf",
-      "sizeBytes": 83063,
+      "sizeBytes": 3346264,
       "date": "2026-10-24"
     },
     {
@@ -34682,7 +34792,7 @@
       "title": "Topic Index: polska-swiat",
       "path": "research/polska-swiat/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/index.md",
-      "sizeBytes": 84600
+      "sizeBytes": 84063
     },
     {
       "id": "research/polska-swiat/backlog.md",
@@ -34691,7 +34801,7 @@
       "title": "Topic Backlog: polska-swiat",
       "path": "research/polska-swiat/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/backlog.md",
-      "sizeBytes": 125780
+      "sizeBytes": 125200
     },
     {
       "id": "research/llm-ai-jobs-wroclaw/topic.md",
