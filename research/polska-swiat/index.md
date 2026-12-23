@@ -1,13 +1,42 @@
 # Topic Index: polska-swiat
-Last updated: 2026-11-10
 
-## Update 2026-11-10
+Last updated: 2026-10-23
 
-Abu Dhabi Talks (10–11 XI) — trilateralna sesja USA-Rosja-Ukraina z przedstawicielami obu stron; Kreml "pewną elastyczność" w sprawie Donbasu; Europa przygotowywuje niezależny traktat pokojowy. Front: ap upadku Siewierodoniecka, Rosja koncentruje się na Kramatorsku (56 ofiar); Ukraina ataki dronowe na rafinerie w Petersburgu. Sejm nr 68: przyjęto ustaw o podatku dochodowym, Karcie Nauczyciela i uniwersytetach; odwołano nową skalę podatkową dla wyższych zarobków. Sikorski: Ukraina "ma przewagę" + planowane wsparcie finansowe (8 mln zł na generatory). Polska buduje bazę logistyczną w Rzeszowie jako hub dla sił europejskich na Ukrainie.
+## Update 2026-12-23
 
-Raport: [2026-11-10](runs/2026-11-10.md)
-JSON: [2026-11-10](data/2026-11-10-research.json)
-PDF: [2026-11-10](pdfs/2026-11-10-polska-swiat.pdf)
+Rosyjski ostrzał Ukrainy zabił co najmniej 17 osób tuż przed świątecznym rozejmem; Finlandia zestrzeliła podejrzany obiekt w swojej przestrzeni powietrznej; Polska otrzymała ostatnią transzę KPO pomniejszoną z powodu opóźnień; RCB wydało ostrzeżenia pogodowe.
+
+Raport: [2026-12-23](runs/2026-12-23.md)
+JSON: [2026-12-23](data/2026-12-23-research.json)
+PDF: [2026-12-23](pdfs/2026-12-23-polska-swiat.pdf)
+
+## Update 2026-12-22
+
+Prezydent Karol Nawrocki zawetował nowelizację Kodeksu wyborczego oraz ustawę
+o środkach ograniczających. ABW podała o zatrzymaniu czterech Polaków za
+działania na rzecz Rosji, a w Niemczech udaremniono plan podpalenia producenta
+komponentów do ukraińskich dronów. Ukraina ogłosiła pierwsze skuteczne użycie
+własnego pocisku balistycznego przeciw rosyjskiemu celowi i przygotowania do
+świątecznego rozejmu; RCB nie wykazuje nowych ostrzeżeń pogodowych.
+
+Raport: [2026-12-22](runs/2026-12-22.md)
+JSON: [2026-12-22](data/2026-12-22-research.json)
+PDF: [2026-12-22](pdfs/2026-12-22-polska-swiat.pdf)
+
+## Update 2026-10-24
+
+Ukraina i Rosja zasygnalizowały gotowość do wznowienia rozmów brokerowanych
+przez USA, a AP opisała lokalny rozejm humanitarny wokół Oleszek. Ukraina
+poinformowała o przywróceniu prędkości Starlink i Starshield po tygodniu
+zakłóceń. W Polsce Donald Tusk ma dwie kandydatki na następczynię Katarzyny
+Pełczyńskiej-Nałęcz, a Polska 2050 zabiega o utrzymanie resortu. RCB nie
+odnotowało dziś nowych alarmów meteorologicznych ani dużego krajowego
+incydentu kryzysowego; stopnie BRAVO, CHARLIE i BRAVO-CRP pozostają aktywne do
+30 listopada.
+
+Raport: [2026-10-24](runs/2026-10-24.md)
+JSON: [2026-10-24](data/2026-10-24-research.json)
+PDF: [2026-10-24](pdfs/2026-10-24-polska-swiat.pdf)
 
 ## Update 2026-10-23
 
