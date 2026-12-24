@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-24T02:44:16.753986+00:00",
+  "generatedAt": "2026-12-24T05:03:05.901700+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -137,6 +137,29 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "research/puls-dnia-news/runs/2026-12-24-0602.md",
+      "type": "run",
+      "topic": "puls-dnia-news",
+      "title": "Puls Dnia — 24 grudnia 2026, 06:02 CET",
+      "path": "research/puls-dnia-news/runs/2026-12-24-0602.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/runs/2026-12-24-0602.md",
+      "sizeBytes": 2304,
+      "date": "2026-12-24",
+      "time": "06:02"
+    },
+    {
+      "id": "research/puls-dnia-news/data/2026-12-24-0602-pulse-news.json",
+      "type": "pulseNewsData",
+      "topic": "puls-dnia-news",
+      "title": "Pulse news data",
+      "path": "research/puls-dnia-news/data/2026-12-24-0602-pulse-news.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/data/2026-12-24-0602-pulse-news.json",
+      "sizeBytes": 19057,
+      "date": "2026-12-24",
+      "time": "06:02",
+      "itemCount": 14
+    },
     {
       "id": "research/llm-ai-jobs-wroclaw/runs/2026-12-24-0140.md",
       "type": "run",
