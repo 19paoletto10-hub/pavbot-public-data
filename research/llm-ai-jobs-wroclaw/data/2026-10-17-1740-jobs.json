@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-17",
+  "runTime": "17:40",
+  "executiveSummary": "Runda jest materialna i pilna. Connectis ma nową kartę AI DevOps we Wrocławiu z terminem 18.10 i zakresem obejmującym AI/ML delivery, Azure, OpenShift/Kubernetes oraz MLOps. Scalo odświeżyło kartę Senior Java Developer (AI): 100% remote, z Wrocławiem na liście lokalizacji, terminem 18.10 i stawką 150–160 PLN/h B2B. Svitla pokazuje zdalny z Polski zespół Generative AI z Pythonem, GenAI, LLM i Azure; wynagrodzenie nie jest publiczne.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Connectis_ — AI DevOps Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław; hybrydowo/on demand, praca usługowa we Wrocławiu.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "projektowanie i wdrażanie rozwiązań AI/ML lub automatyzacji, Azure, OpenShift, Kubernetes, CI/CD i MLOps; Python/Java/C# jako atuty.",
+      "whyInteresting": "mocny most między platform engineeringiem a wdrażaniem AI/ML, z lokalną obecnością i krótkim terminem.",
+      "uncertainty": "karta nie ujawnia klienta końcowego, typu umowy ani szczegółów udziału pracy aplikacyjnej versus infrastrukturalnej.",
+      "sourceURLs": [
+        "https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-engineer-connectis--wroclaw"
+      ],
+      "tags": [
+        "MLOps",
+        "Python",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Scalo — Senior Java Developer (AI)",
+      "company": "Nieznana firma",
+      "location": "100% zdalnie; Wrocław wskazany jako lokalizacja.",
+      "workMode": "Remote",
+      "compensation": "150–160 PLN/h + VAT B2B.",
+      "seniority": "Senior",
+      "fitSummary": "minimum rok LLM w produkcji, ReAct/MCP, Spring AI, LangChain4j, LLM API, embeddingi, bazy wektorowe, AI observability i AI-SDLC.",
+      "whyInteresting": "praktyczna rola backendowa łącząca produkcyjne LLM z agentic workflows, MCP i obserwowalnością.",
+      "uncertainty": "publiczna karta boardowa; szczegóły klienta i projektu wymagają potwierdzenia.",
+      "sourceURLs": [
+        "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-java-developer-ai-scalo-remote"
+      ],
+      "tags": [
+        "Agentic AI",
+        "LLM"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Svitla Systems — Senior Full-Stack Developer – Generative AI team",
+      "company": "Nieznana firma",
+      "location": "zdalnie z Polski; karta obejmuje Wrocław wśród wielu lokalizacji.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "Python, React, Java, GenAI, LLM i Azure; praca w dedykowanym zespole Generative AI.",
+      "whyInteresting": "szeroka rola produktowa w zespole GenAI, potencjalnie dobra dla osoby łączącej backend, frontend i integracje modeli.",
+      "uncertainty": "karta agregująca nie pokazuje pełnego opisu ani kanonicznego URL pracodawcy; przed aplikacją trzeba potwierdzić status i dokładną lokalizację.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw/ai"
+      ],
+      "tags": [
+        "LLM",
+        "GenAI",
+        "Python",
+        "Azure"
+      ]
+    }
+  ],
+  "changes": [
+    "Connectis: nowa publiczna karta AI DevOps Engineer we Wrocławiu, termin 18.10.2026.",
+    "Scalo: odświeżona karta Senior Java Developer (AI) z terminem 18.10.2026 i stawką 150–160 PLN/h B2B; zakres MCP/Spring AI/LangChain4j pozostaje silnie dopasowany.",
+    "Svitla: nowy/ponownie widoczny sygnał Senior Full-Stack Developer w zespole Generative AI, z remote Poland i stackiem GenAI/LLM/Azure.",
+    "SNI, Tooploox, SQUAD i Yard: sprawdzone ponownie, bez nowej materialnej zmiany względem poprzedniej rundy."
+  ],
+  "risks": [
+    "Dwa najpilniejsze terminy (Connectis i Scalo) przypadają 18 października; karty boardowe mogą wygasnąć bez aktualizacji kanonicznej.",
+    "Svitla jest dziś potwierdzona tylko przez publiczną listę ofert; brak pełnego opisu i widełek.",
+    "Connectis nie podaje wynagrodzenia ani klienta końcowego."
+  ],
+  "recommendedActions": [
+    "Jeśli Wrocław i termin są priorytetem, aplikować do Connectis i Scalo przed 18.10.",
+    "W Scalo potwierdzić klienta, model kontraktu i faktyczny udział pracy przy LLM versus klasycznym backendzie.",
+    "W Svitla sprawdzić kanoniczną kartę, status oraz proporcję developmentu GenAI do zadań full-stack."
+  ],
+  "checkedSources": [
+    {
+      "title": "No Fluff Jobs — Connectis AI DevOps Engineer",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-engineer-connectis--wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — Scalo Senior Java Developer (AI)",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-java-developer-ai-scalo-remote",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Svitla Senior Full-Stack Developer – Generative AI team",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — SNI Senior AI/LLM Engineer",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-ai-llm-engineer-sni-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — Tooploox Senior AI NodeJS Engineer",
+      "url": "https://nofluffjobs.com/pl/job/senior-ai-nodejs-engineer-tooploox-wroclaw-1",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — SQUAD Applied Scientist (LLM)",
+      "url": "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Yard Corporate Senior Product Security Engineer",
+      "url": "https://justjoin.it/job-offer/yard-corporate-senior-product-security-engineer-wroclaw-security",
+      "status": "checked"
+    }
+  ]
+}

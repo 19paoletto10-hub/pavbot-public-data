@@ -1,5 +1,16 @@
 # Topic Backlog: llm-ai-jobs-wroclaw
 
+## Follow-up 2026-12-24 01:40
+
+- Opera: otworzyć szczegółowe karty AI Security & Model Internals oraz On-Device Inference & GPU Kernels i potwierdzić wymagania, stack oraz model hybrydy.
+- JobNonStop, ITDS i NATEK: potwierdzić klienta końcowego, typ umowy i status bezpośrednio u rekrutera.
+- PeopleMore: ustalić pełny stack LLM, klienta i widełki dla roli z niemieckim B2.
+
+## Follow-up 2026-10-15 15:46
+
+- Sigmoidal i EPAM: potwierdzić aktywność, dokładny model pracy i typ umowy przed terminami 1.11 i 29.10.
+- DataArt i Accenture: sprawdzić, czy historyczne terminy zostały przedłużone; nie traktować kart jako pewnych aktywnych ofert bez ponownego potwierdzenia.
+
 ## Follow-up 2026-10-05 01:57
 
 - ASTEK, Scalo, Radbrackets, Holisticon Insight, Micro Solutions i Square One: potwierdzić kanoniczne strony pracodawców, klienta końcowego oraz szczegóły umowy; przed aplikacją sprawdzić, czy karty i terminy nadal są aktywne.
@@ -198,3 +209,32 @@
 - CloudFide, Datali i in4ge: znaleźć kanoniczne strony pracodawców i potwierdzić status, typ umowy oraz zakres projektu.
 - Datali: dopytać o podróże i proporcję pracy implementacyjnej do customer-facing/presales.
 - Experis: sprawdzić status przed terminem 16 października 2026 oraz ustalić klienta końcowego i warunki kontraktu.
+## Follow-up 2026-10-10 15:42
+
+- Neontri: potwierdzić, czy stawka 135–155 PLN/h obejmuje pełny zakres AI/LLM oraz jaki jest klient końcowy.
+- Monterail: sprawdzić w kontakcie rekrutacyjnym bieżącą stawkę, projekt, wymiar pracy i udział RAG/vector search.
+
+## Follow-up 2026-10-17 17:40
+
+- Connectis AI DevOps: potwierdzić klienta końcowego, typ umowy, widełki i udział pracy przy AI/ML przed terminem 18 października.
+- Scalo Senior Java Developer (AI): potwierdzić, czy stawka 150–160 PLN/h i termin 18.10 są nadal aktywne oraz jaki jest udział produkcyjnego LLM/MCP.
+- Svitla Generative AI: znaleźć pełną kartę pracodawcy i potwierdzić status, remote policy oraz proporcję full-stack do GenAI.
+
+## Follow-up 2026-10-18 15:36
+
+- IN4GE AI Engineer: potwierdzić model pracy, klienta końcowego i zakres produkcyjnego RAG/agentic przed terminem 23 października.
+- Link Group Senior Data Scientist – GenAI: potwierdzić remote policy, klienta i charakter umowy przed terminem 30 października.
+
+## Follow-up 2026-10-20 17:40
+
+- Scalo Senior Java Developer (AI): potwierdzić, że termin 18 listopada i 100% remote są nadal aktualne oraz dopytać o klienta końcowego.
+- EPAM Senior Platform Engineer – Generative AI: znaleźć kanoniczną stronę pracodawcy i rozdzielić regionalne mirrory AgentCore/LangGraph.
+- Cerebre i Gamefound: znaleźć pełne karty pracodawców oraz potwierdzić model pracy, umowę i faktyczny udział LLM/agentów w zakresie.
+- Struct4 LLM Engineer: potwierdzić, czy limit 190 PLN/h dotyczy tego profilu oraz czy wymiar 80–90 h/mies. jest stały.
+- Itransition AI Solutions Engineer: potwierdzić termin, klienta i udział implementacji versus konsultingu.
+## Follow-up 2026-10-23 17:40
+
+- SNI: potwierdzić rozbieżność między wcześniejszym rekordem boardowym a kanoniczną kartą (3 dni biuro / 50–70% remote) oraz zachować właściwy canonical URL.
+- WorkMotion i NVIDIA: znaleźć bezpośrednie strony pracodawców/ATS i potwierdzić aktywność oraz szczegóły kontraktu.
+- ITDS: zweryfikować kanoniczną kartę, status i model stacjonarny po boardowym mirrorze.
+

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-18",
+  "runTime": "15:36",
+  "executiveSummary": "Runda jest materialna. IN4GE ma świeżą kartę AI Engineer we Wrocławiu z LLM/RAG/agentic orchestration, LangGraph/LangChain, stawką 130–160 PLN netto/h B2B i terminem 23.10. Link Group dodał rolę Senior Data Scientist – GenAI z produkcyjnym LLM, RAG, vector/hybrid search i agentami, terminem 30.10 oraz widełkami 6 112,58–6 549,20 USD brutto/mies. Itransition szuka seniora do produkcyjnych rozwiązań agentowych na AWS Bedrock/SageMaker, a Struct4 oferuje 100% remote, vLLM, GPU inference i do 190 PLN/h netto B2B przy wymiarze około 80–90 h/mies.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "IN4GE — AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław na liście lokalizacji; model B2B, dokładny tryb onsite/remote do potwierdzenia.",
+      "workMode": "Remote",
+      "compensation": "130–160 PLN netto/h B2B.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "LLM, RAG, agentic orchestration, Python, LangGraph i LangChain; minimum 6 lat doświadczenia.",
+      "whyInteresting": "bardzo bezpośrednia rola hands-on przy agentach i RAG, z lokalnym kanałem Wrocław.",
+      "uncertainty": "publiczna karta nie rozstrzyga szczegółowego modelu pracy ani klienta końcowego.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/in4ge-sp-z-o-o--ai-engineer-wroclaw-ai-93e9c7f6"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Link Group — Senior Data Scientist – GenAI",
+      "company": "Nieznana firma",
+      "location": "Wrocław oraz inne miasta; tryb pracy i szczegóły projektu wymagają potwierdzenia.",
+      "workMode": "Wrocław",
+      "compensation": "6 112,58–6 549,20 USD brutto/mies. na umowie o pracę.",
+      "seniority": "Senior",
+      "fitSummary": "produkcyjne rozwiązania GenAI/LLM, RAG, vector search, hybrid search, reranking i query optimization; zakres łączy AI engineering, data science i architekturę.",
+      "whyInteresting": "mocny sygnał produkcyjnego RAG, nie tylko eksperymentów modelowych.",
+      "uncertainty": "karta rekrutacyjna nie podaje pełnego klienta ani precyzyjnej polityki remote.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/link-group-senior-data-scientist---genai-wroclaw-data"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Itransition — AI Solutions Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław + druga lokalizacja; remote, B2B, senior.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "produkcyjne i proof-of-concept rozwiązania AI, systemy agentowe, skalowalne aplikacje LLM, automatyzacja, Python, LangChain/LangGraph, AWS Bedrock Agents/tool calling oraz SageMaker/Knowledge Bases.",
+      "whyInteresting": "szeroki zakres od prototypu do produkcji i konkretna praca z Bedrockiem oraz tool callingiem.",
+      "uncertainty": "publiczna karta nie podaje terminu ani widełek; projekt jest opisany jako praca dla klienta.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/itransition-ai-solutions-engineer-wroclaw-ai"
+      ],
+      "tags": [
+        "LLM",
+        "Python",
+        "AWS"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Struct4 — LLM Engineer",
+      "company": "Nieznana firma",
+      "location": "100% remote z Polski; Wrocław na liście lokalizacji; około 80–90 godzin miesięcznie.",
+      "workMode": "Remote",
+      "compensation": "do 190 PLN/h netto B2B.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "LLM, vLLM, RAG, OpenAI API, Llama/Mistral/Qwen, GPU inference, embeddingi, vector databases, MLOps i Kubernetes.",
+      "whyInteresting": "rzadkie połączenie pracy aplikacyjnej z inference i GPU, z ograniczonym wymiarem i wysoką stawką.",
+      "uncertainty": "karta podaje limit stawki, ale nie pełny przedział ani deadline.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/struct4-llm-engineer-wroclaw-ai-e8ab28b4"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "MLOps"
+      ]
+    }
+  ],
+  "changes": [
+    "IN4GE: nowa karta AI Engineer z terminem 23.10 i publiczną stawką 130–160 PLN/h B2B; to odrębna karta od wcześniej śledzonego AI Engineer GCP.",
+    "Link Group: nowa karta Senior Data Scientist – GenAI z terminem 30.10 i wynagrodzeniem miesięcznym.",
+    "Itransition: nowa/ponownie widoczna karta AI Solutions Engineer z konkretnym zakresem AWS Bedrock i agentic AI.",
+    "Struct4: nowy sygnał LLM Engineer z vLLM/GPU inference i limitem 190 PLN/h; brak wcześniejszej karty w indeksie.",
+    "Connectis, Scalo, Svitla, SNI, Tooploox i SQUAD: nie wykorzystano ponownie jako ofert w raporcie, ale boardy sprawdzono pod kątem statusu i nowych zmian."
+  ],
+  "risks": [
+    "Część kart pochodzi z publicznego boardu i może wygasnąć lub zmienić status bez aktualizacji adresu.",
+    "Link Group i Itransition wymagają potwierdzenia dokładnego modelu pracy oraz klienta/projektu.",
+    "W Struct4 nie jest jasne, czy limit 190 PLN/h obowiązuje dla całego profilu czy zależy od doświadczenia."
+  ],
+  "recommendedActions": [
+    "Priorytetowo sprawdzić IN4GE przed 23.10 i potwierdzić model pracy oraz klienta końcowego.",
+    "Rozważyć Link Group dla profilu łączącego RAG, data science i produkcję; dopytać o remote policy.",
+    "Rozważyć Struct4 dla profilu inference/MLOps, ale potwierdzić wymiar godzin i realną stawkę.",
+    "W Itransition potwierdzić udział implementacji versus konsultingu oraz status rekrutacji."
+  ],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — IN4GE AI Engineer",
+      "url": "https://justjoin.it/job-offer/in4ge-sp-z-o-o--ai-engineer-wroclaw-ai-93e9c7f6",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Link Group Senior Data Scientist – GenAI",
+      "url": "https://justjoin.it/job-offer/link-group-senior-data-scientist---genai-wroclaw-data",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Itransition AI Solutions Engineer",
+      "url": "https://justjoin.it/job-offer/itransition-ai-solutions-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Struct4 LLM Engineer",
+      "url": "https://justjoin.it/job-offer/struct4-llm-engineer-wroclaw-ai-e8ab28b4",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — AI/ML board",
+      "url": "https://justjoin.it/job-offers/all-locations/ai",
+      "status": "checked"
+    }
+  ]
+}

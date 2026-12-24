@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-12",
+  "runTime": "20:55",
+  "executiveSummary": "Runda jest materialna. TU Europa utrzymuje lokalną, hybrydową ofertę AI Engineer z pełnym zakresem GenAI/LLM: RAG, agenci, ewaluacja, bezpieczeństwo i obserwowalność, z terminem 28 października. Yard Corporate opublikował bardzo konkretną, 100% onsite rolę AI/LLM security we Wrocławiu z wynagrodzeniem 7 980,85–11 401,21 EUR brutto miesięcznie. SQUAD nadal pokazuje aktywną ofertę Applied Scientist (LLM), mimo że poprzednia runda wskazywała termin 2 października; aktualna karta nie eksponuje już deadline’u.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Yard Corporate — Senior Product Security Engineer – AI & LLM",
+      "company": "Nieznana firma",
+      "location": "Wrocław, 100% onsite; umowa o pracę, pełny etat, senior.",
+      "workMode": "Wrocław",
+      "compensation": "7 980,85–11 401,21 EUR brutto/miesiąc.",
+      "seniority": "Senior",
+      "fitSummary": "threat modeling i przeglądy architektury aplikacji LLM, agenci, integracje MCP, prompt injection, wycieki danych, nadmierne uprawnienia, bezpieczne tool execution, guardraile i monitoring.",
+      "whyInteresting": "rzadka, hands-on specjalizacja AI security łącząca produktowe bezpieczeństwo z realnym wdrażaniem kontroli dla systemów agentowych.",
+      "uncertainty": "praca jest całkowicie stacjonarna; karta boardowa, bez kanonicznej strony pracodawcy w tej rundzie. Termin widoczny na karcie: 31.10.2026.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/yard-corporate-senior-product-security-engineer-wroclaw-security"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "TU Europa — AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław, Stare Miasto; hybrydowo, umowa o pracę, mid/senior; oferta ważna do 28.10.2026.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "GenAI/LLM end-to-end, backend/API, RAG, bazy wektorowe, agenci, wieloetapowe workflow, ewaluacja jakości, bezpieczeństwo, obserwowalność i koszt.",
+      "whyInteresting": "jedna z najbardziej kompletnych lokalnych ról UoP — obejmuje przejście od use case’u i prototypu do produkcji, a nie tylko integrację modelu.",
+      "uncertainty": "karta nie podaje częstotliwości dni w biurze ani budżetu; stack wymaga Python/SQL, FastAPI jest mile widziane.",
+      "sourceURLs": [
+        "https://www.pracuj.pl/praca/ai-engineer-wroclaw-generala-wladyslawa-sikorskiego-26%2Coferta%2C1005121278"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "SQUAD — Applied Scientist (LLM)",
+      "company": "Nieznana firma",
+      "location": "Wrocław, plac Konstytucji 3 Maja; hybrydowo, senior, pełny etat.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "RAG i systemy multi-agentowe, kompresja/kwantyzacja inference edge, SFT/RLHF/DPO, PEFT/LoRA/QLoRA, syntetyczne dane, benchmarki, ewaluacja halucynacji oraz safety/alignment.",
+      "whyInteresting": "łączy research-to-production z inference edge i chmurowymi systemami generatywnymi; zakres jest wyraźnie głębszy niż typowa rola integracyjna.",
+      "uncertainty": "wcześniejszy raport wskazywał termin 02.10.2026, lecz aktualna karta nadal przyjmuje aplikacje i nie pokazuje deadline’u; status wymaga potwierdzenia przed aplikacją.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM"
+      ]
+    }
+  ],
+  "changes": [
+    "Yard Corporate: dodano nową ofertę AI/LLM security z lokalizacją 100% onsite i jawną stawką EUR.",
+    "TU Europa: ponownie potwierdzono aktywną lokalną ofertę AI Engineer; termin 28.10.2026 i pełny zakres RAG/agentów/ewaluacji są nadal widoczne.",
+    "SQUAD: karta nadal jest aktywna mimo wcześniejszego terminu 02.10.2026; deadline zniknął z aktualnej prezentacji.",
+    "Neontri, Monterail i deepsense.ai: brak nowej materialnej zmiany w tej rundzie."
+  ],
+  "risks": [
+    "Yard Corporate wymaga akceptacji pracy 100% z biura; wynagrodzenie jest w EUR brutto na UoP.",
+    "SQUAD ma niespójność statusu między wcześniejszym deadline’em a aktualnie dostępną kartą.",
+    "TU Europa nie publikuje wynagrodzenia ani konkretnej częstotliwości hybrydy."
+  ],
+  "recommendedActions": [
+    "Yard Corporate: aplikować tylko przy gotowości do pełnego onsite; dopytać o zakres odpowiedzialności za MCP, threat modeling i incident response.",
+    "TU Europa: aplikować przed 28 października i doprecyzować proporcję pracy hybrydowej, poziom produkcyjnego ownershipu oraz widełki UoP.",
+    "SQUAD: przed aplikacją potwierdzić, czy proces jest faktycznie otwarty; jeśli tak, priorytetowo ocenić zakres fine-tuningu, inference i benchmarków."
+  ],
+  "checkedSources": [
+    {
+      "title": "No Fluff Jobs — AI/ML Wrocław",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/wroclaw/artificial-intelligence",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "SQUAD — Applied Scientist (LLM)",
+      "url": "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "TU Europa — AI Engineer",
+      "url": "https://www.pracuj.pl/praca/ai-engineer-wroclaw-generala-wladyslawa-sikorskiego-26%2Coferta%2C1005121278",
+      "status": "checked"
+    },
+    {
+      "title": "Yard Corporate — Senior Product Security Engineer",
+      "url": "https://justjoin.it/job-offer/yard-corporate-senior-product-security-engineer-wroclaw-security",
+      "status": "checked"
+    }
+  ]
+}

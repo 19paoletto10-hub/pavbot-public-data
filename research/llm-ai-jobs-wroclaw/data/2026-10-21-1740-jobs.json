@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-21",
+  "runTime": "17:40",
+  "executiveSummary": "Runda jest materialna. Itransition opublikował dwa silne wrocławskie sygnały: Lead AI Engineer z produkcyjnymi LLM, RAG, agentami i ewaluacją oraz AI-Native Engineer (.NET) z pełnym cyklem integracji, oceny i wdrażania rozwiązań AI. Yard Corporate utrzymuje szeroką, zdalną rolę Applied AI Engineer z LLM, agentic AI i PyTorch. Sii odświeża rolę Forward Deployed AI Engineer z LLM/RAG i pracą zdalną, a Link Group pokazuje nową kartę Senior AI Full Stack Engineer (Python & Azure AI) z Wrocławiem na liście lokalizacji.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Itransition — Lead AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław + Warszawa; praca zdalna.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Lead",
+      "fitSummary": "Python, OpenAI/Anthropic/Bedrock/Gemini, LangGraph, LlamaIndex, Strands Agents, RAG, agenty, monitoring i ewaluacja jakości.",
+      "whyInteresting": "pełny hands-on cykl od prototypu do produkcji, z wyraźnym naciskiem na jakość, bezpieczeństwo i skalowanie systemów agentowych.",
+      "uncertainty": "model kontraktu i szczegóły klienta nie są publiczne.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/itransition-lead-ai-engineer-wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Itransition — AI-Native Engineer (.NET)",
+      "company": "Nieznana firma",
+      "location": "Wrocław + Warszawa; praca zdalna.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "integracja modeli, prompt engineering, AI Software Development Life Cycle, ewaluacja, monitoring i ciągłe ulepszanie; .NET/C# jako warstwa produkcyjna.",
+      "whyInteresting": "dobra opcja dla senior backend developera, który chce budować produkcyjne funkcje AI bez porzucania ekosystemu .NET.",
+      "uncertainty": "oferta jest board-first; brak publicznego terminu.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/itransition-ai-native-engineer-net--wroclaw-ai"
+      ],
+      "tags": []
+    },
+    {
+      "rank": 3,
+      "title": "Yard Corporate — Applied AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław wśród lokalizacji; praca zdalna.",
+      "workMode": "Remote",
+      "compensation": "7 972,67–14 806,38 EUR/mies. na karcie boardu.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "LLM, agentic AI, PyTorch i Python; rola senior.",
+      "whyInteresting": "wysoka, jawna górna granica i bezpośrednie połączenie inżynierii aplikacji AI z modelami i agentami.",
+      "uncertainty": "widełki i pełna polityka remote pochodzą z boardu; brak potwierdzenia jednostki rozliczenia poza kartą.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/yard-corporate-applied-ai-engineer-wroclaw-ai"
+      ],
+      "tags": [
+        "Agentic AI",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Sii — Forward Deployed AI Engineer (f/m/x)",
+      "company": "Nieznana firma",
+      "location": "Wrocław + wiele lokalizacji; praca zdalna.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "LLM, RAG, Python, Streamlit, cloud computing i wdrażanie rozwiązań u klientów.",
+      "whyInteresting": "rola łączy budowę systemów LLM z szybkim dowożeniem ich do środowisk klientów.",
+      "uncertainty": "karta boardowa nie pokazuje pełnej domeny klienta ani szczegółów umowy.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/sii-forward-deployed-ai-engineer-f-m-x--wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Link Group — Senior AI Full Stack Engineer (Python & Azure AI)",
+      "company": "Nieznana firma",
+      "location": "Wrocław + wiele lokalizacji; praca zdalna.",
+      "workMode": "Remote",
+      "compensation": "31,89–35,31 EUR/h B2B według karty.",
+      "seniority": "Senior",
+      "fitSummary": "Python, Azure AI, FastAPI/Flask i budowa pełnostackowych usług AI.",
+      "whyInteresting": "praktyczna rola platformowo-aplikacyjna dla osoby łączącej backend, chmurę i wdrożenia AI.",
+      "uncertainty": "karta nie eksponuje pełnego zakresu LLM; przed aplikacją potwierdzić udział generative AI w projekcie.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/link-group-senior-ai-full-stack-engineer-python-azure-ai--wroclaw-ai"
+      ],
+      "tags": [
+        "Python",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "SQUAD — Applied Scientist (LLM)",
+      "company": "Nieznana firma",
+      "location": "Wrocław; hybryda.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "fine-tuning, kwantyzacja, edge inference, RAG, multi-agent systems oraz ewaluacja safety/alignment.",
+      "whyInteresting": "najmocniejsza lokalna rola badawczo-inżynierska, łącząca optymalizację inference z wdrożeniem GenAI.",
+      "uncertainty": "oferta była już widziana; w tej rundzie potwierdzono dalszą obecność, bez nowej zmiany tytułu lub stawki.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI"
+      ]
+    }
+  ],
+  "changes": [
+    "Itransition: dwie nowe, odrębne karty wrocławskie o wyraźnym profilu LLM/AI.",
+    "Yard Corporate: nowa/odświeżona karta Applied AI Engineer z LLM, agentic AI, PyTorch i widełkami EUR.",
+    "Sii: nowa/odświeżona karta Forward Deployed AI Engineer z jawnie wskazanymi LLM i RAG.",
+    "Link Group: nowa karta Senior AI Full Stack Engineer z Wrocławiem, Azure AI i widełkami EUR/h.",
+    "SQUAD: nadal aktywny; nie dodano duplikatu."
+  ],
+  "risks": [
+    "Priorytetowo sprawdzić Itransition Lead AI Engineer i Yard Corporate przed aplikacją, bo łączą najwyższy fit techniczny z lokalizacją/remote.",
+    "Potwierdzić u Itransition i Sii model kontraktu oraz konkretny termin naboru.",
+    "Zweryfikować jednostkę i warunki widełek Yard Corporate oraz zakres LLM w roli Link Group.",
+    "Dla SQUAD potwierdzić termin bezpośrednio na karcie aplikacyjnej, ponieważ oferta pozostaje aktywna mimo wcześniejszych zmian deadline."
+  ],
+  "recommendedActions": [
+    "Priorytetowo sprawdzić Itransition Lead AI Engineer i Yard Corporate przed aplikacją.",
+    "Potwierdzić model kontraktu Itransition/Sii oraz jednostkę widełek Yard Corporate.",
+    "Zweryfikować zakres generative AI w roli Link Group."
+  ],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — AI/ML wszystkie lokalizacje",
+      "url": "https://justjoin.it/job-offers/all-locations/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Itransition — Lead AI Engineer",
+      "url": "https://justjoin.it/job-offer/itransition-lead-ai-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Itransition — AI-Native Engineer (.NET)",
+      "url": "https://justjoin.it/job-offer/itransition-ai-native-engineer-net--wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Yard Corporate — Applied AI Engineer",
+      "url": "https://justjoin.it/job-offer/yard-corporate-applied-ai-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Sii — Forward Deployed AI Engineer",
+      "url": "https://justjoin.it/job-offer/sii-forward-deployed-ai-engineer-f-m-x--wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Link Group — Senior AI Full Stack Engineer",
+      "url": "https://justjoin.it/job-offer/link-group-senior-ai-full-stack-engineer-python-azure-ai--wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "SQUAD — Applied Scientist (LLM)",
+      "url": "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai",
+      "status": "checked"
+    }
+  ]
+}

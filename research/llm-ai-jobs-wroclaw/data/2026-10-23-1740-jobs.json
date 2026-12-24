@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-23",
+  "runTime": "17:40",
+  "executiveSummary": "Runda jest materialna. SNI ma świeżo opisaną kartę dla Wrocławia: 3 dni w biurze i 50–70% pracy zdalnej, z budową agentów, RAG i aplikacji LLM. WorkMotion dodał pełnoetatową rolę AI Engineer dla remote Poland z agentic systems/LLM services i wynagrodzeniem od 45 tys. EUR brutto rocznie. W segmencie infrastruktury pojawiły się świeże sygnały NVIDIA dla remote Poland oraz ITDS we Wrocławiu z produkcyjnym RAG, Kubernetes/GPU i AWS.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "SNI — Senior AI/LLM Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław; 3 dni tygodniowo w biurze, 50–70% remote.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "agenci AI, Python, RAG i aplikacje AI na danych enterprise.",
+      "whyInteresting": "mocna, lokalna rola hands-on łącząca agentic workflows z produkcyjnym RAG.",
+      "uncertainty": "karta podaje kontrakt projektowy do 31.12.2026 i różni się szczegółami modelu pracy od wcześniejszego boardowego opisu; potwierdzenia wymaga ostateczna polityka onsite.",
+      "sourceURLs": [
+        "https://www.sniconsulting.net/job/plda2615/"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "WorkMotion — AI Engineer (agentic systems & LLM services)",
+      "company": "Nieznana firma",
+      "location": "Remote Poland, pełny etat.",
+      "workMode": "Remote",
+      "compensation": "od 45 000 EUR brutto rocznie.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "usługi LLM, agenci, integracje API i produkcyjne automatyzacje.",
+      "whyInteresting": "świeża oferta z jednoznacznym zakresem agentic engineering i odpowiedzialnością za usługi LLM.",
+      "uncertainty": "użyte źródło jest publicznym agregatorem; status i szczegóły należy potwierdzić na stronie WorkMotion.",
+      "sourceURLs": [
+        "https://poland-devjobs.com/jobs/workmotion-ai-engineer-agentic-systems-llm-services-ma8kv5a"
+      ],
+      "tags": [
+        "Agentic AI",
+        "LLM"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "NVIDIA — Senior Math Libraries Engineer, LLM Integration and Developer Experience",
+      "company": "Nieznana firma",
+      "location": "Polska, 100% remote.",
+      "workMode": "Remote",
+      "compensation": "221 250–383 500 PLN rocznie dla poziomu 3 lub 292 500–507 000 PLN dla poziomu 4, według publicznego opisu.",
+      "seniority": "Senior",
+      "fitSummary": "integracja bibliotek CUDA-X z workflowami LLM i agentic AI; praca blisko GPU/inference.",
+      "whyInteresting": "bardzo techniczna ścieżka na styku GPU, bibliotek numerycznych, LLM i developer experience.",
+      "uncertainty": "publiczny opis pochodzi z agregatora wskazującego Workday jako ATS; kanoniczny identyfikator NVIDIA wymaga dodatkowego potwierdzenia.",
+      "sourceURLs": [
+        "https://www.greatrobots.ai/jobs/senior-math-libraries-engineer-llm-integration-and-developer-experience-at-nvidi-6e0000"
+      ],
+      "tags": [
+        "Agentic AI",
+        "LLM"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "ITDS — Senior AI Infrastructure Engineer – LLM & Retrieval Systems",
+      "company": "Nieznana firma",
+      "location": "Wrocław, stacjonarnie według publicznej karty.",
+      "workMode": "Wrocław",
+      "compensation": "40 000–60 000 PLN brutto miesięcznie na UoP.",
+      "seniority": "Senior",
+      "fitSummary": "produkcyjne RAG, retrieval, Kubernetes/GPU, AWS, monitoring, tracing i niezawodność usług LLM.",
+      "whyInteresting": "infrastrukturalna rola dla osoby łączącej platform engineering z operacjonalizacją systemów LLM.",
+      "uncertainty": "karta jest boardowym mirror’em; kanoniczna strona pracodawcy i aktualny status wymagają sprawdzenia.",
+      "sourceURLs": [
+        "https://www.atlantisjobs.pl/praca/devops/senior-ai-infrastructure-engineer-llm-retrieval-systems-8362"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "AWS"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "DXC/Luxoft — GenAI Engineer (LLM Applications on Azure)",
+      "company": "Nieznana firma",
+      "location": "Remote Poland.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "Azure OpenAI, RAG, LangGraph/LangChain/Semantic Kernel, MCP, ewaluacja, guardrails, observability i optymalizacja kosztów inferencji.",
+      "whyInteresting": "szeroki, dojrzały zakres produkcyjnego GenAI obejmujący nie tylko development, ale też evals, bezpieczeństwo i FinOps.",
+      "uncertainty": "ogłoszenie ma datę 23.09.2026; bieżący status wymaga potwierdzenia bezpośrednio w ATS.",
+      "sourceURLs": [
+        "https://career.luxoft.com/jobs/genai-engineer-llm-applications-on-azure-27793"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI",
+        "Azure"
+      ]
+    }
+  ],
+  "changes": [
+    "SNI: materialna aktualizacja lokalizacji i remote policy — karta pracodawcy opisuje 3 dni w biurze oraz 50–70% remote.",
+    "WorkMotion: nowy sygnał pełnoetatowej roli AI Engineer dla remote Poland, z publiczną dolną granicą wynagrodzenia.",
+    "NVIDIA: nowa rola remote Poland związana z integracją LLM, agentic AI i bibliotekami GPU.",
+    "ITDS: nowy/ponownie wykryty sygnał Senior AI Infrastructure Engineer we Wrocławiu, z jawnym wynagrodzeniem i produkcyjnym RAG.",
+    "Data Pal: karta part-time remote ma termin aplikacji 20.10.2026, więc nie raportuję jej jako aktywnej oferty; pozostaje jako wygasły sygnał kontrolny."
+  ],
+  "risks": [],
+  "recommendedActions": [],
+  "checkedSources": [
+    {
+      "title": "SNI — Senior AI/LLM Engineer",
+      "url": "https://www.sniconsulting.net/job/plda2615/",
+      "status": "checked"
+    },
+    {
+      "title": "WorkMotion — AI Engineer (agentic systems & LLM services)",
+      "url": "https://poland-devjobs.com/jobs/workmotion-ai-engineer-agentic-systems-llm-services-ma8kv5a",
+      "status": "checked"
+    },
+    {
+      "title": "DXC/Luxoft — GenAI Engineer (LLM Applications on Azure)",
+      "url": "https://career.luxoft.com/jobs/genai-engineer-llm-applications-on-azure-27793",
+      "status": "checked"
+    },
+    {
+      "title": "NVIDIA — Senior Math Libraries Engineer, LLM Integration",
+      "url": "https://www.greatrobots.ai/jobs/senior-math-libraries-engineer-llm-integration-and-developer-experience-at-nvidi-6e0000",
+      "status": "checked"
+    },
+    {
+      "title": "ITDS — Senior AI Infrastructure Engineer – LLM & Retrieval Systems",
+      "url": "https://www.atlantisjobs.pl/praca/devops/senior-ai-infrastructure-engineer-llm-retrieval-systems-8362",
+      "status": "checked"
+    },
+    {
+      "title": "Data Pal — AI Engineer, agentic coding",
+      "url": "https://pl.linkedin.com/jobs/view/ai-engineer-llm-automation-agentic-coding-part-time-remote-at-data-pal-4472940023",
+      "status": "checked"
+    },
+    {
+      "title": "Praca w AI — Wrocław",
+      "url": "https://pracawai.pl/praca-ai/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Praca w AI — LLM Engineer i GenAI",
+      "url": "https://pracawai.pl/praca/llm-engineer",
+      "status": "checked"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-14",
+  "runTime": "17:40",
+  "executiveSummary": "Runda jest materialna. Najmocniejszy nowy lokalny sygnał to Upvanta AI DevOps, łączący wdrażanie AI/ML z Azure, Kubernetes i MLOps, z terminem 17 października. SNI ma teraz bezpośrednią stronę pracodawcy z identyfikatorem PLDA2615 i precyzyjnym modelem hybrydowym we Wrocławiu (3 dni w biurze), a ITDS pokazuje pokrewną kartę AI Security z terminem 18 października i wynagrodzeniem w USD. Addepto ponownie eksponuje rolę AI Engineer (Python, LLMs) z widełkami 12 600–19 320 PLN miesięcznie, co jest użytecznym odświeżeniem publicznego sygnału.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Upvanta — AI DevOps",
+      "company": "Nieznana firma",
+      "location": "Wrocław, hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "wdrażanie i integracja rozwiązań AI/ML, Azure, Kubernetes/OpenShift, CI/CD, Python oraz MLOps; rola jest infrastrukturalnym wejściem do produkcyjnego GenAI.",
+      "whyInteresting": "pilna lokalna rola dla osoby łączącej platform engineering z operacjonalizacją AI.",
+      "uncertainty": "opis nie wskazuje konkretnego dostawcy modeli ani udziału pracy przy LLM.",
+      "sourceURLs": [
+        "https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-wroclaw-upvanta-wroclaw"
+      ],
+      "tags": [
+        "GenAI",
+        "MLOps",
+        "Python",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "SNI — Senior AI/LLM Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław, hybrydowo, 3 dni w biurze tygodniowo; strona pracodawcy wskazuje opcję zdalną 50–70%.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek na kanonicznej stronie; wcześniejsza karta boardowa podawała 160–180 PLN netto/h B2B.",
+      "seniority": "Senior",
+      "fitSummary": "agenci i workflow agentowe, Python, LangChain/LangGraph, RAG, enterprise data, ewaluacja jakości, optymalizacja latency i kosztu.",
+      "whyInteresting": "kanoniczna strona usuwa wcześniejszą niepewność źródłową i pokazuje konkretny projekt AI transformation.",
+      "uncertainty": "kontrakt opisano do 31 grudnia 2026 z możliwością przedłużenia; warunki finansowe wymagają potwierdzenia.",
+      "sourceURLs": [
+        "https://www.sniconsulting.net/job/plda2615/"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "ITDS — Senior AI Security Engineer – Machine Learning & Infrastructure",
+      "company": "Nieznana firma",
+      "location": "Wrocław, Centrum; praca stała, karta wskazuje termin 18.10.2026.",
+      "workMode": "Wrocław",
+      "compensation": "7 778,07–12 963,44 USD brutto/mies. na umowie o pracę.",
+      "seniority": "Senior",
+      "fitSummary": "bezpieczeństwo systemów AI/LLM, threat modeling, ML security, infrastruktura, sekrety i testy bezpieczeństwa.",
+      "whyInteresting": "wyspecjalizowana ścieżka AI security dla platform i modeli, rzadsza niż klasyczne role aplikacyjne.",
+      "uncertainty": "publiczna karta boardowa używa tytułu różniącego się od wcześniej śledzonej karty ITDS; zakres i relacja między ogłoszeniami wymagają potwierdzenia.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/itds-senior-ai-security-engineer---machine-learning-infrastructure-wroclaw-ai"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Addepto — AI Engineer (Python, LLMs)",
+      "company": "Nieznana firma",
+      "location": "Wrocław; publiczna karta dopuszcza pracę stacjonarną, zdalną i hybrydową.",
+      "workMode": "Remote",
+      "compensation": "12 600–19 320 PLN miesięcznie, zależnie od umowy; karta wskazuje poziom mid/regular.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "skalowalne systemy AI/LLM, przejście z prototypu do produkcji, Python i backend.",
+      "whyInteresting": "świeżo opublikowana/odświeżona karta daje konkretny lokalny punkt wejścia do zespołu rozwijającego produkcyjne GenAI.",
+      "uncertainty": "board może agregować rodzinę ogłoszeń Addepto; szczegóły umowy i faktyczny udział pracy z biura należy potwierdzić.",
+      "sourceURLs": [
+        "https://www.pracuj.pl/praca/machine%20learning%20engineer%3Bkw/wroclaw%3Bwp"
+      ],
+      "tags": [
+        "LLM",
+        "GenAI",
+        "Python"
+      ]
+    }
+  ],
+  "changes": [
+    "Upvanta: nowa karta AI DevOps z terminem 17.10.2026.",
+    "SNI: znaleziono kanoniczną stronę pracodawcy; model pracy doprecyzowany jako 3 dni w biurze we Wrocławiu, a kontrakt ma datę końcową 31.12.2026.",
+    "ITDS: aktywna karta Senior AI Security Engineer – Machine Learning & Infrastructure z terminem 18.10 i widełkami w USD; tytuł różni się od wcześniej śledzonej karty ITDS.",
+    "Addepto: odświeżona karta AI Engineer (Python, LLMs) z widełkami 12 600–19 320 PLN/mies.",
+    "SQUAD, TU Europa, Yard Corporate, Monterail i Experis: brak nowej materialnej zmiany; Experis nadal ma termin 16.10.2026."
+  ],
+  "risks": [
+    "Część kart pochodzi z agregatorów; przed aplikacją trzeba sprawdzić, czy rekrutacja nadal przyjmuje zgłoszenia.",
+    "ITDS może reprezentować zmianę tytułu tej samej rodziny albo osobne ogłoszenie; nie scalać bez identyfikatora pracodawcy.",
+    "Addepto pokazuje kilka równoległych kart AI, więc deduplikacja po URL, tytule i poziomie pozostaje konieczna."
+  ],
+  "recommendedActions": [
+    "Upvanta i ITDS: traktować jako pilne z uwagi na terminy 17–18 października.",
+    "SNI: przed aplikacją potwierdzić zakres kontraktu do końca 2026 i stawkę; przygotować przykłady agentów, RAG i ewaluacji.",
+    "Addepto: sprawdzić kanoniczną kartę firmy i dopasować poziom mid/regular do doświadczenia."
+  ],
+  "checkedSources": [
+    {
+      "title": "Pracuj.pl — machine learning engineer Wrocław",
+      "url": "https://www.pracuj.pl/praca/machine%20learning%20engineer%3Bkw/wroclaw%3Bwp",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — AI DevOps, Upvanta",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-wroclaw-upvanta-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "SNI — Senior AI/LLM Engineer",
+      "url": "https://www.sniconsulting.net/job/plda2615/",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Senior AI Security Engineer, ITDS",
+      "url": "https://justjoin.it/job-offer/itds-senior-ai-security-engineer---machine-learning-infrastructure-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Senior Fullstack Engineer - AI, airSlate",
+      "url": "https://justjoin.it/job-offer/airslate-senior-fullstack-engineer---ai-wroclaw-php",
+      "status": "checked"
+    },
+    {
+      "title": "Experis — AI Engineer (LLM & Agentic Systems)",
+      "url": "https://www.experis.pl/pl/jobb/29215/aiengineerllmagenticsystems",
+      "status": "checked"
+    }
+  ]
+}

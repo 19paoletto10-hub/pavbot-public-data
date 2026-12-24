@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-16",
+  "runTime": "15:49",
+  "executiveSummary": "Runda jest materialna. SNI pozostaje mocnym lokalnym sygnałem enterprise AI: publiczna karta precyzuje 60% pracy stacjonarnej we Wrocławiu, 40% zdalnie i termin 12.11.2026. Tooploox odświeżył termin Senior AI NodeJS Engineer do 04.11.2026 oraz publicznie pokazuje atrakcyjne widełki i pełną pracę zdalną z opcją biura we Wrocławiu. Experis ma kanoniczną ofertę remote Poland z terminem 16.10.2026; to pilny, ale bardzo dobrze dopasowany lead wokół LangGraph, RAG, tool calling, ewaluacji i obserwowalności.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "SNI — Senior AI/LLM Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław; 60% stacjonarnie, 40% zdalnie.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "Python, Azure OpenAI, LangChain, LangGraph, RAG, agentic workflows, context engineering, ewaluacja agentów i optymalizacja latency/kosztu.",
+      "whyInteresting": "bardzo konkretny enterprise AI stack i jasne zasady hybrydy, z dobrym lokalnym dopasowaniem.",
+      "uncertainty": "karta nie podaje typu umowy ani stawki.",
+      "sourceURLs": [
+        "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-ai-llm-engineer-sni-wroclaw"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Python",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Tooploox — Senior AI NodeJS Engineer",
+      "company": "Nieznana firma",
+      "location": "100% zdalnie z Polski lub biuro we Wrocławiu/Warszawie; termin 04.11.2026.",
+      "workMode": "Remote",
+      "compensation": "18 000–28 000 PLN + VAT/mies. B2B albo 16 000–25 500 PLN brutto/mies. UoP.",
+      "seniority": "Senior",
+      "fitSummary": "LLM APIs, RAG, multi-agents, MCP, LangChain/LlamaIndex, fine-tuning i ewaluacja; Node.js/TypeScript.",
+      "whyInteresting": "rzadkie połączenie hands-on backendu Node.js z produkcyjnymi agentami, MCP i praktyką ewaluacyjną.",
+      "uncertainty": "źródło jest publiczną kartą boardową; szczegóły projektu i dostępność stanowiska warto potwierdzić przed aplikacją.",
+      "sourceURLs": [
+        "https://nofluffjobs.com/pl/job/senior-ai-nodejs-engineer-tooploox-wroclaw-1"
+      ],
+      "tags": [
+        "RAG",
+        "LLM"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Experis — AI Engineer (LLM & Agentic Systems)",
+      "company": "Nieznana firma",
+      "location": "zdalnie z Polski; kontrakt; termin aplikowania 16.10.2026.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "Python, FastAPI, LangGraph, Azure OpenAI, Gemini, Claude, RAG, tool calling, frameworki ewaluacyjne/regresyjne, tracing i optymalizacja kosztu.",
+      "whyInteresting": "pełny cykl od konceptu do produkcji oraz wyjątkowo dobry zakres LLMOps/evals/observability.",
+      "uncertainty": "oferta rekrutera nie ujawnia klienta końcowego ani stawki; termin wygasa dzisiaj.",
+      "sourceURLs": [
+        "https://www.experis.pl/pl/jobb/29215/aiengineerllmagenticsystems"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "LLMOps",
+        "Python",
+        "Azure"
+      ]
+    }
+  ],
+  "changes": [
+    "SNI: karta potwierdza nowy/odświeżony termin 12.11.2026 oraz model 60% onsite / 40% remote we Wrocławiu.",
+    "Tooploox: termin Senior AI NodeJS Engineer jest aktualny do 04.11.2026; karta pokazuje widełki 18–28 tys. PLN B2B lub 16–25,5 tys. PLN UoP oraz 100% remote.",
+    "Experis: potwierdzono aktywną ofertę kanoniczną z terminem 16.10.2026; to ostatni dzień na aplikację.",
+    "SQUAD i Grid Dynamics: zakres i dostępność publicznych kart bez nowej materialnej zmiany."
+  ],
+  "risks": [
+    "Oferty boardowe mogą zachowywać historyczne karty; przed aplikacją sprawdzić aktywność i szczegóły umowy.",
+    "Experis nie ujawnia klienta końcowego ani widełek, a termin wygasa dzisiaj.",
+    "W przypadku SNI podział hybrydy jest jasny, ale brak informacji o wynagrodzeniu."
+  ],
+  "recommendedActions": [
+    "Jeśli termin jest priorytetem, aplikować dziś do Experis.",
+    "Następnie rozważyć SNI i Tooploox; oba mają mocny fit produkcyjny i aktualne terminy.",
+    "W kontakcie z SNI/Experis doprecyzować stawkę, klienta/projekt i zakres odpowiedzialności za wdrożenia produkcyjne."
+  ],
+  "checkedSources": [
+    {
+      "title": "No Fluff Jobs — SNI Senior AI/LLM Engineer",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-ai-llm-engineer-sni-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — Tooploox Senior AI NodeJS Engineer",
+      "url": "https://nofluffjobs.com/pl/job/senior-ai-nodejs-engineer-tooploox-wroclaw-1",
+      "status": "checked"
+    },
+    {
+      "title": "Experis — AI Engineer (LLM & Agentic Systems)",
+      "url": "https://www.experis.pl/pl/jobb/29215/aiengineerllmagenticsystems",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — SQUAD Applied Scientist (LLM)",
+      "url": "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Grid Dynamics Senior/Lead AI engineer",
+      "url": "https://justjoin.it/job-offer/grid-dynamics-senior-lead-ai-engineer-wroclaw-ai-22ecd750",
+      "status": "checked"
+    }
+  ]
+}

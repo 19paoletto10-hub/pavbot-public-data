@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-10",
+  "runTime": "15:42",
+  "executiveSummary": "Runda jest materialna z dwóch powodów. Neontri, wcześniej raportowany bez widełek, pokazuje obecnie 135–155 PLN/h + VAT B2B dla seniora Java/AI/LLM przy bardzo lekkiej hybrydzie we Wrocławiu. Monterail ma aktywną kanoniczną stronę dla freelancera LLM Engineer: praca jest zdalna, B2B, part-time lub full-time, a siedziba firmy znajduje się we Wrocławiu. To mocny sygnał dla praktycznego delivery LLM/RAG, ale bez publicznej stawki na stronie pracodawcy.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Neontri — Senior Java Developer (AI & LLM) (K/M)",
+      "company": "Nieznana firma",
+      "location": "Wrocław, Warszawa lub Poznań; hybrydowo, 1–2 dni w miesiącu z biura.",
+      "workMode": "Hybrid",
+      "compensation": "135–155 PLN/h + VAT B2B; to materialna zmiana względem poprzedniej rundy, która nie miała widełek.",
+      "seniority": "Senior",
+      "fitSummary": "produkcyjne LLM, ReAct/MCP, Spring AI, LangChain4j, integracje z API modeli, embeddingi i bazy wektorowe.",
+      "whyInteresting": "łączy dojrzały backend Java/Spring z realnym ownershipem warstwy agentowej i retrievalowej oraz ma niski koszt dojazdów.",
+      "uncertainty": "karta boardowa; brak szczegółów produktu i klienta końcowego. Oferta ważna do 11.10.2026 według karty.",
+      "sourceURLs": [
+        "https://nofluffjobs.com/pl/job/senior-java-developer-ai-llm-k-m-neontri-wroclaw"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Freelancer",
+      "company": "Monterail — LLM Engineer",
+      "location": "praca zdalna; Monterail ma siedzibę we Wrocławiu, a karta Just Join IT wskazuje Wrocław jako lokalizację biura.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek na kanonicznej stronie; karta wymaga podania oczekiwanej stawki.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "integracja OpenAI/Anthropic/Azure, produkcyjne funkcje LLM, RAG, embeddingi, vector search, pgvector/Pinecone/Qdrant oraz kontrola kosztu, opóźnień i niezawodności.",
+      "whyInteresting": "hands-on rola delivery dla istniejących produktów, z bezpośrednim wpływem na architekturę i trade-offy AI, a nie tylko prototypowanie.",
+      "uncertainty": "publiczne źródła różnią się etykietą miasta i terminem; kanoniczna strona pracodawcy nie podaje deadline’u ani stawki.",
+      "sourceURLs": [
+        "https://www.monterail.com/careers/ai-engineer-freelancer",
+        "https://justjoin.it/job-offer/monterail-llm-engineer---freelancer-wroclaw-ai?promo=lal"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "Azure"
+      ]
+    }
+  ],
+  "changes": [
+    "Neontri: dodano publiczne widełki 135–155 PLN/h + VAT B2B.",
+    "Monterail: dodano nową kanonicznie potwierdzoną ofertę LLM Engineer - Freelancer, z Wrocławiem jako siedzibą i pracą zdalną.",
+    "KODA i deepsense.ai pozostają bez nowej materialnej zmiany; KODA nadal wymaga potwierdzenia statusu po terminie 03.10.2026."
+  ],
+  "risks": [
+    "Neontri i Just Join IT dla Monterail są publicznymi kartami boardowymi; szczegóły projektu i procesu mogą zależeć od klienta.",
+    "Monterail nie publikuje stawki ani terminu na kanonicznej stronie; stawkę 90–140 PLN/h z dawnej karty Pracuj.pl traktuję jako historyczną i nie przenoszę jej do bieżącej oferty.",
+    "Przy Neontri warto potwierdzić, czy widełki dotyczą całego zakresu obowiązków AI/LLM, czy głównie backendu Java."
+  ],
+  "recommendedActions": [
+    "Neontri: aplikować przed 11 października i potwierdzić zakres produkcyjnego ownershipu LLM, framework agentowy oraz dokładny model umowy.",
+    "Monterail: przesłać CV z oczekiwaną stawką i zapytać o bieżący projekt, udział RAG/vector search oraz dostępność part-time/full-time.",
+    "KODA: przed aplikacją potwierdzić, czy proces jest nadal otwarty, bo karta pokazuje termin 03.10.2026."
+  ],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Monterail — LLM Engineer - Freelancer",
+      "url": "https://www.monterail.com/careers/ai-engineer-freelancer",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — Monterail",
+      "url": "https://justjoin.it/job-offer/monterail-llm-engineer---freelancer-wroclaw-ai?promo=lal",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — Neontri",
+      "url": "https://nofluffjobs.com/pl/job/senior-java-developer-ai-llm-k-m-neontri-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "deepsense.ai",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-machine-learning-engineer-llms-deepsense-ai-wroclaw-1",
+      "status": "checked"
+    }
+  ]
+}

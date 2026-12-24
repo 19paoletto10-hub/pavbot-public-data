@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-12-24",
+  "runTime": "01:40",
+  "executiveSummary": "Runda jest materialna. Najmocniejszy nowy sygnał to lokalna oferta JobNonStop z pełnym zakresem produkcyjnego ML/LLM/MLOps i jawnymi widełkami do 45 000 PLN netto + VAT B2B. Opera pokazuje obecnie cztery aktywne, hybrydowe role AI/model internals we Wrocławiu i Warszawie, w tym bezpieczeństwo modeli oraz inference na GPU. Dla pracy zdalnej z Polski wyróżniają się ITDS (LLM/RAG/agenci), PeopleMore (LLM/AI z niemieckim B2) oraz nowy w indeksie NATEK (multi-agent, Claude, Azure OpenAI).",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Inżynier ds. AI",
+      "company": "JobNonStop",
+      "location": "Wrocław + inne lokalizacje; zdalnie lub hybrydowo.",
+      "workMode": "Remote",
+      "compensation": "UoP mid 16 000–24 000 PLN brutto/mies., senior 25 000–35 000 PLN; B2B mid 22 000–30 000 PLN, senior 30 000–45 000 PLN netto + VAT/mies.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "produkcyjne ML, LLM/RAG, agenci, MLOps, monitoring jakości/kosztu/bezpieczeństwa, chmura, Docker, opcjonalnie fine-tuning i bazy wektorowe.",
+      "whyInteresting": "jedna z najbardziej kompletnych lokalnych kart łączących implementację LLM z operacjonalizacją modeli.",
+      "uncertainty": "oferta jest kanonicznie widoczna na Just Join IT, ale pracodawca końcowy nie jest opisany szczegółowo.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/jobnonstop-inzynier-ds-ai-wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "MLOps"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Senior Engineer, AI Security & Model Internals",
+      "company": "Opera",
+      "location": "Wrocław lub Warszawa; hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "bezpieczeństwo AI, wewnętrzne mechanizmy modeli i AI/browser innovation.",
+      "whyInteresting": "nowa, wysokospecjalistyczna ścieżka blisko bezpieczeństwa modeli, uzupełniająca wcześniejszą kartę AI Engineer.",
+      "uncertainty": "hub pokazuje tytuł i lokalizację, lecz szczegółowa karta oraz wymagania nie były w pełni dostępne w wynikach publicznego hubu.",
+      "sourceURLs": [
+        "https://jobs.opera.com/locations/wroclaw"
+      ],
+      "tags": []
+    },
+    {
+      "rank": 3,
+      "title": "Senior Engineer, On-Device Inference & GPU Kernels",
+      "company": "Opera",
+      "location": "Wrocław lub Warszawa; hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "inference on-device, optymalizacja GPU i kernels dla AI.",
+      "whyInteresting": "bezpośrednio trafia w inference i warstwę infrastruktury modeli, rzadką na rynku wrocławskim.",
+      "uncertainty": "szczegóły seniority i stacku wymagają otwarcia karty aplikacyjnej.",
+      "sourceURLs": [
+        "https://jobs.opera.com/locations/wroclaw"
+      ],
+      "tags": [
+        "AWS"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Senior Python AI Engineer – LLM & RAG",
+      "company": "ITDS",
+      "location": "Polska zdalnie; wizyty u klienta we Wrocławiu najwyżej raz w miesiącu.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "projektowanie i wdrażanie aplikacji LLM/GenAI, RAG, systemy agentowe, backendy i integracje z danymi oraz systemami biznesowymi.",
+      "whyInteresting": "bardzo konkretna rola produkcyjna dla osoby łączącej Python backend z RAG i agentami.",
+      "uncertainty": "praca dla klienta ITDS; klient końcowy i stawka nie są jawne.",
+      "sourceURLs": [
+        "https://www.pracuj.pl/praca/senior-python-ai-engineer-llm-rag-wroclaw,oferta,1005222273"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI",
+        "Python"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Senior AI Engineer",
+      "company": "NATEK",
+      "location": "Wrocław; model pracy wymaga potwierdzenia na karcie.",
+      "workMode": "Wrocław",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "Claude, Python, SQL, Azure OpenAI, multi-agent architecture, agenci, walidacja jakości i integracje enterprise.",
+      "whyInteresting": "hands-on rola agentowa z naciskiem na jakość odpowiedzi i wdrożenia w branży motoryzacyjnej.",
+      "uncertainty": "oferta jest pośrednictwem NATEK, a szczegółowa polityka remote nie jest jasno opisana.",
+      "sourceURLs": [
+        "https://www.pracuj.pl/praca/senior-ai-engineer-wroclaw,oferta,1005242623"
+      ],
+      "tags": [
+        "Python",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Senior LLM / AI Engineer (German B2)",
+      "company": "PeopleMore",
+      "location": "Polska, zdalnie; wymagany niemiecki B2.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "senioralna praca inżynierska przy projektach LLM/AI dla klientów.",
+      "whyInteresting": "świeżo opublikowana 22 grudnia oferta łączy senioralny zakres LLM/AI z językiem niemieckim.",
+      "uncertainty": "publiczna karta nie ujawnia pełnego stacku ani klienta końcowego.",
+      "sourceURLs": [
+        "https://firstmonday.ai/jobs/senior-llm-ai-engineer-german-b2-peoplemore-de4c9d99"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    }
+  ],
+  "changes": [
+    "JobNonStop pojawił się jako nowy, lokalny sygnał z jawnymi widełkami i zakresem LLM/MLOps.",
+    "Opera: hub pokazuje obecnie cztery aktywne role AI/model internals, w tym bezpieczeństwo modeli i inference GPU; to materialne poszerzenie względem pojedynczej karty AI Engineer.",
+    "ITDS i NATEK są obecnie widoczne jako aktywne role Wrocław/remote z wyraźnym zakresem LLM, RAG lub agentów.",
+    "PeopleMore ma świeży publiczny wpis datowany 22 grudnia 2026; nie powielono wcześniejszych, niezmienionych kart.",
+    "TAURON AI Engineer jest wygaszony i nie został dodany do aktywnych opportunities."
+  ],
+  "risks": [
+    "Część nowych kart pochodzi z job boardów lub pośredników; status i klient końcowy trzeba potwierdzić przed aplikacją.",
+    "Opera hub nie pokazuje jeszcze pełnych opisów czterech ról AI; szczegóły stacku i widełek są niepotwierdzone.",
+    "Just Join IT miesza waluty i formaty wynagrodzeń; widełki należy traktować jako dane z karty, nie jako porównanie netto między rolami."
+  ],
+  "recommendedActions": [
+    "Najpierw sprawdzić JobNonStop i ITDS: doprecyzować klienta, typ umowy i dostępność hybrydy.",
+    "Dla Opery otworzyć karty AI Security i On-Device Inference oraz potwierdzić zakres GPU/model internals.",
+    "Przy NATEK i PeopleMore potwierdzić remote policy, klienta końcowego i pełny stack przed wejściem do procesu."
+  ],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "JobNonStop — Inżynier ds. AI",
+      "url": "https://justjoin.it/job-offer/jobnonstop-inzynier-ds-ai-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — Wrocław jobs",
+      "url": "https://jobs.opera.com/locations/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "PeopleMore — Senior LLM / AI Engineer",
+      "url": "https://firstmonday.ai/jobs/senior-llm-ai-engineer-german-b2-peoplemore-de4c9d99",
+      "status": "checked"
+    },
+    {
+      "title": "ITDS — Senior Python AI Engineer – LLM & RAG",
+      "url": "https://www.pracuj.pl/praca/senior-python-ai-engineer-llm-rag-wroclaw,oferta,1005222273",
+      "status": "checked"
+    },
+    {
+      "title": "NATEK — Senior AI Engineer",
+      "url": "https://www.pracuj.pl/praca/senior-ai-engineer-wroclaw,oferta,1005242623",
+      "status": "checked"
+    },
+    {
+      "title": "Monterail — LLM Engineer - Freelancer",
+      "url": "https://www.pracuj.pl/praca/llm-engineer-freelancer-wroclaw-olawska-27%2Coferta%2C1005197518",
+      "status": "checked"
+    },
+    {
+      "title": "Praca w AI — Wrocław",
+      "url": "https://www.pracawai.pl/praca-ai/wroclaw",
+      "status": "checked"
+    }
+  ]
+}

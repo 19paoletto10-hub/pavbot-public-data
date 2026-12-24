@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-23T20:03:26.681079+00:00",
+  "generatedAt": "2026-12-24T02:44:16.753986+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -137,6 +137,39 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-12-24-0140.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-12-24 01:40 CET",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-12-24-0140.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-12-24-0140.md",
+      "sizeBytes": 7675,
+      "date": "2026-12-24",
+      "time": "01:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-12-24-0140-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-12-24-0140-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-12-24-0140-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-12-24-0140-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39996,
+      "date": "2026-12-24",
+      "time": "01:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-12-24-0140-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-12-24-0140-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-12-24-0140-jobs.json",
+      "sizeBytes": 8465,
+      "date": "2026-12-24",
+      "time": "01:40"
+    },
     {
       "id": "research/puls-dnia-news/runs/2026-12-23-2104.md",
       "type": "run",
@@ -830,6 +863,39 @@
       "date": "2026-10-24"
     },
     {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-24-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-24 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-24-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-24-1740.md",
+      "sizeBytes": 4201,
+      "date": "2026-10-24",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-24-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-24-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-24-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-24-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 36868,
+      "date": "2026-10-24",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-24-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-24-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-24-1740-jobs.json",
+      "sizeBytes": 3811,
+      "date": "2026-10-24",
+      "time": "17:40"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-10-23-1805.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -1033,6 +1099,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-23-polska-swiat.pdf",
       "sizeBytes": 87099,
       "date": "2026-10-23"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-23-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-23 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-23-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-23-1740.md",
+      "sizeBytes": 7390,
+      "date": "2026-10-23",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-23-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-23-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-23-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-23-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39413,
+      "date": "2026-10-23",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-23-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-23-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-23-1740-jobs.json",
+      "sizeBytes": 7541,
+      "date": "2026-10-23",
+      "time": "17:40"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-22-2116.md",
@@ -1263,6 +1362,39 @@
       "date": "2026-10-22"
     },
     {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-22-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-22 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-22-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-22-1740.md",
+      "sizeBytes": 4473,
+      "date": "2026-10-22",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-22-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-22-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-22-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-22-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 36954,
+      "date": "2026-10-22",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-22-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-22-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-22-1740-jobs.json",
+      "sizeBytes": 4086,
+      "date": "2026-10-22",
+      "time": "17:40"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-10-21-2056.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -1491,6 +1623,39 @@
       "date": "2026-10-21"
     },
     {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-21-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-21 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-21-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-21-1740.md",
+      "sizeBytes": 7622,
+      "date": "2026-10-21",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-21-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-21-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-21-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-21-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39443,
+      "date": "2026-10-21",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-21-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-21-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-21-1740-jobs.json",
+      "sizeBytes": 8499,
+      "date": "2026-10-21",
+      "time": "17:40"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-10-20-2104.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -1694,6 +1859,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-20-polska-swiat.pdf",
       "sizeBytes": 82944,
       "date": "2026-10-20"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-20-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-20 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-20-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-20-1740.md",
+      "sizeBytes": 6688,
+      "date": "2026-10-20",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-20-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-20-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-20-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-20-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39454,
+      "date": "2026-10-20",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-20-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-20-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-20-1740-jobs.json",
+      "sizeBytes": 6279,
+      "date": "2026-10-20",
+      "time": "17:40"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-19-2106.md",
@@ -1922,6 +2120,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-19-polska-swiat.pdf",
       "sizeBytes": 80875,
       "date": "2026-10-19"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-19-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-19 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-19-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-19-1740.md",
+      "sizeBytes": 5122,
+      "date": "2026-10-19",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-19-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-19-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-19-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-19-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 37737,
+      "date": "2026-10-19",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-19-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-19-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-19-1740-jobs.json",
+      "sizeBytes": 5154,
+      "date": "2026-10-19",
+      "time": "17:40"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-18-1829.md",
@@ -2157,6 +2388,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-18-polska-swiat.pdf",
       "sizeBytes": 83607,
       "date": "2026-10-18"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-18-1536.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-18 15:36 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-18-1536.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-18-1536.md",
+      "sizeBytes": 6325,
+      "date": "2026-10-18",
+      "time": "15:36"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-18-1536-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-18-1536-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-18-1536-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-18-1536-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39421,
+      "date": "2026-10-18",
+      "time": "15:36"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-18-1536-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-18-1536-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-18-1536-jobs.json",
+      "sizeBytes": 6991,
+      "date": "2026-10-18",
+      "time": "15:36"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-17-2101.md",
@@ -2417,6 +2681,39 @@
       "date": "2026-10-17"
     },
     {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-17-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-17 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-17-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-17-1740.md",
+      "sizeBytes": 5886,
+      "date": "2026-10-17",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-17-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-17-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-17-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-17-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 37800,
+      "date": "2026-10-17",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-17-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-17-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-17-1740-jobs.json",
+      "sizeBytes": 6077,
+      "date": "2026-10-17",
+      "time": "17:40"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-10-16-2258.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -2600,6 +2897,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-10-16/podcast.mp3",
       "sizeBytes": 2771209,
       "date": "2026-10-16"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-16-1549.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-16 15:49 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-16-1549.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-16-1549.md",
+      "sizeBytes": 5255,
+      "date": "2026-10-16",
+      "time": "15:49"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-16-1549-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-16-1549-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-16-1549-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-16-1549-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 37804,
+      "date": "2026-10-16",
+      "time": "15:49"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-16-1549-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-16-1549-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-16-1549-jobs.json",
+      "sizeBytes": 5628,
+      "date": "2026-10-16",
+      "time": "15:49"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-15-2112.md",
@@ -2798,6 +3128,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-10-15/podcast.mp3",
       "sizeBytes": 3173510,
       "date": "2026-10-15"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-15-1546.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-15 15:46 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-15-1546.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-15-1546.md",
+      "sizeBytes": 6867,
+      "date": "2026-10-15",
+      "time": "15:46"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-15-1546-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-15-1546-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-15-1546-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-15-1546-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39569,
+      "date": "2026-10-15",
+      "time": "15:46"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-15-1546-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-15-1546-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-15-1546-jobs.json",
+      "sizeBytes": 7257,
+      "date": "2026-10-15",
+      "time": "15:46"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-14-2104.md",
@@ -3026,6 +3389,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-14-polska-swiat.pdf",
       "sizeBytes": 88829,
       "date": "2026-10-14"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-14-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-14 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-14-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-14-1740.md",
+      "sizeBytes": 6816,
+      "date": "2026-10-14",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-14-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-14-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-14-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-14-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39521,
+      "date": "2026-10-14",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-14-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-14-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-14-1740-jobs.json",
+      "sizeBytes": 7238,
+      "date": "2026-10-14",
+      "time": "17:40"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-13-2057.md",
@@ -3306,6 +3702,39 @@
       "date": "2026-10-13"
     },
     {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-13-1740.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-13 17:40 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-13-1740.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-13-1740.md",
+      "sizeBytes": 3728,
+      "date": "2026-10-13",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-13-1740-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-13-1740-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-13-1740-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-13-1740-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 36523,
+      "date": "2026-10-13",
+      "time": "17:40"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-13-1740-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-13-1740-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-13-1740-jobs.json",
+      "sizeBytes": 3299,
+      "date": "2026-10-13",
+      "time": "17:40"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-10-12-2102.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -3500,6 +3929,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-12-polska-swiat.pdf",
       "sizeBytes": 82868,
       "date": "2026-10-12"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-12-2055.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-12 20:55 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-12-2055.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-12-2055.md",
+      "sizeBytes": 5998,
+      "date": "2026-10-12",
+      "time": "20:55"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-12-2055-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-12-2055-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-12-2055-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-12-2055-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 38329,
+      "date": "2026-10-12",
+      "time": "20:55"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-12-2055-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-12-2055-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-12-2055-jobs.json",
+      "sizeBytes": 6112,
+      "date": "2026-10-12",
+      "time": "20:55"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-11-1203.md",
@@ -3811,6 +4273,39 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-10-10-polska-swiat.pdf",
       "sizeBytes": 85656,
       "date": "2026-10-10"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-10-10-1542.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-10-10 15:42 CEST",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-10-10-1542.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-10-10-1542.md",
+      "sizeBytes": 5274,
+      "date": "2026-10-10",
+      "time": "15:42"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-10-1542-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-10-10-1542-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-10-10-1542-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-10-10-1542-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 38162,
+      "date": "2026-10-10",
+      "time": "15:42"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-10-10-1542-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-10-10-1542-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-10-10-1542-jobs.json",
+      "sizeBytes": 4994,
+      "date": "2026-10-10",
+      "time": "15:42"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-10-09-2101.md",
@@ -34831,7 +35326,7 @@
       "title": "Topic Index: llm-ai-jobs-wroclaw",
       "path": "research/llm-ai-jobs-wroclaw/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/index.md",
-      "sizeBytes": 170083
+      "sizeBytes": 199536
     },
     {
       "id": "research/llm-ai-jobs-wroclaw/backlog.md",
@@ -34840,7 +35335,7 @@
       "title": "Topic Backlog: llm-ai-jobs-wroclaw",
       "path": "research/llm-ai-jobs-wroclaw/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/backlog.md",
-      "sizeBytes": 30892
+      "sizeBytes": 33721
     }
   ]
 }

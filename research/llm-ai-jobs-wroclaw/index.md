@@ -1,6 +1,251 @@
 # Topic Index: llm-ai-jobs-wroclaw
 
-Last updated: 2026-10-09 17:40 CEST
+Last updated: 2026-12-24 01:40 CET
+
+## Recent report 2026-12-24 01:40
+
+Runda dodała JobNonStop Inżynier ds. AI z jawnymi widełkami, aktywny klaster Opery wokół AI Security i on-device inference oraz nowe karty ITDS, NATEK i PeopleMore dla LLM/RAG/agentów. [Raport](runs/2026-12-24-0140.md).
+
+### Material changes
+
+- JobNonStop: nowa rola Wrocław/remote, produkcyjne ML/LLM/MLOps; 16–35 tys. PLN brutto UoP lub 22–45 tys. PLN B2B miesięcznie zależnie od poziomu.
+- Opera: hub pokazuje cztery aktywne role AI/model internals we Wrocławiu/Warszawie, w tym AI Security i On-Device Inference & GPU Kernels.
+- ITDS: aktywna karta Senior Python AI Engineer – LLM & RAG, remote Polska z wizytą we Wrocławiu najwyżej raz w miesiącu.
+- NATEK i PeopleMore: nowe/świeżo potwierdzone role senior AI/LLM z multi-agent, Claude/Azure OpenAI lub niemieckim B2.
+
+## Seen Opportunities Added 2026-12-24 01:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/jobnonstop-inzynier-ds-ai-wroclaw-ai | JobNonStop | Inżynier ds. AI | Wrocław + inne / zdalnie lub hybrydowo | 2026-12-24-0140 | 2026-12-24-0140 | Open | LLM/RAG, agenci, MLOps; 16–45 tys. PLN miesięcznie zależnie od umowy i poziomu. | [Just Join IT](https://justjoin.it/job-offer/jobnonstop-inzynier-ds-ai-wroclaw-ai) |
+| https://jobs.opera.com/locations/wroclaw | Opera | Senior Engineer, AI Security & Model Internals; Senior Engineer, On-Device Inference & GPU Kernels | Wrocław/Warszawa / hybrydowo | 2026-12-24-0140 | 2026-12-24-0140 | Open | Bezpieczeństwo AI, model internals, on-device inference i GPU kernels; brak widełek. | [Opera](https://jobs.opera.com/locations/wroclaw) |
+| https://www.pracuj.pl/praca/senior-python-ai-engineer-llm-rag-wroclaw,oferta,1005222273 | ITDS | Senior Python AI Engineer – LLM & RAG | Polska / remote, Wrocław najwyżej raz w miesiącu | 2026-12-24-0140 | 2026-12-24-0140 | Open | LLM, GenAI, RAG, agenci; brak widełek. | [Pracuj.pl](https://www.pracuj.pl/praca/senior-python-ai-engineer-llm-rag-wroclaw,oferta,1005222273) |
+| https://www.pracuj.pl/praca/senior-ai-engineer-wroclaw,oferta,1005242623 | NATEK | Senior AI Engineer | Wrocław / model do potwierdzenia | 2026-12-24-0140 | 2026-12-24-0140 | Open | Claude, Azure OpenAI, multi-agent; brak widełek. | [Pracuj.pl](https://www.pracuj.pl/praca/senior-ai-engineer-wroclaw,oferta,1005242623) |
+| https://firstmonday.ai/jobs/senior-llm-ai-engineer-german-b2-peoplemore-de4c9d99 | PeopleMore | Senior LLM / AI Engineer (German B2) | Polska / remote | 2026-12-24-0140 | 2026-12-24-0140 | Open | Senior LLM/AI, niemiecki B2; brak widełek. | [FirstMonday](https://firstmonday.ai/jobs/senior-llm-ai-engineer-german-b2-peoplemore-de4c9d99) |
+
+## Recent report 2026-10-24 17:40
+
+Runda dodała kanoniczną kartę Opera AI Engineer we Wrocławiu oraz SNI Fullstack Developer (Claude Code) z GenAI/RAG/agentic/MCP i 100% remote. [Raport](runs/2026-10-24-1740.md).
+
+### Material changes
+
+- Opera: nowa hybrydowa rola AI Engineer we Wrocławiu, Python/ML/LLM/neural networks i AI Engine Composer.
+- SNI: nowa karta Fullstack Developer (Claude Code), 100% remote, agentic applications, RAG, vLLM i MCP; 3 stanowiska ze startem w październiku.
+
+## Seen Opportunities Added 2026-10-24 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://jobs.opera.com/jobs/8568250-ai-engineer | Opera | AI Engineer | Wrocław / hybrydowo | 2026-10-24-1740 | 2026-10-24-1740 | Open / rekrutacja ciągła | Python, ML, LLM, sieci neuronowe, AI Engine Composer i research; brak widełek. | [Opera](https://jobs.opera.com/jobs/8568250-ai-engineer) |
+| https://www.sniconsulting.net/job/plfs2609/ | SNI | Fullstack Developer (Claude Code) | Wrocław, Kraków, Gdańsk, Warszawa / 100% remote | 2026-10-24-1740 | 2026-10-24-1740 | Open / start październik 2026 | GenAI, RAG, agenci, vLLM, MCP; 3 stanowiska teraz i 3–6 później; brak widełek. | [SNI](https://www.sniconsulting.net/job/plfs2609/) |
+
+## Recent report 2026-10-23 17:40
+
+Runda odświeżyła SNI Senior AI/LLM Engineer (Wrocław, 3 dni biuro / 50–70% remote) oraz dodała WorkMotion AI Engineer, NVIDIA LLM Integration i ITDS Senior AI Infrastructure Engineer. [Raport](runs/2026-10-23-1740.md).
+
+### Material changes
+
+- SNI: zaktualizowana polityka pracy i szczegóły kanonicznej karty pracodawcy.
+- WorkMotion: nowa pełnoetatowa rola remote Poland, od 45 000 EUR brutto rocznie.
+- NVIDIA: nowa rola remote Poland na styku CUDA-X, LLM i agentic AI.
+- ITDS: nowy/ponownie wykryty wrocławski profil infrastruktury LLM/RAG, 40 000–60 000 PLN brutto UoP.
+
+## Seen Opportunities Added 2026-10-23 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://www.sniconsulting.net/job/plda2615/ | SNI | Senior AI/LLM Engineer | Wrocław / 3 dni biuro, 50–70% remote | 2026-10-16-1549 | 2026-10-23-1740 | Open / kontrakt do 31.12 | Zaktualizowana karta pracodawcy; agenci, RAG, AI applications. | [SNI](https://www.sniconsulting.net/job/plda2615/) |
+| https://poland-devjobs.com/jobs/workmotion-ai-engineer-agentic-systems-llm-services-ma8kv5a | WorkMotion | AI Engineer (agentic systems & LLM services) | Remote Poland | 2026-10-23-1740 | 2026-10-23-1740 | Open / status do potwierdzenia | Agentic systems, LLM services; od 45 000 EUR brutto/rok. | [Poland Dev Jobs](https://poland-devjobs.com/jobs/workmotion-ai-engineer-agentic-systems-llm-services-ma8kv5a) |
+| https://www.greatrobots.ai/jobs/senior-math-libraries-engineer-llm-integration-and-developer-experience-at-nvidi-6e0000 | NVIDIA | Senior Math Libraries Engineer - LLM Integration and Developer Experience | Polska / remote | 2026-10-23-1740 | 2026-10-23-1740 | Open / ATS do potwierdzenia | CUDA-X, LLM/agentic workflows; 221 250–507 000 PLN/rok zależnie od poziomu. | [Great Robots](https://www.greatrobots.ai/jobs/senior-math-libraries-engineer-llm-integration-and-developer-experience-at-nvidi-6e0000) |
+| https://www.atlantisjobs.pl/praca/devops/senior-ai-infrastructure-engineer-llm-retrieval-systems-8362 | ITDS | Senior AI Infrastructure Engineer – LLM & Retrieval Systems | Wrocław / stacjonarnie | 2026-10-23-1740 | 2026-10-23-1740 | Open / mirror do potwierdzenia | Produkcyjne RAG, Kubernetes/GPU, AWS; 40 000–60 000 PLN brutto UoP. | [AtlantisJobs](https://www.atlantisjobs.pl/praca/devops/senior-ai-infrastructure-engineer-llm-retrieval-systems-8362) |
+
+## Recent report 2026-10-22 17:40
+
+Runda dodała UNIVIO AI Engineer we Wrocławiu z agentami/LLM i jawną stawką 30,86–43,72 USD netto/h B2B oraz Speechify Software Engineer, AI Data dla Wrocławia/remote Poland. [Raport](runs/2026-10-22-1740.md).
+
+### Material changes
+
+- UNIVIO: nowa karta AI Engineer, agenci AI, integracje LLM, monitoring kosztów; termin 22.10.2026.
+- Speechify: nowa karta Software Engineer, AI Data, Wrocław/remote Poland, opublikowana 20.10.2026.
+
+## Seen Opportunities Added 2026-10-22 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/univio-ai-engineer-wroclaw-ai | UNIVIO | AI Engineer | Wrocław / model do potwierdzenia | 2026-10-22-1740 | 2026-10-22-1740 | Open / termin 22.10 | Agenci AI, integracje LLM, automatyzacja, monitoring kosztów; 30,86–43,72 USD netto/h B2B. | [Just Join IT](https://justjoin.it/job-offer/univio-ai-engineer-wroclaw-ai) |
+| https://poland-devjobs.com/jobs/speechify-software-engineer-ai-data-wroclaw-poland-zjjrf9t | Speechify | Software Engineer, AI Data | Wrocław / remote Poland | 2026-10-22-1740 | 2026-10-22-1740 | Open / termin niepodany | Produkt AI/text-to-speech, rola data/platform; brak widełek. | [Poland Dev Jobs](https://poland-devjobs.com/jobs/speechify-software-engineer-ai-data-wroclaw-poland-zjjrf9t) |
+
+## Recent report 2026-10-21 17:40
+
+Runda dodała dwie karty Itransition we Wrocławiu (Lead AI Engineer oraz AI-Native Engineer .NET), odświeżyła Yard Corporate Applied AI Engineer i Sii Forward Deployed AI Engineer oraz dodała Link Group Senior AI Full Stack Engineer. [Raport](runs/2026-10-21-1740.md).
+
+### Material changes
+
+- Itransition: nowe role wokół produkcyjnych LLM, RAG, agentów, ewaluacji i AI SDLC.
+- Yard Corporate: Applied AI Engineer z LLM/agentic AI, PyTorch i widełkami 7 972,67–14 806,38 EUR/mies.
+- Sii: Forward Deployed AI Engineer z LLM/RAG i remote Poland.
+- Link Group: Senior AI Full Stack Engineer z Azure AI i widełkami 31,89–35,31 EUR/h.
+
+## Seen Opportunities Added 2026-10-21 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/itransition-lead-ai-engineer-wroclaw-ai | Itransition | Lead AI Engineer | Wrocław / remote | 2026-10-21-1740 | 2026-10-21-1740 | Open / termin niepodany | Python, LLM platforms, RAG, agents, LangGraph, ewaluacja i produkcja. | [Just Join IT](https://justjoin.it/job-offer/itransition-lead-ai-engineer-wroclaw-ai) |
+| https://justjoin.it/job-offer/itransition-ai-native-engineer-net--wroclaw-ai | Itransition | AI-Native Engineer (.NET) | Wrocław / remote | 2026-10-21-1740 | 2026-10-21-1740 | Open / termin niepodany | AI SDLC, integracja modeli, prompt engineering, ewaluacja i monitoring. | [Just Join IT](https://justjoin.it/job-offer/itransition-ai-native-engineer-net--wroclaw-ai) |
+| https://justjoin.it/job-offer/yard-corporate-applied-ai-engineer-wroclaw-ai | Yard Corporate | Applied AI Engineer | Wrocław +4 / remote | 2026-10-21-1740 | 2026-10-21-1740 | Open / 27 dni | LLM, agentic AI, PyTorch; 7 972,67–14 806,38 EUR/mies. | [Just Join IT](https://justjoin.it/job-offer/yard-corporate-applied-ai-engineer-wroclaw-ai) |
+| https://justjoin.it/job-offer/sii-forward-deployed-ai-engineer-f-m-x--wroclaw-ai | Sii | Forward Deployed AI Engineer (f/m/x) | Wrocław +13 / remote | 2026-10-21-1740 | 2026-10-21-1740 | Open / 12 dni | LLM, RAG, Python, Streamlit i wdrożenia u klientów. | [Just Join IT](https://justjoin.it/job-offer/sii-forward-deployed-ai-engineer-f-m-x--wroclaw-ai) |
+| https://justjoin.it/job-offer/link-group-senior-ai-full-stack-engineer-python-azure-ai--wroclaw-ai | Link Group | Senior AI Full Stack Engineer (Python & Azure AI) | Wrocław +9 / remote | 2026-10-21-1740 | 2026-10-21-1740 | Open / 12 dni | Python, Azure AI, FastAPI/Flask; 31,89–35,31 EUR/h B2B. | [Just Join IT](https://justjoin.it/job-offer/link-group-senior-ai-full-stack-engineer-python-azure-ai--wroclaw-ai) |
+
+## Recent report 2026-10-20 17:40
+
+Runda odświeżyła Scalo Senior Java Developer (AI) z terminem 18.11 i 100% remote oraz dodała świeże sygnały EPAM Senior Platform Engineer – Generative AI, Cerebre Senior AI Engineer (Generative AI / LLM Systems) i Gamefound AI Process Automation Specialist. SQUAD Applied Scientist (LLM) pozostaje aktywny. [Raport](runs/2026-10-20-1740.md).
+
+### Material changes
+
+- Scalo: termin przesunięty na 18.11.2026; 100% remote i 150–160 PLN/h + VAT B2B pozostają jawne.
+- EPAM: świeży wrocławski mirror platformowej roli Generative AI z AWS AgentCore i LangGraph.
+- Cerebre: nowa karta Senior AI Engineer z LLM systems, RAG, vector databases i agentami.
+- Gamefound: nowa lokalna karta AI Process Automation Specialist z widełkami 1 803,74–2 961,37 USD/mies.
+- SQUAD: Applied Scientist (LLM) nadal aktywny; nie dodano duplikatu.
+
+## Seen Opportunities Added 2026-10-20 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://entrypoint-prod.nofluffjobs.com/pl/job/senior-java-developer-ai-scalo-remote | Scalo | Senior Java Developer (AI) | Poland remote / Wrocław | 2026-10-10-1542 | 2026-10-20-1740 | Open / termin 18.11 | Termin przesunięty z 18.10 na 18.11.2026; 150–160 PLN/h B2B; MCP, Spring AI, LangChain4j. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/senior-java-developer-ai-scalo-remote) |
+| https://justjoin.it/job-offers/all-locations/ai#epam-senior-platform-engineer-generative-ai-wroclaw | EPAM Systems | Senior Platform Engineer – Generative AI | Wrocław / remote | 2026-10-20-1740 | 2026-10-20-1740 | Open / około 19 dni | AWS AgentCore, LangGraph, CI/CD i deployment automation; boardowy mirror, kanoniczność do potwierdzenia. | [Just Join IT](https://justjoin.it/job-offers/all-locations/ai) |
+| https://justjoin.it/job-offers/wroclaw/ai#cerebre-senior-ai-engineer | Cerebre | Senior AI Engineer (Generative AI / LLM Systems) | Wrocław +4 / remote | 2026-10-20-1740 | 2026-10-20-1740 | Open / około 17 dni | LLM systems, RAG, vector databases, embeddings, agents i Python. | [Just Join IT](https://justjoin.it/job-offers/wroclaw/ai) |
+| https://justjoin.it/job-offers/wroclaw/ai#gamefound-ai-process-automation-specialist | Gamefound | AI Process Automation Specialist | Wrocław / hybrid | 2026-10-20-1740 | 2026-10-20-1740 | Open / nowa karta | AI automation, Python/JavaScript; 1 803,74–2 961,37 USD/mies. zależnie od kontraktu. | [Just Join IT](https://justjoin.it/job-offers/wroclaw/ai) |
+
+## Recent report 2026-10-19 17:40
+
+Runda dodała Grape Up Senior AI/ML Engineer we Wrocławiu, doprecyzowała zdalną kartę deepsense.ai Senior Machine Learning Engineer (LLMs) oraz dodała lokalną kartę DCG AI Engineer. [Raport](runs/2026-10-19-1740.md).
+
+### Material changes
+
+- Grape Up: nowa rola Senior AI/ML Engineer z GenAI/LLM, RAG, agent frameworks, Bedrock/SageMaker i widełkami 6 854,01–8 435,70 USD netto/mies. B2B.
+- deepsense.ai: Senior Machine Learning Engineer (LLMs) ma potwierdzone 100% remote, Wrocław wśród lokalizacji i termin 29.10.2026.
+- DCG: nowa karta AI Engineer we Wrocławiu z implementacją aplikacji AI/LLM i terminem 28.10.2026; wynagrodzenie wymaga potwierdzenia jednostki.
+
+## Seen Opportunities Added 2026-10-19 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/grape-up-senior-ai-ml-engineer-wroclaw-ai | Grape Up | Senior AI/ML Engineer | Wrocław / model do potwierdzenia | 2026-10-19-1740 | 2026-10-19-1740 | Open / termin 22.10 | GenAI/LLM, RAG, agent frameworks, AWS Bedrock/SageMaker; 6 854,01–8 435,70 USD netto/mies. B2B. | [Just Join IT](https://justjoin.it/job-offer/grape-up-senior-ai-ml-engineer-wroclaw-ai) |
+| https://entrypoint-prod.nofluffjobs.com/pl/job/senior-machine-learning-engineer-llms-deepsense-ai-wroclaw-1 | deepsense.ai | Senior Machine Learning Engineer (LLMs) | Wrocław +4 / 100% remote | 2026-10-08-1740 | 2026-10-19-1740 | Open / termin 29.10 | Doprecyzowane 100% remote i lista lokalizacji; LLM/GenAI, Azure ML, PyTorch/TensorFlow. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/senior-machine-learning-engineer-llms-deepsense-ai-wroclaw-1) |
+| https://justjoin.it/job-offer/dcg-ai-engineer-wroclaw-ai-58277078 | DCG | AI Engineer | Wrocław / model do potwierdzenia | 2026-10-19-1740 | 2026-10-19-1740 | Open / termin 28.10 | Aplikacje AI/LLM, integracje, C#, Java, Azure; widełki na karcie wymagają potwierdzenia jednostki. | [Just Join IT](https://justjoin.it/job-offer/dcg-ai-engineer-wroclaw-ai-58277078) |
+
+## Recent report 2026-10-18 15:36
+
+Runda dodała IN4GE AI Engineer (Wrocław, LLM/RAG/agentic, 130–160 PLN/h B2B, termin 23.10), Link Group Senior Data Scientist – GenAI (termin 30.10, widełki USD brutto/mies.), Itransition AI Solutions Engineer (AWS Bedrock i systemy agentowe) oraz Struct4 LLM Engineer (vLLM/GPU inference, do 190 PLN/h B2B, 100% remote). [Raport](runs/2026-10-18-1536.md).
+
+### Material changes
+
+- IN4GE: nowa odrębna karta AI Engineer z LLM/RAG/agentic orchestration i terminem 23.10.2026.
+- Link Group: nowa karta Senior Data Scientist – GenAI z produkcyjnym RAG i terminem 30.10.2026.
+- Itransition: nowa karta AI Solutions Engineer z AWS Bedrock, tool callingiem i systemami agentowymi.
+- Struct4: nowa karta LLM Engineer z vLLM, GPU inference i limitem 190 PLN/h netto B2B.
+
+## Seen Opportunities Added 2026-10-18 15:36
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/in4ge-sp-z-o-o--ai-engineer-wroclaw-ai-93e9c7f6 | IN4GE | AI Engineer | Wrocław / model do potwierdzenia | 2026-10-18-1536 | 2026-10-18-1536 | Open / termin 23.10 | LLM, RAG, agentic orchestration, LangGraph/LangChain; 130–160 PLN netto/h B2B. | [Just Join IT](https://justjoin.it/job-offer/in4ge-sp-z-o-o--ai-engineer-wroclaw-ai-93e9c7f6) |
+| https://justjoin.it/job-offer/link-group-senior-data-scientist---genai-wroclaw-data | Link Group | Senior Data Scientist – GenAI | Wrocław / model do potwierdzenia | 2026-10-18-1536 | 2026-10-18-1536 | Open / termin 30.10 | Produkcyjne LLM, RAG, vector/hybrid search; 6 112,58–6 549,20 USD brutto/mies. | [Just Join IT](https://justjoin.it/job-offer/link-group-senior-data-scientist---genai-wroclaw-data) |
+| https://justjoin.it/job-offer/itransition-ai-solutions-engineer-wroclaw-ai | Itransition | AI Solutions Engineer | Wrocław / remote | 2026-10-18-1536 | 2026-10-18-1536 | Open / termin niepodany | Agentic AI, LLM, LangChain/LangGraph, AWS Bedrock, SageMaker; brak widełek. | [Just Join IT](https://justjoin.it/job-offer/itransition-ai-solutions-engineer-wroclaw-ai) |
+| https://justjoin.it/job-offer/struct4-llm-engineer-wroclaw-ai-e8ab28b4 | Struct4 | LLM Engineer | Polska / 100% remote | 2026-10-18-1536 | 2026-10-18-1536 | Open / deadline niepodany | vLLM, RAG, GPU inference, MLOps; do 190 PLN netto/h B2B, 80–90 h/mies. | [Just Join IT](https://justjoin.it/job-offer/struct4-llm-engineer-wroclaw-ai-e8ab28b4) |
+
+## Recent report 2026-10-17 17:40
+
+Runda dodała pilną kartę Connectis AI DevOps we Wrocławiu, odświeżyła Scalo Senior Java Developer (AI) z terminem 18.10 i stawką 150–160 PLN/h B2B oraz potwierdziła zdalny sygnał Svitla Generative AI. [Raport](runs/2026-10-17-1740.md).
+
+### Material changes
+
+- Connectis: nowa karta AI DevOps Engineer, Wrocław, termin 18.10.2026.
+- Scalo: termin 18.10.2026 i stawka 150–160 PLN/h B2B na karcie Senior Java Developer (AI).
+- Svitla: nowy/ponownie widoczny sygnał Senior Full-Stack Developer – Generative AI team.
+
+## Seen Opportunities Added 2026-10-17 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-engineer-connectis--wroclaw | Connectis_ | AI DevOps Engineer | Wrocław / hybrid on demand | 2026-10-17-1740 | 2026-10-17-1740 | Open / pilny | AI/ML delivery, Azure, OpenShift, Kubernetes, MLOps; deadline 18.10.2026. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-engineer-connectis--wroclaw) |
+| https://entrypoint-prod.nofluffjobs.com/pl/job/senior-java-developer-ai-scalo-remote | Scalo | Senior Java Developer (AI) | Poland remote / Wrocław | 2026-10-05-0157 | 2026-10-17-1740 | Open / pilny | 100% remote; MCP, Spring AI, LangChain4j; 150–160 PLN/h B2B; deadline 18.10.2026. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/senior-java-developer-ai-scalo-remote) |
+| https://justjoin.it/job-offers/wroclaw/ai | Svitla Systems | Senior Full-Stack Developer – Generative AI team | Poland remote / Wrocław among locations | 2026-10-17-1740 | 2026-10-17-1740 | Open / status do potwierdzenia | Python, React, Java, GenAI, LLM, Azure; brak widełek. | [Just Join IT](https://justjoin.it/job-offers/wroclaw/ai) |
+
+## Recent report 2026-10-16 15:49
+
+Runda odświeżyła SNI (60% onsite / 40% remote, termin 12.11), Tooploox Senior AI NodeJS Engineer (termin 04.11, widełki 18–28 tys. PLN B2B lub 16–25,5 tys. PLN UoP) oraz pilną ofertę Experis remote Poland z terminem 16.10. [Raport](runs/2026-10-16-1549.md).
+
+### Material changes
+
+- SNI: potwierdzono szczegółowy model hybrydowy we Wrocławiu i termin 12.11.2026.
+- Tooploox: odświeżono termin, tryb 100% remote oraz publiczne widełki.
+- Experis: potwierdzono aktywną kanoniczną ofertę AI Engineer (LLM & Agentic Systems) z terminem 16.10.2026.
+
+## Seen Opportunities Added 2026-10-16 15:49
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://entrypoint-prod.nofluffjobs.com/pl/job/senior-ai-llm-engineer-sni-wroclaw | SNI | Senior AI/LLM Engineer | Wrocław / 60% onsite, 40% remote | 2026-10-16-1549 | 2026-10-16-1549 | Open | Python, Azure OpenAI, LangChain/LangGraph, RAG, agents, evals; deadline 12.11.2026. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/senior-ai-llm-engineer-sni-wroclaw) |
+| https://www.experis.pl/pl/jobb/29215/aiengineerllmagenticsystems | Experis | AI Engineer (LLM & Agentic Systems) | Remote Poland | 2026-10-16-1549 | 2026-10-16-1549 | Open / pilny | LangGraph, RAG, tool calling, evals, observability; deadline 16.10.2026. | [Experis](https://www.experis.pl/pl/jobb/29215/aiengineerllmagenticsystems) |
+
+## Recent report 2026-10-15 15:46
+
+Runda dodała Sigmoidal Senior AI Engineer, świeżą kartę EPAM Senior Platform Engineer dla Enterprise Agent Development Platform oraz boardową kartę DataArt OpenAI API/NLP Enrichment Platform. Accenture GenAI Architect pozostaje watch itemem z historycznym terminem. [Raport](runs/2026-10-15-1546.md).
+
+### Material changes
+
+- Sigmoidal: nowy lokalny sygnał Senior AI Engineer z LLM/RAG/MCP i widełkami 7 666–10 477 USD netto/mies. B2B; termin 01.11.2026.
+- EPAM: nowa rola platformowa wokół pamięci agentów, AgentCore, LangGraph/Strands i governance; termin 29.10.2026.
+- DataArt: karta OpenAI API/NLP Enrichment Platform z widełkami USD; termin 27.09.2026 wymaga potwierdzenia.
+
+## Seen Opportunities Added 2026-10-15 15:46
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/sigmoidal-ai-senior-ai-engineer-wroclaw-python | Sigmoidal AI | Senior AI Engineer | Wrocław / model pracy do potwierdzenia | 2026-10-15-1546 | 2026-10-15-1546 | Open | LLM, RAG, MCP, Claude Code, Python; 7 666,36–10 477,36 USD netto/mies. B2B; deadline 01.11.2026. | [Just Join IT](https://justjoin.it/job-offer/sigmoidal-ai-senior-ai-engineer-wroclaw-python) |
+| https://justjoin.it/job-offer/epam-systems-senior-platform-engineer-wroclaw-devops-974a6be7 | EPAM Systems | Senior Platform Engineer | Wrocław / remote | 2026-10-15-1546 | 2026-10-15-1546 | Open | Enterprise Agent Development Platform, agent memory, AWS AgentCore, LangGraph/Strands, GDPR; deadline 29.10.2026. | [Just Join IT](https://justjoin.it/job-offer/epam-systems-senior-platform-engineer-wroclaw-devops-974a6be7) |
+| https://justjoin.it/job-offer/dataart-senior-ai-ml-engineer-with-openai-api-nlp-enrichment-platform-wroclaw-ai | DataArt | Senior AI ML Engineer with OpenAI API, NLP Enrichment Platform | Wrocław / remote | 2026-10-15-1546 | 2026-10-15-1546 | Status do potwierdzenia | OpenAI API, NLP, Python; 6 736,55–8 083,86 USD netto B2B albo 5 389,24–6 736,55 USD brutto UoP; deadline 27.09.2026. | [Just Join IT](https://justjoin.it/job-offer/dataart-senior-ai-ml-engineer-with-openai-api-nlp-enrichment-platform-wroclaw-ai) |
+| https://justjoin.it/job-offer/accenture-principal-agentic-architecture-enterprise-ai-expert-ai-data--wroclaw-ai | Accenture | GenAI Architect (AI&Data) | Wrocław +3 / hybrid | 2026-10-15-1546 | 2026-10-15-1546 | Status do potwierdzenia | Enterprise agentic AI, MCP/A2A, RAG, evaluation and guardrails; historical deadline 12.07.2026. | [Just Join IT](https://justjoin.it/job-offer/accenture-principal-agentic-architecture-enterprise-ai-expert-ai-data--wroclaw-ai) |
+
+## Recent report 2026-10-14 17:40
+
+Runda dodała Upvanta AI DevOps oraz odświeżyła kanoniczne i statusowe sygnały SNI, ITDS i Addepto. Najpilniejsze terminy to Upvanta 17.10 i ITDS 18.10. [Raport](runs/2026-10-14-1740.md).
+
+### Material changes
+
+- Upvanta: nowa lokalna rola AI DevOps z Azure/Kubernetes/MLOps, termin 17.10.2026.
+- SNI: kanoniczna strona `Senior AI/LLM Engineer`, hybryda 3 dni w biurze we Wrocławiu.
+- ITDS: aktywna karta `Senior AI Security Engineer – Machine Learning & Infrastructure`, termin 18.10.2026, widełki 7 778,07–12 963,44 USD brutto/mies.; tytuł wymaga deduplikacji z wcześniejszą kartą ITDS.
+- Addepto: odświeżona karta `AI Engineer (Python, LLMs)` z widełkami 12 600–19 320 PLN/mies.
+
+## Seen Opportunities Added 2026-10-14 17:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-wroclaw-upvanta-wroclaw | Upvanta | AI DevOps | Wrocław / hybrydowo | 2026-10-14-1740 | 2026-10-14-1740 | Open | AI/ML delivery, Azure, Kubernetes, MLOps; deadline 17.10.2026. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/ai-devops-wroclaw-upvanta-wroclaw) |
+
+## Recent report 2026-10-13 17:40
+
+Runda potwierdziła materialną zmianę w SQUAD: karta `Applied Scientist (LLM)` jest aktywna z nowym terminem 01.11.2026, mimo wcześniejszego terminu 02.10.2026. Zakres nadal obejmuje RAG, multi-agent, edge inference, kwantyzację, fine-tuning i ewaluację safety/alignment. Pozostałe sprawdzone role nie wykazały zmiany.
+
+- [2026-10-13 17:40 - Material update](runs/2026-10-13-1740.md): SQUAD — aktywny deadline 1 listopada 2026.
+
+## Seen Opportunities Added 2026-10-10 15:42
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://nofluffjobs.com/pl/job/senior-java-developer-ai-llm-k-m-neontri-wroclaw | Neontri | Senior Java Developer (AI & LLM) (K/M) | Wrocław / hybrydowo, 1–2 dni/mies. onsite | 2026-10-09-1740 | 2026-10-10-1542 | Open | Ujawnione widełki 135–155 PLN/h + VAT B2B; termin 11.10.2026. | [No Fluff Jobs](https://nofluffjobs.com/pl/job/senior-java-developer-ai-llm-k-m-neontri-wroclaw) |
+| https://www.monterail.com/careers/ai-engineer-freelancer | Monterail | LLM Engineer - Freelancer | Zdalnie z Polski; siedziba Wrocław | 2026-10-10-1542 | 2026-10-10-1542 | Open | Nowa kanoniczna strona; B2B, part-time/full-time, LLM/RAG/vector search, brak publicznej stawki. | [Monterail](https://www.monterail.com/careers/ai-engineer-freelancer) |
+
+## Current Understanding
+
+Runda `2026-10-10-1542`: Neontri poprawił przejrzystość wynagrodzenia, a Monterail dostarczył nowy, kanonicznie potwierdzony sygnał zdalnej pracy przy produkcyjnych integracjach LLM/RAG.
+
+### Material changes
+
+- 2026-10-10 15:42: Neontri ujawnił widełki 135–155 PLN/h + VAT B2B; dodano Monterail LLM Engineer - Freelancer.
 
 ## Seen Opportunities Added 2026-10-09 17:40
 
@@ -447,7 +692,7 @@ only when something meaningful changes.
 | tooploox-lead-ai-engineer-wroclaw-warsaw-remote-poland | Tooploox | Lead AI Engineer | Wrocław / Warsaw / remote Poland | 2026-06-25-1741 | 2026-06-25-1741 | Open | Initial capture: official Tooploox Teamtailor role; `24 000-32 000 PLN B2B` or `21 000-29 000 PLN UoP`; `Fully Remote` from Poland with `Wrocław Office` and `Warsaw Office`; `AI Agentic systems`, `RAG`, `Multi-Agent`, `MCP Servers`, `LLM APIs`, `LangChain`, `LlamaIndex`, `NodeJS` and `TypeScript`. | [Tooploox](https://tooploox.teamtailor.com/jobs/7213707-lead-ai-engineer) |
 | sni-llm-engineer-remote-poland | SNI | LLM Engineer | Warsaw +4 / remote Poland | 2026-06-25-1741 | 2026-06-25-1741 | Open | Initial capture: public Just Join IT role; `160-180 PLN net / h B2B`; `Remote`; end-to-end `Generative AI` in `Python`, `LangGraph`, `tool/function calling`, `MCP`, `multi-agent orchestration`, advanced `RAG`, memory architectures, hallucination evals, guardrails, `Azure OpenAI` and `Azure AI Foundry`. | [Just Join IT](https://justjoin.it/job-offer/sni-llm-engineer-warszawa-ai) |
 | harvey-nash-ai-platform-engineer-agentic-systems-wroclaw-hybrid | Harvey Nash Technology | AI Platform Engineer (Agentic Systems) | Wrocław hybrid | 2026-06-25-1741 | 2026-06-25-1741 | Open | Initial capture: public Just Join IT role from a recruitment intermediary; `Wrocław, hybrid (1 day per week in the office)`; `170-190 PLN net + VAT / h B2B`; agent orchestration layer on `AWS Lambda`, `SQS`, `Bedrock Agents`, `Action Groups`, `Knowledge Bases`, `OpenSearch`, `S3`, `RAG` and `GitLab CI/CD`. | [Just Join IT](https://justjoin.it/job-offer/harvey-nash-technology-ai-platform-engineer-agentic-systems--wroclaw-devops) |
-| tooploox-senior-ai-nodejs-engineer-wroclaw-warsaw-remote-poland | Tooploox | Senior AI NodeJS Engineer | Wrocław / Warsaw / remote Poland | 2026-06-26-0142 | 2026-06-26-0142 | Open | Initial capture: official Tooploox Teamtailor role; `18 000-28 000 PLN B2B` or `16 000-25 500 PLN UoP`; `Fully Remote` from Poland with `Wrocław Office` and `Warsaw Office`; `AI Agents`, `RAG`, `Multi-Agents`, `MCP Servers`, `OpenAI`, `Anthropic`, `LangChain`, `LlamaIndex`, fine-tuning and evaluation. | [Tooploox](https://tooploox.teamtailor.com/jobs/6620461-senior-ai-nodejs-engineer) |
+| tooploox-senior-ai-nodejs-engineer-wroclaw-warsaw-remote-poland | Tooploox | Senior AI NodeJS Engineer | Wrocław / Warsaw / remote Poland | 2026-06-26-0142 | 2026-10-16-1549 | Open | 2026-10-16-1549: public No Fluff Jobs card shows deadline `04.11.2026`, 100% remote and `18 000-28 000 PLN + VAT B2B` or `16 000-25 500 PLN UoP`; AI Agents, RAG, Multi-Agents, MCP, OpenAI, Anthropic, LangChain/LlamaIndex, fine-tuning and evaluation. | [Tooploox](https://tooploox.teamtailor.com/jobs/6620461-senior-ai-nodejs-engineer) / [No Fluff Jobs](https://nofluffjobs.com/pl/job/senior-ai-nodejs-engineer-tooploox-wroclaw-1) |
 | addepto-ai-solution-architect-wroclaw-remote | Addepto | AI Solution Architect | Wrocław + remote Poland | 2026-06-26-0142 | 2026-06-26-0142 | Open | Initial capture: official Addepto role; `28 560-34 440 PLN B2B`; `Wroclaw` plus other cities and `Remote`; `Machine Learning`, `LLM`, `Cloud`, `Agentic AI`, `Python`, `MLOps` and `Generative AI` with end-to-end enterprise architecture scope. | [Addepto](https://addepto.com/career/ai-solution-architect/) |
 | tmobile-t-hub-devops-engineer-ai-solutions-remote-poland-hybrid-warsaw | T-Mobile | T Hub – DevOps Engineer (AI Solutions) | Remote Poland / hybrid Warsaw | 2026-06-26-0142 | 2026-06-26-0142 | Open | Initial capture: direct-employer Pracuj.pl role with new active URL `1004901950`; valid to `15 Jul`; `Whole Poland (remote work)` plus `home office work, hybrid work`; the role family is explicitly labeled `AI Solutions` and earlier public mirrors of the same title described RAG-oriented AI operations. | [Pracuj.pl](https://www.pracuj.pl/praca/t-hub-devops-engineer-ai-solutions-warszawa-marynarska-12%2Coferta%2C1004901950) |
 | acaisoft-backend-ai-engineer-remote-poland | ACAISOFT POLAND Sp. z o.o. | Backend / AI Engineer | Remote Poland | 2026-06-26-0142 | 2026-06-26-0142 | Open | Initial capture: direct-employer Pracuj.pl role; `28 560-40 320 PLN netto (+ VAT) / mies. B2B`; `Whole Poland (remote work)`; public mirrors describe a multi-agent backend on `Python`, `FastAPI`, `ECS`, `Fargate`, `Lambda`, `DynamoDB`, `Bedrock` and `Nova`. | [Pracuj.pl](https://www.pracuj.pl/praca/backend-ai-engineer-warszawa-aleja-niepodleglosci-18%2Coferta%2C1004871582) |
@@ -605,6 +850,7 @@ only when something meaningful changes.
 
 ## Recent Reports
 
+- [2026-10-12 20:55 CEST](runs/2026-10-12-2055.md)
 - [2026-10-05 15:41 CEST](runs/2026-10-05-1541.md)
 - [2026-10-05 01:57 CEST](runs/2026-10-05-0157.md)
 - [2026-10-02 17:40 CEST](runs/2026-10-02-1740.md)
@@ -659,6 +905,16 @@ only when something meaningful changes.
 | https://entrypoint-prod.nofluffjobs.com/pl/job/generative-ai-machine-learning-engineer-llm-rag-ai-agents-square-one-resources-remote | Square One Resources | Generative AI / Machine Learning Engineer | Poland remote / Dolnośląskie | 2026-10-05-0157 | 2026-10-05-0157 | Open | LLM/RAG/agents with Python, PyTorch, Azure and microservices. | [No Fluff Jobs](https://entrypoint-prod.nofluffjobs.com/pl/job/generative-ai-machine-learning-engineer-llm-rag-ai-agents-square-one-resources-remote) |
 
 ## Review Notes
+
+- 2026-10-12: Yard Corporate opened a 100% onsite Wrocław AI/LLM security role with EUR-denominated UoP salary; TU Europa remains active through 28 October; SQUAD's Applied Scientist card is still live despite the earlier 2 October deadline.
+
+## Seen Opportunities Added 2026-10-12
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/yard-corporate-senior-product-security-engineer-wroclaw-security | Yard Corporate | Senior Product Security Engineer – AI & LLM | Wrocław / 100% onsite | 2026-10-12-2055 | 2026-10-12-2055 | Open | AI/LLM security, agents, MCP, threat modeling and guardrails; 7 980,85–11 401,21 EUR gross/month UoP; deadline 31.10.2026. | [Just Join IT](https://justjoin.it/job-offer/yard-corporate-senior-product-security-engineer-wroclaw-security) |
+| https://www.pracuj.pl/praca/ai-engineer-wroclaw-generala-wladyslawa-sikorskiego-26%2Coferta%2C1005121278 | TU Europa | AI Engineer | Wrocław / hybrid | 2026-10-12-2055 | 2026-10-12-2055 | Open | GenAI/LLM, RAG, vector DB, agents, evaluation, safety and observability; UoP; deadline 28.10.2026. | [Pracuj.pl](https://www.pracuj.pl/praca/ai-engineer-wroclaw-generala-wladyslawa-sikorskiego-26%2Coferta%2C1005121278) |
+| https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai | SQUAD | Applied Scientist (LLM) | Wrocław / hybrid | 2026-07-07-1732 | 2026-10-12-2055 | Open | Aktualna karta nadal aktywna mimo wcześniejszego deadline’u 02.10.2026; fine-tuning, PEFT/LoRA, edge inference, RAG, multi-agent i ewaluacja. | [Just Join IT](https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai) |
 
 - 2026-09-08: Just Join IT board contracted from 185 to 130 offers, `AI Transformation Lead` dropped off the current surface, and the clearest current Wrocław leads are HIBERUS and KYOTU.
 - 2026-08-04: Today's sweep added a new DataArt LLM orchestration role, a live deepsense.ai Senior Machine Learning Engineer (LLMs) card, and two Spyrosoft signals (Azure delivery and Lead AI Consultant); public salary now spans CHF, PLN and board-only snapshots in the same cluster.

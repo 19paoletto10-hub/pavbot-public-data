@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-22",
+  "runTime": "17:40",
+  "executiveSummary": "Runda jest materialna: pojawiła się lokalna karta UNIVIO AI Engineer z wyraźnym zakresem agentów, integracji LLM i monitoringu kosztów oraz nowy sygnał Speechify Software Engineer, AI Data dla Wrocławia/remote Poland. UNIVIO wyróżnia się jawną stawką 30,86–43,72 USD netto/h B2B i terminem 22.10.2026. Speechify jest świeżą rolą produktowo-inżynierską przy platformie AI/data, ale bez publicznych widełek.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "AI Engineer",
+      "company": "UNIVIO",
+      "location": "Wrocław, Strzegomska 2/4; karta wymienia też inne miasta, model pracy wymaga potwierdzenia.",
+      "workMode": "Wrocław",
+      "compensation": "30,86–43,72 USD netto/h B2B.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "agenci AI, automatyzacja procesów, integracje z LLM, narzędzia developerskie, monitoring kosztów i bezpieczne użycie AI; Python, AWS/Azure, CI/CD, Docker i Kubernetes.",
+      "whyInteresting": "praktyczna rola łączy budowę agentów i integracji LLM z operacyjną stroną wdrożeń oraz governance.",
+      "uncertainty": "karta boardowa nie opisuje szczegółowo projektu ani pełnej polityki hybrydowej; termin wskazany na 22.10.2026.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/univio-ai-engineer-wroclaw-ai"
+      ],
+      "tags": [
+        "LLM",
+        "Python",
+        "AWS",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Software Engineer, AI Data",
+      "company": "Speechify",
+      "location": "Wrocław, Poland; remote Poland; pełny etat.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "inżynieria danych dla produktu AI firmy rozwijającej rozwiązania text-to-speech; rola jest bliżej AI data/platform niż klasycznego LLM application engineering.",
+      "whyInteresting": "świeża, bezpośrednio produktowa karta z Wrocławiem i pracą zdalną w Polsce; warto sprawdzić, czy zakres obejmuje pipeline’y treningowe/inference, a nie wyłącznie dane aplikacyjne.",
+      "uncertainty": "użyte źródło jest publicznym agregatorem i wskazuje weryfikację na stronie Speechify; szczegółowy stack i kontrakt wymagają potwierdzenia na stronie pracodawcy.",
+      "sourceURLs": [
+        "https://poland-devjobs.com/jobs/speechify-software-engineer-ai-data-wroclaw-poland-zjjrf9t"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    }
+  ],
+  "changes": [
+    "UNIVIO: nowa karta AI Engineer z lokalizacją Wrocław, agentami/LLM i jawną stawką B2B.",
+    "Speechify: nowa karta Software Engineer, AI Data, opublikowana 20.10.2026, z remote Poland i Wrocławiem.",
+    "SNI, Grape Up i SQUAD zostały sprawdzone; nie wykryto nowej materialnej zmiany względem ostatnich zapisów."
+  ],
+  "risks": [],
+  "recommendedActions": [],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "UNIVIO — AI Engineer",
+      "url": "https://justjoin.it/job-offer/univio-ai-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Speechify — Software Engineer, AI Data",
+      "url": "https://poland-devjobs.com/jobs/speechify-software-engineer-ai-data-wroclaw-poland-zjjrf9t",
+      "status": "checked"
+    },
+    {
+      "title": "SNI — Senior AI/LLM Engineer",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-ai-llm-engineer-sni-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Grape Up — Senior AI/ML Engineer",
+      "url": "https://justjoin.it/job-offer/grape-up-senior-ai-ml-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "SQUAD — Applied Scientist (LLM)",
+      "url": "https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai",
+      "status": "checked"
+    }
+  ]
+}

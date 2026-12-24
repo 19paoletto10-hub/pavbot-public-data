@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-10-19",
+  "runTime": "17:40",
+  "executiveSummary": "Runda jest materialna. Grape Up otworzył silną rolę Senior AI/ML Engineer we Wrocławiu, łączącą GenAI/LLM, RAG, agent frameworks, Bedrock i SageMaker, z widełkami 6 854,01–8 435,70 USD netto/mies. B2B. DCG ma nową kartę AI Engineer we Wrocławiu z implementacją aplikacji i usług wykorzystujących AI/LLM oraz widełkami 38,35–44,74 USD netto/mies. B2B, ale jednostka wynagrodzenia wygląda na błąd źródła i wymaga potwierdzenia. deepsense.ai doprecyzował aktywną kartę Senior Machine Learning Engineer (LLMs): 100% remote, Wrocław wśród lokalizacji, termin 29.10.2026 i szeroki produkcyjny stack ML/LLM.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Grape Up — Senior AI/ML Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław, Jaworska 11–13; model pracy do potwierdzenia.",
+      "workMode": "Wrocław",
+      "compensation": "6 854,01–8 435,70 USD netto/mies. B2B; alternatywnie 5 799,55–7 117,63 USD brutto/mies. UoP.",
+      "seniority": "Senior",
+      "fitSummary": "GenAI/LLM, RAG architecture, agent frameworks, AWS Bedrock, SageMaker i produkcyjne ML engineering.",
+      "whyInteresting": "bardzo mocne połączenie lokalizacji Wrocław z praktycznym wdrażaniem systemów agentowych i RAG na chmurze.",
+      "uncertainty": "szczegółowy remote policy nie jest jednoznaczny na karcie.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/grape-up-senior-ai-ml-engineer-wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI",
+        "AWS"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "deepsense.ai — Senior Machine Learning Engineer (LLMs)",
+      "company": "Nieznana firma",
+      "location": "100% remote; Wrocław, Bydgoszcz, Warszawa, Poznań, Gdańsk, Łódź, Kraków i inne lokalizacje.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek w bieżącej karcie.",
+      "seniority": "Senior",
+      "fitSummary": "ML/LLM pipelines, GenAI, Azure/Azure ML, PyTorch, TensorFlow, Docker, Kubernetes i modele produkcyjne.",
+      "whyInteresting": "materialnie doprecyzowana polityka pracy oraz bardzo szeroki zakres od modeli do infrastruktury produkcyjnej.",
+      "uncertainty": "karta boardowa nie pokazuje wynagrodzenia; relacja do wcześniejszej rodziny deepsense wymaga dalszej kontroli deduplikacyjnej.",
+      "sourceURLs": [
+        "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-machine-learning-engineer-llms-deepsense-ai-wroclaw-1"
+      ],
+      "tags": [
+        "LLM",
+        "GenAI",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "DCG — AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław, ul. Kościuszki; model pracy do potwierdzenia.",
+      "workMode": "Wrocław",
+      "compensation": "38,35–44,74 USD netto/mies. B2B według karty; jednostka wygląda na niespójną i wymaga potwierdzenia przed aplikacją.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "projektowanie i implementacja aplikacji/usług z modelami AI, w tym LLM, integracje, logika biznesowa i obsługa błędów; C#, Java, API, Azure i DevOps.",
+      "whyInteresting": "lokalna rola hands-on łącząca integrację LLM z backendem i wdrożeniem, choć mniej wyspecjalizowana niż pozostałe oferty.",
+      "uncertainty": "publiczny opis jest skrótowy, a wynagrodzenie prawdopodobnie ma błędną jednostkę.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/dcg-ai-engineer-wroclaw-ai-58277078"
+      ],
+      "tags": [
+        "LLM",
+        "Azure"
+      ]
+    }
+  ],
+  "changes": [
+    "Grape Up: nowa karta Senior AI/ML Engineer dla Wrocławia z GenAI/RAG/agent frameworks i publicznymi widełkami.",
+    "deepsense.ai: karta Senior Machine Learning Engineer (LLMs) doprecyzowała 100% remote, listę lokalizacji i termin 29.10.",
+    "DCG: nowa karta AI Engineer z wyraźnym wątkiem LLM i terminem 28.10.",
+    "IN4GE, Link Group, Itransition i Struct4: nie wykryto nowej materialnej zmiany w tej rundzie."
+  ],
+  "risks": [],
+  "recommendedActions": [],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Grape Up — Senior AI/ML Engineer",
+      "url": "https://justjoin.it/job-offer/grape-up-senior-ai-ml-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "DCG — AI Engineer",
+      "url": "https://justjoin.it/job-offer/dcg-ai-engineer-wroclaw-ai-58277078",
+      "status": "checked"
+    },
+    {
+      "title": "deepsense.ai — Senior Machine Learning Engineer (LLMs)",
+      "url": "https://entrypoint-prod.nofluffjobs.com/pl/job/senior-machine-learning-engineer-llms-deepsense-ai-wroclaw-1",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — AI/LLM",
+      "url": "https://nofluffjobs.com/pl/job/senior-ai-nodejs-engineer-tooploox-wroclaw-1",
+      "status": "checked"
+    }
+  ]
+}
