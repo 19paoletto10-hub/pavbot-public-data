@@ -1,6 +1,25 @@
 # Topic Index: llm-ai-jobs-wroclaw
 
-Last updated: 2026-12-24 01:40 CET
+Last updated: 2026-12-25 21:13 CET
+
+## Recent report 2026-12-25 21:13
+
+Runda dodała bezpośrednie karty Opery dla on-device inference/GPU kernels i AI Security/model internals oraz świeże sygnały JobNonStop Machine Learning Engineer, Sii, Piwik PRO i GET IT TOGETHER. [Raport](runs/2026-12-25-2113.md).
+
+### Material changes
+
+- Opera: szczegółowe karty senior/principal dla inference, GPU kernels i bezpieczeństwa modeli; Wrocław/Warszawa, hybrydowo.
+- JobNonStop: nowa karta Machine Learning Engineer z LLM/RAG/MLOps i widełkami 16–45 tys. PLN miesięcznie zależnie od poziomu i umowy.
+- GET IT TOGETHER: AI/LLM/Python Developer, remote z wizytą we Wrocławiu maksymalnie raz w miesiącu, RAG/agenci/MCP.
+
+## Seen Opportunities Added 2026-12-25 21:13
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://jobs.opera.com/jobs/8902356-senior-engineer-on-device-inference-gpu-kernels | Opera | Senior Engineer, On-Device Inference & GPU Kernels | Wrocław/Warszawa / hybrydowo | 2026-12-25-2113 | 2026-12-25-2113 | Open | GPU kernels, quantization, speculative decoding, on-device LLM inference. | [Opera](https://jobs.opera.com/jobs/8902356-senior-engineer-on-device-inference-gpu-kernels) |
+| https://jobs.opera.com/jobs/8688902-principal-engineer-ai-security-model-internals | Opera | Principal Engineer, AI Security & Model Internals | Wrocław/Warszawa / hybrydowo | 2026-12-25-2113 | 2026-12-25-2113 | Open | AI security, model internals, adversarial testing. | [Opera](https://jobs.opera.com/jobs/8688902-principal-engineer-ai-security-model-internals) |
+| https://justjoin.it/job-offer/jobnonstop-machine-learning-engineer-wroclaw-ai | JobNonStop | Machine Learning Engineer | Wrocław +4 / remote lub hybrydowo | 2026-12-25-2113 | 2026-12-25-2113 | Open | ML/LLM/RAG/agenci/MLOps; 16–45 tys. PLN miesięcznie zależnie od poziomu i umowy. | [Just Join IT](https://justjoin.it/job-offer/jobnonstop-machine-learning-engineer-wroclaw-ai) |
+| https://justjoin.it/job-offer/get-it-together-sp-z-o-o--ai-llm-python-developer-wroclaw-ai | GET IT TOGETHER | AI/LLM/Python Developer | Polska / remote, wizyty we Wrocławiu max raz/mies. | 2026-12-25-2113 | 2026-12-25-2113 | Open | LLM, RAG, agenci, MCP, Python i Docker. | [Just Join IT](https://justjoin.it/job-offer/get-it-together-sp-z-o-o--ai-llm-python-developer-wroclaw-ai?promo=lal) |
 
 ## Recent report 2026-12-24 01:40
 

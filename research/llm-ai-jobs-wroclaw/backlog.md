@@ -1,5 +1,10 @@
 # Topic Backlog: llm-ai-jobs-wroclaw
 
+## Follow-up 2026-12-25 21:13
+
+- Opera AI Hub: potwierdzić szczegółowy stack GPU/backend oraz widełki dla kart inference i AI Security.
+- Piwik PRO i Sii: znaleźć kanoniczne strony pracodawców i potwierdzić, czy boardowe karty pozostają aktywne.
+
 ## Follow-up 2026-12-24 01:40
 
 - Opera: otworzyć szczegółowe karty AI Security & Model Internals oraz On-Device Inference & GPU Kernels i potwierdzić wymagania, stack oraz model hybrydy.

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-12-25",
+  "runTime": "21:13",
+  "executiveSummary": "Runda jest materialna. Opera ma obecnie bezpośrednie karty dla senior/principal engineeringu wokół on-device inference, GPU kernels oraz AI Security i model internals — to najmocniejszy lokalny sygnał dla osób pracujących blisko runtime’u modeli. JobNonStop wystawia odrębną kartę Machine Learning Engineer z pełnym zakresem produkcyjnego ML/LLM/MLOps i jawnymi widełkami. Wśród nowych lub świeżo potwierdzonych zdalnych ścieżek wyróżniają się Sii (RAG/agentic AI), Piwik PRO (AI architecture i fine-tuning) oraz GET IT TOGETHER (LLM/RAG/agents/MCP).",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Opera — Senior Engineer, On-Device Inference & GPU Kernels",
+      "company": "Nieznana firma",
+      "location": "Wrocław lub Warszawa, hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "wysokowydajne inference na urządzeniu, optymalizacja GPU, custom kernels, speculative decoding i quantization dla modeli językowych.",
+      "whyInteresting": "wyjątkowo konkretny zakres inference/runtime, z bezpośrednią pracą nad szybkością i efektywnością LLM na sprzęcie konsumenckim.",
+      "uncertainty": "pełne warunki zatrudnienia i widełki nie są publiczne.",
+      "sourceURLs": [
+        "https://jobs.opera.com/jobs/8902356-senior-engineer-on-device-inference-gpu-kernels"
+      ],
+      "tags": [
+        "LLM"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Opera — Principal Engineer, AI Security & Model Internals",
+      "company": "Nieznana firma",
+      "location": "Wrocław lub Warszawa, hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Principal",
+      "fitSummary": "analiza zachowania modeli językowych, adversarial testing, identyfikacja podatności i projektowanie zabezpieczeń dla AI.",
+      "whyInteresting": "łączy applied research, bezpieczeństwo modeli i inżynierię produktu używanego przez dużą bazę użytkowników.",
+      "uncertainty": "zakres zespołu i proces rekrutacyjny wymagają potwierdzenia na etapie aplikacji.",
+      "sourceURLs": [
+        "https://jobs.opera.com/jobs/8688902-principal-engineer-ai-security-model-internals"
+      ],
+      "tags": []
+    },
+    {
+      "rank": 3,
+      "title": "JobNonStop — Machine Learning Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław i inne lokalizacje, zdalnie lub hybrydowo.",
+      "workMode": "Remote",
+      "compensation": "UoP 16 000–24 000 PLN brutto/mies. mid lub 25 000–35 000 PLN senior; B2B 22 000–30 000 PLN lub 30 000–45 000 PLN netto + VAT/mies.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "trenowanie i wdrażanie ML, LLM/RAG, agenci, MLOps, monitoring jakości/kosztów/bezpieczeństwa, chmura i Docker; mile widziane fine-tuning oraz vector DB.",
+      "whyInteresting": "kompletna rola produkcyjna, obejmująca zarówno modele, jak i ich operacjonalizację.",
+      "uncertainty": "pracodawca końcowy nie jest szczegółowo opisany na karcie pośrednika.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/jobnonstop-machine-learning-engineer-wroclaw-ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "MLOps"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Sii — Forward Deployed Engineer – AI Solutions",
+      "company": "Nieznana firma",
+      "location": "Wrocław i inne lokalizacje, model hybrydowy.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "Python, LLM, RAG, agentic AI, chmura i wdrażanie rozwiązań blisko klienta.",
+      "whyInteresting": "hands-on rola wdrożeniowa dla osoby łączącej budowę aplikacji LLM z pracą z zespołami biznesowymi.",
+      "uncertainty": "karta jest widoczna przez publiczny board; status klienta i szczegółowy projekt do potwierdzenia.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw?sortBy=published"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "Piwik PRO — AI Architect",
+      "company": "Nieznana firma",
+      "location": "Wrocław i inne lokalizacje, zdalnie.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "Python, LLM, LangChain, LangGraph, AWS/GCP/Azure, fine-tuning i projektowanie architektury ML.",
+      "whyInteresting": "architektoniczny zakres obejmuje zarówno integracje LLM, jak i platformy chmurowe oraz fine-tuning.",
+      "uncertainty": "listing boardowy wymaga potwierdzenia aktualności na stronie pracodawcy.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw?sortBy=published"
+      ],
+      "tags": [
+        "LLM",
+        "Python",
+        "AWS",
+        "Azure",
+        "GCP"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "GET IT TOGETHER — AI/LLM/Python Developer",
+      "company": "Nieznana firma",
+      "location": "zdalnie z okazjonalną wizytą we Wrocławiu, maksymalnie raz w miesiącu.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "aplikacje LLM, RAG, systemy agentowe, MCP, Python, Docker, integracje biznesowe i API.",
+      "whyInteresting": "konkretny zakres budowy skalowalnych aplikacji agentowych i integracji z danymi, przy wysokiej elastyczności lokalizacji.",
+      "uncertainty": "oferta jest prowadzona przez dostawcę usług; klient końcowy i stawka nie są jawne.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/get-it-together-sp-z-o-o--ai-llm-python-developer-wroclaw-ai?promo=lal"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    }
+  ],
+  "changes": [
+    "Opera: potwierdzono bezpośrednie karty szczegółowe dla inference/GPU oraz principal AI Security; hub nadal pokazuje lokalizację Wrocław/Warszawa i hybrydę.",
+    "JobNonStop: nowa, odrębna karta Machine Learning Engineer zachowuje zakres LLM/RAG/MLOps i jawne widełki.",
+    "Sii, Piwik PRO i GET IT TOGETHER pojawiły się jako świeże, istotne sygnały zgodne z zakresem; nie powielono niezmienionych kart ITDS, NATEK i PeopleMore."
+  ],
+  "risks": [],
+  "recommendedActions": [],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — oferty AI/ML we Wrocławiu",
+      "url": "https://justjoin.it/job-offers/wroclaw?sortBy=published",
+      "status": "checked"
+    },
+    {
+      "title": "JobNonStop — Machine Learning Engineer",
+      "url": "https://justjoin.it/job-offer/jobnonstop-machine-learning-engineer-wroclaw-ai",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — Wrocław jobs",
+      "url": "https://jobs.opera.com/locations/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — AI & Browser Innovation Hub",
+      "url": "https://jobs.opera.com/departments/ai-browser-innovation-hub",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — Senior Engineer, On-Device Inference & GPU Kernels",
+      "url": "https://jobs.opera.com/jobs/8902356-senior-engineer-on-device-inference-gpu-kernels",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — Principal Engineer, AI Security & Model Internals",
+      "url": "https://jobs.opera.com/jobs/8688902-principal-engineer-ai-security-model-internals",
+      "status": "checked"
+    },
+    {
+      "title": "ITDS — Senior Python AI Engineer – LLM & RAG",
+      "url": "https://www.pracuj.pl/praca/senior-python-ai-engineer-llm-rag-wroclaw,oferta,1005222273",
+      "status": "checked"
+    },
+    {
+      "title": "GET IT TOGETHER — AI/LLM/Python Developer",
+      "url": "https://justjoin.it/job-offer/get-it-together-sp-z-o-o--ai-llm-python-developer-wroclaw-ai?promo=lal",
+      "status": "checked"
+    }
+  ]
+}

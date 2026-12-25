@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-25T20:16:11.905468+00:00",
+  "generatedAt": "2026-12-25T20:17:09.202220+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -182,6 +182,39 @@
       "date": "2026-12-25",
       "time": "21:13",
       "itemCount": 14
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/runs/2026-12-25-2113.md",
+      "type": "run",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "LLM/AI Jobs Wrocław — 2026-12-25 21:13 CET",
+      "path": "research/llm-ai-jobs-wroclaw/runs/2026-12-25-2113.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/runs/2026-12-25-2113.md",
+      "sizeBytes": 7443,
+      "date": "2026-12-25",
+      "time": "21:13"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/pdfs/2026-12-25-2113-llm-ai-jobs-wroclaw.pdf",
+      "type": "pdf",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "2026-12-25-2113-llm-ai-jobs-wroclaw.pdf",
+      "path": "research/llm-ai-jobs-wroclaw/pdfs/2026-12-25-2113-llm-ai-jobs-wroclaw.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/pdfs/2026-12-25-2113-llm-ai-jobs-wroclaw.pdf",
+      "sizeBytes": 39377,
+      "date": "2026-12-25",
+      "time": "21:13"
+    },
+    {
+      "id": "research/llm-ai-jobs-wroclaw/data/2026-12-25-2113-jobs.json",
+      "type": "jobsData",
+      "topic": "llm-ai-jobs-wroclaw",
+      "title": "Jobs data",
+      "path": "research/llm-ai-jobs-wroclaw/data/2026-12-25-2113-jobs.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/data/2026-12-25-2113-jobs.json",
+      "sizeBytes": 8155,
+      "date": "2026-12-25",
+      "time": "21:13"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-12-24-2028.md",
@@ -35471,7 +35504,7 @@
       "title": "Topic Index: llm-ai-jobs-wroclaw",
       "path": "research/llm-ai-jobs-wroclaw/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/index.md",
-      "sizeBytes": 199536
+      "sizeBytes": 201988
     },
     {
       "id": "research/llm-ai-jobs-wroclaw/backlog.md",
@@ -35480,7 +35513,7 @@
       "title": "Topic Backlog: llm-ai-jobs-wroclaw",
       "path": "research/llm-ai-jobs-wroclaw/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/backlog.md",
-      "sizeBytes": 33721
+      "sizeBytes": 33977
     }
   ]
 }
