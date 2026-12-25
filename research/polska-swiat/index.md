@@ -1,13 +1,65 @@
 # Topic Index: polska-swiat
-Last updated: 2026-11-10
 
-## Update 2026-11-10
+Last updated: 2026-12-24
 
-Abu Dhabi Talks (10–11 XI) — trilateralna sesja USA-Rosja-Ukraina z przedstawicielami obu stron; Kreml "pewną elastyczność" w sprawie Donbasu; Europa przygotowywuje niezależny traktat pokojowy. Front: ap upadku Siewierodoniecka, Rosja koncentruje się na Kramatorsku (56 ofiar); Ukraina ataki dronowe na rafinerie w Petersburgu. Sejm nr 68: przyjęto ustaw o podatku dochodowym, Karcie Nauczyciela i uniwersytetach; odwołano nową skalę podatkową dla wyższych zarobków. Sikorski: Ukraina "ma przewagę" + planowane wsparcie finansowe (8 mln zł na generatory). Polska buduje bazę logistyczną w Rzeszowie jako hub dla sił europejskich na Ukrainie.
+## Update 2026-12-25
 
-Raport: [2026-11-10](runs/2026-11-10.md)
-JSON: [2026-11-10](data/2026-11-10-research.json)
-PDF: [2026-11-10](pdfs/2026-11-10-polska-swiat.pdf)
+Rozejm Rosji i Ukrainy ograniczył ciężkie uderzenia, ale strony zgłaszają
+naruszenia i nie ma zgody na jego przedłużenie. W Polsce odnotowano przechwycenie
+rosyjskiego Su-24MR nad Bałtykiem oraz ujawniony przez Axpo Polska wyciek danych,
+w tym PESEL-i i danych dokumentów.
+
+Raport: [2026-12-25](runs/2026-12-25.md)
+JSON: [2026-12-25](data/2026-12-25-research.json)
+PDF: [2026-12-25](pdfs/2026-12-25-polska-swiat.pdf)
+
+## Update 2026-12-24
+
+Pierwszy 48-godzinny rozejm świąteczny Rosji i Ukrainy wszedł w życie, ale
+strony wzajemnie oskarżają się o naruszenia. Europejscy przywódcy, w tym
+Donald Tusk, wezwali do pełnego zawieszenia broni do 8 stycznia. Polska łączy
+ostatnią transzę KPO z finansowaniem bezpieczeństwa, przy czym KE pomniejszyła
+wypłatę za niewykonany w pełni cel dotyczący portów offshore.
+
+Raport: [2026-12-24](runs/2026-12-24.md)
+JSON: [2026-12-24](data/2026-12-24-research.json)
+PDF: [2026-12-24](pdfs/2026-12-24-polska-swiat.pdf)
+
+## Update 2026-12-23
+
+Rosyjski ostrzał Ukrainy zabił co najmniej 17 osób tuż przed świątecznym rozejmem; Finlandia zestrzeliła podejrzany obiekt w swojej przestrzeni powietrznej; Polska otrzymała ostatnią transzę KPO pomniejszoną z powodu opóźnień; RCB wydało ostrzeżenia pogodowe.
+
+Raport: [2026-12-23](runs/2026-12-23.md)
+JSON: [2026-12-23](data/2026-12-23-research.json)
+PDF: [2026-12-23](pdfs/2026-12-23-polska-swiat.pdf)
+
+## Update 2026-12-22
+
+Prezydent Karol Nawrocki zawetował nowelizację Kodeksu wyborczego oraz ustawę
+o środkach ograniczających. ABW podała o zatrzymaniu czterech Polaków za
+działania na rzecz Rosji, a w Niemczech udaremniono plan podpalenia producenta
+komponentów do ukraińskich dronów. Ukraina ogłosiła pierwsze skuteczne użycie
+własnego pocisku balistycznego przeciw rosyjskiemu celowi i przygotowania do
+świątecznego rozejmu; RCB nie wykazuje nowych ostrzeżeń pogodowych.
+
+Raport: [2026-12-22](runs/2026-12-22.md)
+JSON: [2026-12-22](data/2026-12-22-research.json)
+PDF: [2026-12-22](pdfs/2026-12-22-polska-swiat.pdf)
+
+## Update 2026-10-24
+
+Ukraina i Rosja zasygnalizowały gotowość do wznowienia rozmów brokerowanych
+przez USA, a AP opisała lokalny rozejm humanitarny wokół Oleszek. Ukraina
+poinformowała o przywróceniu prędkości Starlink i Starshield po tygodniu
+zakłóceń. W Polsce Donald Tusk ma dwie kandydatki na następczynię Katarzyny
+Pełczyńskiej-Nałęcz, a Polska 2050 zabiega o utrzymanie resortu. RCB nie
+odnotowało dziś nowych alarmów meteorologicznych ani dużego krajowego
+incydentu kryzysowego; stopnie BRAVO, CHARLIE i BRAVO-CRP pozostają aktywne do
+30 listopada.
+
+Raport: [2026-10-24](runs/2026-10-24.md)
+JSON: [2026-10-24](data/2026-10-24-research.json)
+PDF: [2026-10-24](pdfs/2026-10-24-polska-swiat.pdf)
 
 ## Update 2026-10-23
 
