@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-12-27",
+  "runTime": "07:45",
+  "executiveSummary": "Najmocniejsze nowe sygnały to Full-Stack AI Solution Engineer w Smith+Nephew we Wrocławiu z jawnym wynagrodzeniem 159 500–239 250 PLN rocznie oraz Hiberus AI Engineer (LLM & Generative AI) z terminem 28 grudnia. Sii ma aktywną senioralną kartę z RAG, agentic AI, fine-tuningiem i widełkami do 36 000 USD/h w boardowym widoku, a Kyotu — zdalną rolę multi-agent z limitem 150 PLN/h. Opera pozostaje wyjątkowo silnym, bezpośrednim źródłem lokalnych ról inference i AI security.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Smith+Nephew — Full-Stack AI Solution Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław, hybrydowo, pełny etat.",
+      "workMode": "Hybrid",
+      "compensation": "159 500–239 250 PLN brutto rocznie.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "produkcyjne aplikacje enterprise AI, Python, REST API, React/TypeScript, integracje z API, bazami i repozytoriami dokumentów.",
+      "whyInteresting": "bezpośrednia karta źródłowa opisuje pełny cykl od pomysłu do produkcji, a nie tylko prototypy LLM.",
+      "uncertainty": "źródło publiczne jest mirrorem oznaczonym jako zweryfikowane względem company job board; aktualność wymaga sprawdzenia przy aplikacji.",
+      "sourceURLs": [
+        "https://jobs.evolc.com/job/smithnephew-full-stack-ai-solution-engineer-srnsm"
+      ],
+      "tags": [
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Hiberus Poland — AI Engineer (LLM & Generative AI)",
+      "company": "Nieznana firma",
+      "location": "Wrocław; model pracy nie został publicznie jednoznacznie opisany.",
+      "workMode": "Wrocław",
+      "compensation": "150 000–210 000 PLN rocznie według publicznego mirrora.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "LLM, RAG, AI agents, prompt engineering, LangChain/LangGraph, API integration, vector databases i MLOps.",
+      "whyInteresting": "konkretny hands-on zakres budowy aplikacji GenAI i agentowych workflowów dla sektora bankowego.",
+      "uncertainty": "oferta jest widoczna głównie przez publiczne mirrory; warunki i status trzeba potwierdzić u pracodawcy. Termin wskazany w źródle: 28.12.2026.",
+      "sourceURLs": [
+        "https://www.pracovite.pl/praca/ai-engineer-llm-generative-ai-hiberus-poland",
+        "https://posada24.pl/ai-engineer_wroclaw-c358323/2026-12-hiberus_i26433673"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI",
+        "MLOps"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "Sii Polska — Senior AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław i inne miasta, hybrydowo; wizyty u klienta w Krakowie około 4 razy w miesiącu.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek na karcie; board pokazuje termin 20.01.2027.",
+      "seniority": "Senior",
+      "fitSummary": "LLM, RAG, agentic AI, vector databases, fine-tuning, Kubernetes, Azure/GCP i projektowanie rozwiązań produkcyjnych.",
+      "whyInteresting": "senioralna odpowiedzialność od projektu technicznego do wdrożenia oraz nacisk na optymalizację RAG i architektury agentowe.",
+      "uncertainty": "karta boardowa; szczegóły klienta i finalne warunki do potwierdzenia.",
+      "sourceURLs": [
+        "https://nofluffjobs.com/job/senior-ai-engineer-sii-polska-wroclaw"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Azure",
+        "GCP"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Kyotu Technology — Senior AI Engineer (Multi-Agent Systems)",
+      "company": "Nieznana firma",
+      "location": "100% remote z Polski; Wrocław wymieniony jako lokalizacja firmy.",
+      "workMode": "Remote",
+      "compensation": "do 150 PLN netto + VAT/h; mirror przelicza zakres na 21 840–25 200 PLN netto miesięcznie.",
+      "seniority": "Senior",
+      "fitSummary": "Python backend, LLM, multi-agent systems, AG-UI, Databricks, LangFuse, LLM evaluation i FastAPI.",
+      "whyInteresting": "praca nad istniejącą architekturą multi-agent i integracją agentów z danymi oraz Databricks.",
+      "uncertainty": "publiczny mirror odwołuje się do źródła Just Join IT; klient końcowy i bieżący status kontraktu wymagają potwierdzenia.",
+      "sourceURLs": [
+        "https://praca.txo.pl/ogloszenia/senior-ai-engineer-multi-agent-systems-kyotu-technology-wroclaw"
+      ],
+      "tags": [
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "ALGOTEQUE SERVICES — Python Developer | AI",
+      "company": "Nieznana firma",
+      "location": "zdalnie, z wizytami projektowymi we Wrocławiu raz w miesiącu.",
+      "workMode": "Remote",
+      "compensation": "24–36 USD netto/h B2B.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "LLM, Generative AI, agentic systems, RAG, backend Python, CI/CD i integracja danych organizacji.",
+      "whyInteresting": "wyraźnie implementacyjna rola łącząca RAG, agentów i backend produkcyjny.",
+      "uncertainty": "oferta agencyjna; klient końcowy nie jest publicznie wskazany.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offer/algoteque-services-python-developer-ai-wroclaw-ai"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    }
+  ],
+  "changes": [
+    "Dodano Smith+Nephew, Hiberus, Sii, Kyotu i ALGOTEQUE jako nowe lub świeżo potwierdzone sygnały.",
+    "Opera nadal ma cztery bezpośrednie karty AI we Wrocławiu/Warszawie, ale nie została powtórzona jako niezmieniona oferta.",
+    "Board Just Join IT pokazuje obecnie 174 oferty AI/ML dla Wrocławia; traktuję tę liczbę jako sygnał rynku, nie jako liczbę kwalifikowanych ofert."
+  ],
+  "risks": [
+    "Najpierw sprawdzić status i kanał aplikacji Hiberus przed terminem 28 grudnia.",
+    "W Sii, Kyotu i ALGOTEQUE potwierdzić klienta końcowego, typ umowy i aktualność widełek.",
+    "W Smith+Nephew zweryfikować, czy widełki dotyczą podstawy rocznej oraz jaka jest częstotliwość pracy z biura."
+  ],
+  "recommendedActions": [
+    "Priorytetowo sprawdzić Hiberus i Smith+Nephew, a następnie potwierdzić warunki trzech ofert agencyjnych."
+  ],
+  "checkedSources": [
+    {
+      "title": "Opera — Wrocław jobs",
+      "url": "https://jobs.opera.com/locations/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — Sii Senior AI Engineer",
+      "url": "https://nofluffjobs.com/job/senior-ai-engineer-sii-polska-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — AI/ML Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Smith+Nephew — Evolc",
+      "url": "https://jobs.evolc.com/job/smithnephew-full-stack-ai-solution-engineer-srnsm",
+      "status": "checked"
+    },
+    {
+      "title": "Hiberus — Pracovite",
+      "url": "https://www.pracovite.pl/praca/ai-engineer-llm-generative-ai-hiberus-poland",
+      "status": "checked"
+    },
+    {
+      "title": "Kyotu — TXO",
+      "url": "https://praca.txo.pl/ogloszenia/senior-ai-engineer-multi-agent-systems-kyotu-technology-wroclaw",
+      "status": "checked"
+    }
+  ]
+}

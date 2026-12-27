@@ -243,3 +243,9 @@
 - WorkMotion i NVIDIA: znaleźć bezpośrednie strony pracodawców/ATS i potwierdzić aktywność oraz szczegóły kontraktu.
 - ITDS: zweryfikować kanoniczną kartę, status i model stacjonarny po boardowym mirrorze.
 
+## Follow-up 2026-12-27 07:45
+
+- Hiberus: potwierdzić bezpośrednią kartę pracodawcy, model pracy i status przed terminem 28 grudnia.
+- Smith+Nephew: sprawdzić company job board, podstawę wynagrodzenia i częstotliwość hybrydy.
+- Sii, Kyotu i ALGOTEQUE: potwierdzić klienta końcowego, typ umowy oraz aktualność widełek.
+

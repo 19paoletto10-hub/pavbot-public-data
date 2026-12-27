@@ -1,6 +1,27 @@
 # Topic Index: llm-ai-jobs-wroclaw
 
-Last updated: 2026-12-25 21:13 CET
+Last updated: 2026-12-27 07:45 CET
+
+## Recent report 2026-12-27 07:45
+
+Runda dodała Smith+Nephew Full-Stack AI Solution Engineer, Hiberus AI Engineer (LLM & Generative AI), Sii Senior AI Engineer, Kyotu Senior AI Engineer (Multi-Agent Systems) oraz ALGOTEQUE Python Developer | AI. [Raport](runs/2026-12-27-0745.md).
+
+### Material changes
+
+- Smith+Nephew: Wrocław/hybrid, enterprise AI, 159 500–239 250 PLN brutto rocznie.
+- Hiberus: Wrocław, LLM/RAG/agenci, publiczny termin 28.12.2026 i 150 000–210 000 PLN rocznie w mirrorze.
+- Sii: senior LLM/RAG/agentic AI, hybryda z wizytami w Krakowie, termin 20.01.2027.
+- Kyotu i ALGOTEQUE: nowe zdalne ścieżki multi-agent/RAG z jawnymi stawkami.
+
+## Seen Opportunities Added 2026-12-27 07:45
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://jobs.evolc.com/job/smithnephew-full-stack-ai-solution-engineer-srnsm | Smith+Nephew | Full-Stack AI Solution Engineer | Wrocław / hybrydowo | 2026-12-27-0745 | 2026-12-27-0745 | Open / mirror zweryfikowany względem company board | Enterprise AI, Python, REST, React; 159 500–239 250 PLN brutto/rok. | [Evolc Jobs](https://jobs.evolc.com/job/smithnephew-full-stack-ai-solution-engineer-srnsm) |
+| https://www.pracovite.pl/praca/ai-engineer-llm-generative-ai-hiberus-poland | Hiberus Poland | AI Engineer (LLM & Generative AI) | Wrocław / model do potwierdzenia | 2026-12-27-0745 | 2026-12-27-0745 | Open / termin 28.12.2026 | LLM, RAG, agenci, LangChain/LangGraph; 150 000–210 000 PLN/rok w mirrorze. | [Pracovite](https://www.pracovite.pl/praca/ai-engineer-llm-generative-ai-hiberus-poland) |
+| https://nofluffjobs.com/job/senior-ai-engineer-sii-polska-wroclaw | Sii Polska | Senior AI Engineer | Wrocław + inne / hybrydowo | 2026-12-27-0745 | 2026-12-27-0745 | Open / termin 20.01.2027 | LLM, RAG, agentic AI, fine-tuning, Kubernetes, Azure/GCP. | [No Fluff Jobs](https://nofluffjobs.com/job/senior-ai-engineer-sii-polska-wroclaw) |
+| https://praca.txo.pl/ogloszenia/senior-ai-engineer-multi-agent-systems-kyotu-technology-wroclaw | Kyotu Technology | Senior AI Engineer (Multi-Agent Systems) | Polska / 100% remote | 2026-12-27-0745 | 2026-12-27-0745 | Open / mirror | Multi-agent, LLM evaluation, Databricks, Python; do 150 PLN netto + VAT/h. | [TXO](https://praca.txo.pl/ogloszenia/senior-ai-engineer-multi-agent-systems-kyotu-technology-wroclaw) |
+| https://justjoin.it/job-offer/algoteque-services-python-developer-ai-wroclaw-ai | ALGOTEQUE SERVICES | Python Developer | Polska / remote, wizyty we Wrocławiu raz/mies. | 2026-12-27-0745 | 2026-12-27-0745 | Open | LLM, RAG, agenci, Python; 24–36 USD netto/h B2B. | [Just Join IT](https://justjoin.it/job-offer/algoteque-services-python-developer-ai-wroclaw-ai) |
 
 ## Recent report 2026-12-25 21:13
 
