@@ -1,6 +1,26 @@
 # Topic Index: llm-ai-jobs-wroclaw
 
-Last updated: 2026-12-27 07:45 CET
+Last updated: 2026-12-28 01:40 CET
+
+## Recent report 2026-12-28 01:40
+
+Runda dodała SQUAD Applied Scientist (LLM), Moondigo Senior AI Engineer — Agentic Systems & Context Engineering, Link Group Regular AI Engineer (Python) oraz Addepto Senior AI Engineer (Python, GenAI). [Raport](runs/2026-12-28-0140.md).
+
+### Material changes
+
+- SQUAD: Wrocław/hybryda, edge inference, kwantyzacja, fine-tuning, RAG i agenci.
+- Moondigo: 100% remote, agentic/context engineering, MCP, Bedrock/Cortex; termin 29.01.2027.
+- Link Group: Wrocław/hybryda, produkcyjne LLM/RAG/agents; 26,96–29,41 USD netto/h B2B.
+- Addepto: senior Python/GenAI, RAG, agenci i integracje chmurowe.
+
+## Seen Opportunities Added 2026-12-28 01:40
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai | SQUAD | Applied Scientist (LLM) | Wrocław / hybrydowo | 2026-12-28-0140 | 2026-12-28-0140 | Open | Edge inference, quantization, fine-tuning, RAG, multi-agent; brak widełek. | [Just Join IT](https://justjoin.it/job-offer/squad-applied-scientist-llm--wroclaw-ai) |
+| https://nofluffjobs.com/pl/job/senior-ai-engineer-agentic-systems-context-engineering-moondigo-wroclaw | Moondigo | Senior AI Engineer – Agentic Systems & Context Engineering | Polska / 100% remote | 2026-12-28-0140 | 2026-12-28-0140 | Open / termin 29.01.2027 | Agentic systems, context engineering, MCP, Bedrock/Cortex; brak widełek. | [No Fluff Jobs](https://nofluffjobs.com/pl/job/senior-ai-engineer-agentic-systems-context-engineering-moondigo-wroclaw) |
+| https://justjoin.it/job-offer/link-group-regular-ai-engineer-python--wroclaw-ai | Link Group | Regular AI Engineer (Python) | Wrocław + inne / hybrydowo | 2026-12-28-0140 | 2026-12-28-0140 | Open | LLM, RAG, agentic workflows, Azure AI; 26,96–29,41 USD netto/h B2B. | [Just Join IT](https://justjoin.it/job-offer/link-group-regular-ai-engineer-python--wroclaw-ai) |
+| https://nofluffjobs.com/job/senior-ai-engineer-python-genai-addepto-wroclaw-1 | Addepto | Senior AI Engineer (Python, GenAI) | Wrocław + inne / hybrydowo | 2026-12-28-0140 | 2026-12-28-0140 | Open | Python, LLM, RAG, agenci i chmura; brak widełek. | [No Fluff Jobs](https://nofluffjobs.com/job/senior-ai-engineer-python-genai-addepto-wroclaw-1) |
 
 ## Recent report 2026-12-27 07:45
 

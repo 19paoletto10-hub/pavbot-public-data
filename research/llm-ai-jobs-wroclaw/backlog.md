@@ -249,3 +249,6 @@
 - Smith+Nephew: sprawdzić company job board, podstawę wynagrodzenia i częstotliwość hybrydy.
 - Sii, Kyotu i ALGOTEQUE: potwierdzić klienta końcowego, typ umowy oraz aktualność widełek.
 
+## 2026-12-28
+
+- [ ] Przy kolejnej rundzie potwierdzić status i warunki kart SQUAD, Moondigo, Link Group i Addepto na stronach pracodawców lub aktualnych boardach.
