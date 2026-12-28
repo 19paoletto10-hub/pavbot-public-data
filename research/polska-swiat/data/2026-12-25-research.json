@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "topic": "polska-swiat",
+  "runDate": "2026-12-25",
+  "runTime": null,
+  "status": "Material change",
+  "leadParagraphs": [
+    "Raport jest gotowy do czytania w aplikacji Pavbot."
+  ],
+  "summaryBullets": [
+    "Świat: Rozejm Rosji i Ukrainy: ciszej, ale nie spokojnie",
+    "Bezpieczeństwo: Rosyjski Su-24 przechwycony nad Bałtykiem",
+    "Polska: Wyciek danych z Axpo Polska"
+  ],
+  "articles": [
+    {
+      "id": "polska-swiat-2026-12-25-0-rozejm-rosji-i-ukrainy-ciszej-ale-nie-spokojnie-61b4179815",
+      "section": "Świat",
+      "title": "Rozejm Rosji i Ukrainy: ciszej, ale nie spokojnie",
+      "standfirst": "Dwudniowa przerwa świąteczna trwa, lecz obie strony zgłaszają naruszenia i nie ma zgody na jej przedłużenie.",
+      "whatHappened": "Walki na froncie nie ustały całkowicie, choć nie odnotowano nowej dużej fali uderzeń dalekiego zasięgu.",
+      "whyItMatters": "To test wiarygodności amerykańskiego pośrednictwa i zdolności stron do wspólnego monitorowania rozejmu.",
+      "deeperAnalysis": [
+        "AP opisała wzajemne oskarżenia Moskwy i Kijowa dotyczące ostrzału, dronów i działań na linii frontu. BBC zaznaczyła, że rosyjski bilans tysięcy rzekomych naruszeń nie został niezależnie potwierdzony, więc liczby należy traktować jako element komunikacji wojennej.",
+        "Najważniejsze rozróżnienie dotyczy skali: ograniczenie ataków rakietowych i dronowych na zaplecze nie oznacza zakończenia walk taktycznych. Krótki rozejm może zmniejszyć ryzyko katastrofalnej eskalacji, ale bez procedury weryfikacyjnej pozostaje podatny na wzajemne oskarżenia.",
+        "Kolejne dni pokażą, czy strony utrzymają pozostałe okna świąteczne, czy powrócą do pełnej intensywności po 26 grudnia. Szczególnie istotne będą ataki na energetykę, stanowisko Kremla w sprawie przedłużenia oraz niezależne raporty o naruszeniach."
+      ],
+      "contextPoints": [
+        "Co się stało: Rozejm świąteczny ograniczył, lecz nie wyeliminował działań bojowych.",
+        "Dlaczego ważne: Krótka pauza nie jest jeszcze procesem pokojowym.",
+        "Na co patrzeć dalej: uderzenia dalekiego zasięgu, monitoring i kolejne terminy rozejmu."
+      ],
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+        },
+        {
+          "title": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "Ukraina",
+        "Rosja",
+        "rozejm",
+        "wojna",
+        "dyplomacja"
+      ]
+    },
+    {
+      "id": "polska-swiat-2026-12-25-1-rosyjski-su-24-przechwycony-nad-baltykiem-82a419ad6c",
+      "section": "Bezpieczeństwo",
+      "title": "Rosyjski Su-24 przechwycony nad Bałtykiem",
+      "standfirst": "Według informacji przekazanych przez PAP polskie myśliwce przechwyciły rosyjski Su-24MR z wyłączonym transponderem nad wodami międzynarodowymi.",
+      "whatHappened": "Polska para dyżurna zidentyfikowała i przechwyciła rosyjski samolot rozpoznawczy.",
+      "whyItMatters": "Incydent pokazuje praktyczny wymiar ochrony przestrzeni i akwenów wschodniej flanki NATO.",
+      "deeperAnalysis": [
+        "Opis zdarzenia wskazuje na działanie w ramach rutynowej misji dyżurnej, a nie na potwierdzone naruszenie polskiej przestrzeni powietrznej. Wyłączony transponder zwiększa jednak niepewność identyfikacji i wymusza reakcję lotnictwa.",
+        "Wydarzenie wpisuje się w szerszy obraz presji wojskowej i rozpoznawczej wokół Bałtyku. Dla Polski znaczenie ma nie tylko sam lot, lecz także szybkość przekazania informacji sojusznikom i utrzymanie zdolności do reagowania bez niepotrzebnej eskalacji.",
+        "Do sprawdzenia pozostają oficjalne komunikaty MON, NATO i dowództwa operacyjnego: dokładna trasa, odległość od polskiej przestrzeni oraz to, czy podobne loty powtarzały się w ostatnich dniach."
+      ],
+      "contextPoints": [
+        "Co się stało: Su-24MR został przechwycony nad wodami międzynarodowymi.",
+        "Dlaczego ważne: Bałtyk jest obszarem stałej obserwacji i ryzyka błędnej kalkulacji.",
+        "Na co patrzeć dalej: oficjalny komunikat MON/NATO i ewentualne kolejne incydenty."
+      ],
+      "sources": [
+        {
+          "title": "Bankier — wiadomości gospodarcze i bezpieczeństwo",
+          "url": "https://www.bankier.pl/gospodarka/wiadomosci/3"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "Polska",
+        "Bałtyk",
+        "MON",
+        "NATO",
+        "Rosja"
+      ]
+    },
+    {
+      "id": "polska-swiat-2026-12-25-2-wyciek-danych-z-axpo-polska-5cee07ef3b",
+      "section": "Polska",
+      "title": "Wyciek danych z Axpo Polska",
+      "standfirst": "Według informacji firmy przekazanych PAP cyberatak doprowadził do wykradzenia danych części kontrahentów i pracowników Axpo Polska.",
+      "whatHappened": "Wśród ujawnionych kategorii mają znajdować się numery PESEL i dowodów osobistych.",
+      "whyItMatters": "Dane tego typu mogą zostać wykorzystane do prób wyłudzeń i kradzieży tożsamości.",
+      "deeperAnalysis": [
+        "Informacja ma charakter wstępny i pochodzi z komunikatu firmy cytowanego przez PAP. Kluczowe pozostaje ustalenie liczby osób, pełnego zakresu danych oraz tego, czy incydent został zgłoszony właściwym organom i objęty postępowaniem.",
+        "Ryzyko jest większe niż przy samym wycieku adresów e-mail, ponieważ PESEL i dane dokumentu mogą wspierać podszywanie się pod osobę w usługach finansowych lub administracyjnych. Poszkodowani powinni otrzymać jasne wskazówki dotyczące zastrzeżenia dokumentów i monitorowania prób nadużyć.",
+        "Należy śledzić komunikaty Axpo, UODO, CERT Polska i organów ścigania. Do czasu pełnego potwierdzenia nie należy rozszerzać informacji o zakres incydentu poza kategorie podane przez firmę."
+      ],
+      "contextPoints": [
+        "Co się stało: Firma poinformowała o kradzieży danych po cyberataku.",
+        "Dlaczego ważne: Wyciek identyfikatorów zwiększa ryzyko oszustw wobec osób fizycznych.",
+        "Na co patrzeć dalej: liczba poszkodowanych, obowiązki notyfikacyjne i zalecenia ochronne."
+      ],
+      "sources": [
+        {
+          "title": "Bankier — wiadomości gospodarcze i bezpieczeństwo",
+          "url": "https://www.bankier.pl/gospodarka/wiadomosci/4"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "cyberbezpieczeństwo",
+        "PESEL",
+        "Axpo",
+        "dane osobowe",
+        "Polska"
+      ]
+    }
+  ],
+  "podcastTopics": [
+    {
+      "priority": "High",
+      "title": "Rozejm, który nie zatrzymał wojny",
+      "rationale": "Pokazuje różnicę między ograniczeniem eskalacji a pełnym zawieszeniem broni",
+      "sourcesLabel": "AP, BBC"
+    },
+    {
+      "priority": "High",
+      "title": "Rosyjski Su-24 przechwycony nad Bałtykiem",
+      "rationale": "Incydent dotyczy bezpośrednio bezpieczeństwa wschodniej flanki NATO",
+      "sourcesLabel": "Bankier/PAP"
+    },
+    {
+      "priority": "High",
+      "title": "Wyciek PESEL-i z Axpo Polska",
+      "rationale": "Naruszenie może stworzyć ryzyko kradzieży tożsamości dla pracowników i kontrahentów",
+      "sourcesLabel": "Bankier/PAP"
+    },
+    {
+      "priority": "Medium",
+      "title": "Europa wobec krótkich rozejmów",
+      "rationale": "Brak zgody na przedłużenie pokazuje ograniczenia bieżącej dyplomacji",
+      "sourcesLabel": "AP, BBC"
+    },
+    {
+      "priority": "Medium",
+      "title": "Bożonarodzeniowe orędzie o wojnach i AI",
+      "rationale": "Łączy kryzys humanitarny z debatą o odpowiedzialności za technologię",
+      "sourcesLabel": "AP, Reuters"
+    }
+  ],
+  "checkedSources": [
+    {
+      "title": "AP — naruszenia rozejmu",
+      "url": "https://apnews.com/article/b2d225c16d8643a3b0d788f915843cb0"
+    },
+    {
+      "title": "BBC — rozejm Rosji i Ukrainy",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo"
+    },
+    {
+      "title": "Bankier/PAP — wiadomości z Polski i świata",
+      "url": "https://www.bankier.pl/gospodarka/wiadomosci/3"
+    },
+    {
+      "title": "Bankier/PAP — incydent Axpo Polska",
+      "url": "https://www.bankier.pl/gospodarka/wiadomosci/4"
+    },
+    {
+      "title": "AP — orędzie papieża Leona XIV",
+      "url": "https://apnews.com/article/4af28768a48ee51e052a2bcdfdc97d3e"
+    }
+  ]
+}
