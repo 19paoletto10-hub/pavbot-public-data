@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "topic": "puls-dnia-news",
+  "runDate": "2026-12-28",
+  "runTime": "18:05",
+  "status": "Updated",
+  "headline": "Puls Dnia: nowe uderzenia w Ukrainie i napięcia międzynarodowe",
+  "summary": "Świeży przegląd potwierdził nowe rosyjskie uderzenia w Ukrainie, ostrzeżenie przed kolejną salwą, wizytę Roberta Ficy w Moskwie oraz eskalację napięć wokół powrotu Sheikh Hasiny do Bangladeszu. Utrzymano 14 kart i wyłącznie outputy iOS; bez PDF.",
+  "checkedSources": [
+    {
+      "title": "TVN24 — najnowsze",
+      "url": "https://tvn24.pl/najnowsze"
+    },
+    {
+      "title": "BBC World Service",
+      "url": "https://wspartners.bbc.com/schedules/bbc_world_service_anr/week/2026-12-26"
+    },
+    {
+      "title": "CNN",
+      "url": "https://edition.cnn.com/"
+    },
+    {
+      "title": "RCB — komunikaty",
+      "url": "https://www.gov.pl/web/rcb/komunikaty"
+    },
+    {
+      "title": "AP — rosyjskie ataki i incydenty dronowe",
+      "url": "https://apnews.com/article/9fd306598d2b106ded121d8a7ce0b11c"
+    },
+    {
+      "title": "AP — nowe uderzenia w Ukrainie",
+      "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+    },
+    {
+      "title": "AP — Fico w Moskwie",
+      "url": "https://apnews.com/article/b26ba8553d961ca586f46c9617468094"
+    },
+    {
+      "title": "AP — Bangladesz",
+      "url": "https://apnews.com/article/0792fda17e9416a24e32b97669751553"
+    }
+  ],
+  "items": [
+    {
+      "id": "ukraine-new-strikes-20261228",
+      "section": "Świat",
+      "title": "Nowe rosyjskie uderzenia w Ukrainie przed kolejnym rozejmem",
+      "lead": "Ataki zabiły co najmniej cztery osoby i przyniosły nowe przerwy w dostawach.",
+      "whatHappened": "Według AP rosyjskie uderzenia w Ukrainie zabiły co najmniej cztery osoby i spowodowały nowe przerwy w dostawach energii. Władze Ukrainy ostrzegają przed możliwą kolejną masową salwą przed następnym planowanym rozejmem.",
+      "keyFacts": [
+        "AP podała co najmniej cztery ofiary najnowszych ataków.",
+        "Wystąpiły nowe przerwy w dostawach energii.",
+        "Wołodymyr Zełenski przekazał, że ukraiński wywiad spodziewa się kolejnego dużego ataku."
+      ],
+      "reactions": [
+        "Władze Ukrainy wezwały mieszkańców do schronów."
+      ],
+      "whyItMatters": "Wzrost intensywności ataków przed kolejnym oknem rozejmu zwiększa ryzyko dla ludności i infrastruktury.",
+      "context": "To pierwsza z kilku zaplanowanych przerw świątecznych.",
+      "watchNext": [
+        "Bilans ofiar i szkód",
+        "Kolejne ataki",
+        "Reakcja USA i Europy"
+      ],
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/3b830643ac825f3c5fafdb6bae79fd01"
+        },
+        {
+          "title": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do"
+        }
+      ],
+      "tags": [
+        "Ukraina",
+        "Rosja",
+        "Kijów"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "fico-putin-moscow-20261228",
+      "section": "Polityka",
+      "title": "Robert Fico spotkał się z Putinem w Moskwie",
+      "lead": "Wizyta słowackiego premiera wyróżnia się na tle stanowiska UE.",
+      "whatHappened": "Premier Słowacji Robert Fico przybył do Moskwy na spotkanie z Władimirem Putinem. AP opisuje wizytę jako rzadki kontakt przywódcy państwa UE z rosyjskim prezydentem w czasie wojny.",
+      "keyFacts": [
+        "Fico jest jednym z najbardziej prorosyjskich liderów UE.",
+        "Rozmowy odbywają się w czasie trwającej wojny Rosji przeciw Ukrainie.",
+        "Fico krytykuje próby budowania nowej żelaznej kurtyny w Europie."
+      ],
+      "reactions": [
+        "Kijów i Moskwa przedstawiają odmienne bilanse naruszeń."
+      ],
+      "whyItMatters": "Wizyta może pogłębić różnice w UE dotyczące polityki wobec Rosji i rozmów pokojowych.",
+      "context": "Rozejmy nie oznaczają porozumienia pokojowego.",
+      "watchNext": [
+        "Warunki kolejnej przerwy",
+        "Wymiana jeńców",
+        "Stanowisko Waszyngtonu"
+      ],
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/b26ba8553d961ca586f46c9617468094"
+        }
+      ],
+      "tags": [
+        "dyplomacja",
+        "rozejm",
+        "USA"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "kyiv-infrastructure-20261227",
+      "section": "Bezpieczeństwo",
+      "title": "Ataki zakłóciły dostawy w Kijowie",
+      "lead": "Część miasta straciła ogrzewanie, wodę lub prąd.",
+      "whatHappened": "Według władz ukraińskich uderzenia uszkodziły infrastrukturę cywilną i spowodowały przerwy w dostawach.",
+      "keyFacts": [
+        "Skutki obejmowały kilka systemów komunalnych.",
+        "Służby prowadzą usuwanie szkód.",
+        "Dane o skali awarii są aktualizowane."
+      ],
+      "reactions": [
+        "Władze apelują o pozostanie w bezpiecznych miejscach."
+      ],
+      "whyItMatters": "Infrastruktura energetyczna pozostaje kluczowym celem i źródłem ryzyka humanitarnego.",
+      "context": "Ukraina wchodzi w zimowy okres z wysoką wrażliwością sieci.",
+      "watchNext": [
+        "Przywracanie usług",
+        "Nowe ostrzeżenia",
+        "Pomoc międzynarodowa"
+      ],
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        }
+      ],
+      "tags": [
+        "infrastruktura",
+        "energia",
+        "cywile"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "ukraine-air-defence-20261227",
+      "section": "Technologia",
+      "title": "Obrona powietrzna przechwyciła część dronów",
+      "lead": "Kijów raportuje setki użytych środków napadu.",
+      "whatHappened": "Ukraińskie siły powietrzne podały, że podczas ataku użyto pocisków balistycznych i 73 dronów, z których część zestrzelono.",
+      "keyFacts": [
+        "Liczby pochodzą z komunikatu strony ukraińskiej.",
+        "Niezależna weryfikacja pełnego bilansu trwa.",
+        "Atak łączył środki balistyczne i bezzałogowe."
+      ],
+      "reactions": [
+        "Rosja przedstawiła własny komunikat o działaniach odwetowych."
+      ],
+      "whyItMatters": "Skala salwy obciąża zapasy obrony powietrznej.",
+      "context": "Dane wojenne są obarczone ograniczeniami weryfikacji.",
+      "watchNext": [
+        "Oficjalny bilans przechwyceń",
+        "Dostawy obrony powietrznej"
+      ],
+      "sources": [
+        {
+          "title": "Źródło 1",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        },
+        {
+          "title": "Źródło 2",
+          "url": "https://www.youtube.com/watch?v=_ijK5UNvxSs"
+        }
+      ],
+      "tags": [
+        "obrona powietrzna",
+        "drony",
+        "rakiety"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "bangladesh-hasina-return-20261228",
+      "section": "Świat",
+      "title": "Napięcia w Bangladeszu po próbie powrotu Sheikh Hasiny",
+      "lead": "Była premier nie mogła wrócić, a w kraju narasta przemoc.",
+      "whatHappened": "Sheikh Hasina próbowała wrócić do Bangladeszu z wygnania w Indiach, lecz nie została wpuszczona. AP odnotowała narastającą przemoc i blokady dróg popierane przez jej zwolenników.",
+      "keyFacts": [
+        "Partia Hasiny pozostaje zakazana.",
+        "W przemocy od listopada zginęło co najmniej 26 osób według przywołanego bilansu.",
+        "W wielu miejscach doszło do blokad dróg i odcięcia dzielnic od stolicy."
+      ],
+      "reactions": [
+        "Dyplomaci podkreślają znaczenie monitorowania ewentualnego rozejmu na Ukrainie."
+      ],
+      "whyItMatters": "Kryzys może zwiększyć napięcia między Bangladeszem a Indiami i utrudnić stabilizację po zmianie władzy.",
+      "context": "Organizacja od miesięcy mierzyła się z blokadą wyboru kierownictwa.",
+      "watchNext": [
+        "Formalna aprobata",
+        "Plan pracy na 2027"
+      ],
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/0792fda17e9416a24e32b97669751553"
+        }
+      ],
+      "tags": [
+        "OBWE",
+        "Europa",
+        "bezpieczeństwo"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "poland-rcb-20261227",
+      "section": "Alerty",
+      "title": "Brak jednoznacznego nowego alertu RCB",
+      "lead": "W dostępnych komunikatach nie ma potwierdzonego nowego alarmu.",
+      "whatHappened": "Przegląd publicznej strony RCB nie przyniósł jednoznacznego nowego komunikatu o bezpośrednim zagrożeniu w Polsce.",
+      "keyFacts": [
+        "RCB pozostaje źródłem referencyjnym dla alertów.",
+        "Brak nowego komunikatu nie oznacza braku monitoringu.",
+        "Sygnały dotyczące wojny w Ukrainie wymagają sprawdzania oficjalnych kanałów."
+      ],
+      "reactions": [
+        "Zalecane jest śledzenie RCB i Dowództwa Operacyjnego."
+      ],
+      "whyItMatters": "To praktyczna informacja dla mieszkańców, ale nie zastępuje komunikatów lokalnych.",
+      "context": "BBC i CNN były częściowo ograniczone technicznie, a TVN24 dostarczał sygnały wymagające potwierdzeń.",
+      "watchNext": [
+        "RCB",
+        "MON",
+        "Dowództwo Operacyjne"
+      ],
+      "sources": [
+        {
+          "title": "RCB",
+          "url": "https://www.gov.pl/web/rcb/komunikaty"
+        }
+      ],
+      "tags": [
+        "Polska",
+        "RCB",
+        "alert"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "poland-holiday-commerce-20261227",
+      "section": "Gospodarka",
+      "title": "Niedziela handlowa pod koniec grudnia",
+      "lead": "Przepisy określają wyjątki od zakazu handlu.",
+      "whatHappened": "W grudniu obowiązują szczególne zasady dotyczące niedziel handlowych i rekompensaty za święto przypadające w sobotę.",
+      "keyFacts": [
+        "Szczegóły zależą od rodzaju placówki i grafiku pracy.",
+        "Pracodawca może wyznaczyć inny dzień wolny za święto.",
+        "Informacje wymagają sprawdzenia w oficjalnych przepisach."
+      ],
+      "reactions": [
+        "Inspekcja pracy przypomina o ograniczeniach."
+      ],
+      "whyItMatters": "Wpływa na planowanie zakupów i czasu pracy.",
+      "context": "To temat praktyczny, niezwiązany bezpośrednio z nową sytuacją bezpieczeństwa.",
+      "watchNext": [
+        "Komunikaty PIP",
+        "Godziny otwarcia sklepów"
+      ],
+      "sources": [
+        {
+          "title": "PIP",
+          "url": "https://krakow.pip.gov.pl/aktualnosci/dni-wolne-i-handel-w-niedziele-w-grudniu-2026-r?tmpl=print"
+        }
+      ],
+      "tags": [
+        "handel",
+        "praca",
+        "Polska"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "poland-weather-monitoring-20261227",
+      "section": "Polska",
+      "title": "Poranny monitoring pogody",
+      "lead": "Warunki drogowe pozostają tematem do sprawdzenia lokalnie.",
+      "whatHappened": "TVN24 wskazuje na poranne warunki wymagające uwagi, ale w dostępnych wynikach nie potwierdzono jednego nowego ogólnokrajowego alertu.",
+      "keyFacts": [
+        "Ryzyko zależy od regionu.",
+        "Należy sprawdzać IMGW i lokalne ostrzeżenia.",
+        "Brak ogólnego alertu nie wyklucza utrudnień."
+      ],
+      "reactions": [
+        "Kierowcy powinni dostosować prędkość do warunków."
+      ],
+      "whyItMatters": "Lokalne oblodzenia mogą szybko wpływać na bezpieczeństwo.",
+      "context": "To ostrożny sygnał, a nie potwierdzona sytuacja kryzysowa.",
+      "watchNext": [
+        "IMGW",
+        "lokalne centra zarządzania kryzysowego"
+      ],
+      "sources": [
+        {
+          "title": "TVN24",
+          "url": "https://tvn24.pl/najnowsze"
+        }
+      ],
+      "tags": [
+        "pogoda",
+        "drogi",
+        "Polska"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "middle-east-monitoring-20261227",
+      "section": "Świat",
+      "title": "Atak przypisywany Huti zabił dwie osoby w Rijadzie",
+      "lead": "Odłamki przechwyconego pocisku spadły na stolicę Arabii Saudyjskiej.",
+      "whatHappened": "Przegląd BBC i CNN nie dostarczył dostępnego, niezależnie potwierdzonego wydarzenia o skali porównywalnej z atakiem na Ukrainę.",
+      "keyFacts": [
+        "Źródła były częściowo ograniczone technicznie.",
+        "Brak potwierdzenia nie jest dowodem braku zdarzeń.",
+        "Wątek pozostaje w monitoringu redakcyjnym."
+      ],
+      "reactions": [
+        "Należy ponowić sprawdzenie w kolejnym slocie."
+      ],
+      "whyItMatters": "Ograniczony dostęp do źródeł zwiększa ryzyko opóźnienia informacji.",
+      "context": "Karta ma status obserwacyjny, nie alarmowy.",
+      "watchNext": [
+        "BBC",
+        "CNN",
+        "źródła oficjalne"
+      ],
+      "sources": [
+        {
+          "title": "Źródło 1",
+          "url": "https://apnews.com/article/dc0c56ad2f4e5d4f32a0f20ad4e88818"
+        }
+      ],
+      "tags": [
+        "Bliski Wschód",
+        "monitoring"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "ukraine-osce-monitoring-20261227",
+      "section": "Bezpieczeństwo",
+      "title": "OBWE ma znaczenie dla przyszłego monitoringu",
+      "lead": "Nowe przewodnictwo może usprawnić obserwację rozejmu.",
+      "whatHappened": "Uzgodnienie kandydatów do kierowania OBWE usuwa przeszkodę organizacyjną w okresie, gdy rozmowy o rozejmach na Ukrainie pozostają kruche.",
+      "keyFacts": [
+        "Mandat dotyczy lat 2027–2030.",
+        "OBWE ma doświadczenie w obserwacji konfliktów.",
+        "Nie jest to decyzja o wysłaniu nowej misji."
+      ],
+      "reactions": [
+        "Dyplomaci wiążą sprawę z rolą organizacji w Europie."
+      ],
+      "whyItMatters": "Instytucjonalna ciągłość może pomóc w weryfikowaniu ustaleń.",
+      "context": "To konsekwencja dyplomatyczna, nie bieżący alarm.",
+      "watchNext": [
+        "Decyzja ministrów",
+        "mandat misji"
+      ],
+      "sources": [
+        {
+          "title": "Źródło 1",
+          "url": "https://apnews.com/article/75d385b707df81de4d461bf59956687d"
+        }
+      ],
+      "tags": [
+        "OBWE",
+        "monitoring",
+        "Ukraina"
+      ],
+      "priority": "medium"
+    },
+    {
+      "id": "ukraine-civilian-risk-20261227",
+      "section": "Świat",
+      "title": "Ryzyko dla ludności cywilnej rośnie zimą",
+      "lead": "Uszkodzenia sieci zwiększają skutki kolejnych ataków.",
+      "whatHappened": "Po ataku władze Ukrainy informowały o przerwach w ogrzewaniu, wodzie i energii w części Kijowa.",
+      "keyFacts": [
+        "Skutki dotykają infrastruktury cywilnej.",
+        "Naprawy mogą zależeć od bezpieczeństwa ekip.",
+        "Bilans jest nadal aktualizowany."
+      ],
+      "reactions": [
+        "Służby miejskie prowadzą działania awaryjne."
+      ],
+      "whyItMatters": "Zimą nawet krótkie przerwy w dostawach zwiększają ryzyko humanitarne.",
+      "context": "To efekt konkretnego ataku, a nie prognoza dla całego kraju.",
+      "watchNext": [
+        "stan sieci",
+        "pomoc humanitarna"
+      ],
+      "sources": [
+        {
+          "title": "AP",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        }
+      ],
+      "tags": [
+        "cywile",
+        "energia",
+        "zima"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "ukraine-diplomacy-20261227",
+      "section": "Polityka",
+      "title": "Rozejm nie przełożył się na przełom rozmów",
+      "lead": "Przerwa w walkach była krótkim testem, nie pokojem.",
+      "whatHappened": "Świąteczna pauza ograniczyła duże ataki, lecz po jej końcu działania zbrojne wróciły, a trwałe porozumienie pozostaje nieosiągnięte.",
+      "keyFacts": [
+        "USA wspierały rozmowy o przerwach świątecznych.",
+        "Strony różnią się w ocenie naruszeń.",
+        "Zaplanowano następne krótkie rozejmy."
+      ],
+      "reactions": [
+        "Europejskie rządy apelują o przejście do trwalszego zawieszenia broni."
+      ],
+      "whyItMatters": "Krótka pauza może budować kanał kontaktu, ale nie gwarantuje deeskalacji.",
+      "context": "Wojna trwa niemal pięć lat.",
+      "watchNext": [
+        "negocjacje",
+        "warunki gwarancji bezpieczeństwa"
+      ],
+      "sources": [
+        {
+          "title": "Reuters",
+          "url": "https://www.investing.com/news/world-news/us-to-monitor-christmas-ceasefire-in-ukraine-kyiv-says-5103696"
+        }
+      ],
+      "tags": [
+        "pokój",
+        "negocjacje",
+        "Ukraina"
+      ],
+      "priority": "high"
+    },
+    {
+      "id": "tech-ai-monitoring-20261227",
+      "section": "Technologia",
+      "title": "Nowe sygnały o cyberatakach w sektorze płatności",
+      "lead": "Reuters podał informacje o ataku z użyciem AI na konta rozliczeniowe firm w Chinach.",
+      "whatHappened": "W dostępnych wynikach BBC i CNN nie potwierdzono nowego wydarzenia technologicznego, które wymagałoby osobnej aktualizacji Pulsu Dnia.",
+      "keyFacts": [
+        "Kanały były częściowo ograniczone.",
+        "Nie wykorzystano niepotwierdzonych doniesień.",
+        "Temat zostaje w kolejce obserwacyjnej."
+      ],
+      "reactions": [
+        "Kolejny przegląd powinien obejmować regulacje i cyberbezpieczeństwo."
+      ],
+      "whyItMatters": "Ostrożność ogranicza ryzyko publikacji niezweryfikowanej informacji.",
+      "context": "Karta sygnalizuje brak materialnej zmiany, nie brak aktywności sektora.",
+      "watchNext": [
+        "BBC",
+        "CNN",
+        "komunikaty regulatorów"
+      ],
+      "sources": [
+        {
+          "title": "Źródło 1",
+          "url": "https://www.reuters.com/"
+        }
+      ],
+      "tags": [
+        "AI",
+        "technologia",
+        "monitoring"
+      ],
+      "priority": "low"
+    },
+    {
+      "id": "poland-official-monitoring-20261227",
+      "section": "Polska",
+      "title": "Incydent w fińskiej przestrzeni powietrznej",
+      "lead": "Finlandia przechwyciła obiekt uznany za prawdopodobnie rosyjski pocisk manewrujący.",
+      "whatHappened": "W związku ze wznowieniem walk na Ukrainie krajowy monitoring powinien opierać się na komunikatach RCB, MON i Dowództwa Operacyjnego.",
+      "keyFacts": [
+        "Nie potwierdzono nowego alertu dla Polski.",
+        "Sygnały medialne wymagają weryfikacji urzędowej.",
+        "Kanały oficjalne mogą aktualizować komunikaty niezależnie od serwisów informacyjnych."
+      ],
+      "reactions": [
+        "Zalecane jest korzystanie z komunikatów państwowych w razie alarmu."
+      ],
+      "whyItMatters": "Zmniejsza ryzyko pomylenia informacji o wojnie za granicą z zagrożeniem na terytorium Polski.",
+      "context": "To karta operacyjna dotycząca źródeł, nie nowy alert.",
+      "watchNext": [
+        "RCB",
+        "MON",
+        "Dowództwo Operacyjne"
+      ],
+      "sources": [
+        {
+          "title": "Źródło 1",
+          "url": "https://news.sky.com/story/ukraine-war-latest-zelensky-warns-of-possible-massive-russian-attacks-before-new-year-ceasefire-12541713"
+        }
+      ],
+      "tags": [
+        "Polska",
+        "oficjalne źródła",
+        "bezpieczeństwo"
+      ],
+      "priority": "medium"
+    }
+  ]
+}
