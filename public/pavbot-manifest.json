@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-29T14:03:42.049236+00:00",
+  "generatedAt": "2026-12-29T17:19:18.380314+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -18,13 +18,26 @@
       "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/YYYY-MM-DD-HHMM-mobile-brief.pdf"
     },
     {
+      "id": "pavbot-aktualne-wydarzenia-mobile-19-33",
+      "name": "Pavbot Aktualne Wydarzenia Mobile 19:33",
+      "enabled": true,
+      "kind": "researchAudio",
+      "topic": "aktualne-wydarzenia-mobile",
+      "topicPath": "research/aktualne-wydarzenia-mobile",
+      "cadence": "daily at 19:33 local time",
+      "sourcePath": "docs/how-to-use.md",
+      "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
+      "output": "research/aktualne-wydarzenia-mobile/pdfs/YYYY-MM-DD-HHMM-mobile-brief.pdf",
+      "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/YYYY-MM-DD-HHMM-mobile-brief.pdf"
+    },
+    {
       "id": "pavbot-llm-ai-jobs-wroclaw-research",
       "name": "Pavbot LLM/AI Jobs Wrocław Research",
       "enabled": true,
       "kind": "research",
       "topic": "llm-ai-jobs-wroclaw",
       "topicPath": "research/llm-ai-jobs-wroclaw",
-      "cadence": "twice daily; repository reports use `YYYY-MM-DD-HHMM` filenames",
+      "cadence": "daily at 03:40 local time; repository reports use `YYYY-MM-DD-HHMM` filenames",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
       "output": "research/llm-ai-jobs-wroclaw/runs/YYYY-MM-DD-HHMM.md",
@@ -44,13 +57,13 @@
       "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/YYYY-MM-DD/podcast.mp3"
     },
     {
-      "id": "pavbot-polska-wiat-research-08-30",
-      "name": "Pavbot Polska Świat Research 08:30",
+      "id": "pavbot-polska-wiat-research-19-33",
+      "name": "Pavbot Polska Świat Research 19:33",
       "enabled": true,
       "kind": "research",
       "topic": "polska-swiat",
       "topicPath": "research/polska-swiat",
-      "cadence": "daily at 08:30 local time",
+      "cadence": "daily at 19:33 local time",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md"
     },
@@ -68,6 +81,19 @@
       "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/data/YYYY-MM-DD-HHMM-pulse-news.json"
     },
     {
+      "id": "pavbot-reddit-safari-humor-radar",
+      "name": "Pavbot Reddit Safari Humor Radar",
+      "enabled": true,
+      "kind": "automation",
+      "topic": "reddit-radar",
+      "topicPath": "research/reddit-radar",
+      "cadence": "00:06, 06:06, 12:06 and 18:06 Europe/Warsaw",
+      "sourcePath": "docs/how-to-use.md",
+      "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
+      "output": "research/reddit-radar/data/YYYY-MM-DD-HHMM-reddit-radar.json",
+      "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/data/YYYY-MM-DD-HHMM-reddit-radar.json"
+    },
+    {
       "id": "pavbot-tech-podcast-09-00",
       "name": "Pavbot Tech Podcast 09:00",
       "enabled": true,
@@ -82,12 +108,23 @@
     },
     {
       "id": "codex-agent-automation-daily-research",
-      "name": "Pavbot Tech Research 08:00",
+      "name": "Pavbot Tech Research 07:57",
       "enabled": true,
       "kind": "research",
       "topic": "tech-news",
       "topicPath": "research/tech-news",
-      "cadence": "daily at 08:00 local time",
+      "cadence": "daily at 07:57 local time",
+      "sourcePath": "docs/how-to-use.md",
+      "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md"
+    },
+    {
+      "id": "pavbot-tech-research-19-33",
+      "name": "Pavbot Tech Research 19:33",
+      "enabled": true,
+      "kind": "research",
+      "topic": "tech-news",
+      "topicPath": "research/tech-news",
+      "cadence": "daily at 19:33 local time",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md"
     }
@@ -138,6 +175,17 @@
   ],
   "artifacts": [
     {
+      "id": "research/puls-dnia-news/runs/2026-12-29-1818.md",
+      "type": "run",
+      "topic": "puls-dnia-news",
+      "title": "Puls Dnia, 2026-12-29 18:18",
+      "path": "research/puls-dnia-news/runs/2026-12-29-1818.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/runs/2026-12-29-1818.md",
+      "sizeBytes": 10845,
+      "date": "2026-12-29",
+      "time": "18:18"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-12-29-1502.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -169,6 +217,18 @@
       "sizeBytes": 1995,
       "date": "2026-12-29",
       "time": "06:00"
+    },
+    {
+      "id": "research/puls-dnia-news/data/2026-12-29-1818-pulse-news.json",
+      "type": "pulseNewsData",
+      "topic": "puls-dnia-news",
+      "title": "Pulse news data",
+      "path": "research/puls-dnia-news/data/2026-12-29-1818-pulse-news.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/data/2026-12-29-1818-pulse-news.json",
+      "sizeBytes": 45376,
+      "date": "2026-12-29",
+      "time": "18:18",
+      "itemCount": 8
     },
     {
       "id": "research/puls-dnia-news/data/2026-12-29-1502-pulse-news.json",
