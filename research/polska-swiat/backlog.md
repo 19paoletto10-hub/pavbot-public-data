@@ -1,52 +1,12 @@
 # Topic Backlog: polska-swiat
 
-## 2026-12-28 follow-up
+## 2026-11-10 follow-up
 
 | Priority | Item | Reason | Next Step | Status |
 | --- | --- | --- | --- | --- |
-| High | Zweryfikować skutki kolejnych ataków po rozejmie | AP podaje co najmniej 12 ofiar i szerokie uderzenia | Śledzić bilans, energetykę, wodę oraz kolejne pauzy | Open |
-| High | Dokończyć identyfikację Geran-5 pod Hrubieszowem | Typ i pochodzenie pozostają określone jako najprawdopodobniejsze | Sprawdzić wyniki badań, MON/DORSZ i reakcję NATO | Open |
-| Medium | Śledzić wdrożenie pakietu przewodnictw OBWE | Uzgodnienie proceduralne nie jest jeszcze mandatem monitoringowym | Sprawdzić formalne zatwierdzenie i przyszłe misje OBWE | Open |
-
-## 2026-12-25 follow-up
-
-| Priority | Item | Reason | Next Step | Status |
-| --- | --- | --- | --- | --- |
-| High | Zweryfikować rozejm po 26 grudnia | AP i BBC opisują naruszenia oraz brak zgody na przedłużenie | Śledzić uderzenia dalekiego zasięgu, monitoring i kolejne terminy rozejmu | Open |
-| High | Ustalić zakres wycieku Axpo Polska | Firma podała kategorie danych, ale nie pełną liczbę osób ani skutki | Sprawdzić komunikaty Axpo, UODO, CERT Polska i organy ścigania | Open |
-| Medium | Monitorować incydenty nad Bałtykiem | Przechwycenie Su-24MR wymaga potwierdzenia szczegółów przez MON/NATO | Sprawdzić trasę, odległość od RP i ewentualne kolejne loty | Open |
-
-## 2026-12-24 follow-up
-
-| Priority | Item | Reason | Next Step | Status |
-| --- | --- | --- | --- | --- |
-| High | Weryfikować rozejm do 8 stycznia | Strony zgłaszają naruszenia już w pierwszej dobie | Śledzić monitoring, uderzenia dalekiego zasięgu i kolejne okna rozejmu | Open |
-| Medium | Sprawdzić korektę KPO | Ostatnia transza została pomniejszona za cel dotyczący portów offshore | Znaleźć dokument KE z dokładną kwotą i ścieżką odzyskania środków | Open |
-
-## 2026-12-23 follow-up
-
-| Priority | Item | Reason | Next Step | Status |
-| --- | --- | --- | --- | --- |
-| High | Verify świąteczny rozejm | Atak poprzedził uzgodnioną przerwę | Śledzić naruszenia, bilans szkód i mechanizm weryfikacji | Open |
-| High | Finlandia/NATO | Zestrzelony obiekt ma nieustalone pochodzenie | Sprawdzić identyfikację i reakcję sojuszniczą | Open |
-| Medium | KPO | Ostatnia transza została pomniejszona | Znaleźć dokument KE o korekcie i kamieniach milowych offshore | Open |
-
-## 2026-12-22 follow-up
-
-| Priority | Item | Reason | Next Step | Status |
-| --- | --- | --- | --- | --- |
-| High | Follow presidential vetoes | Two vetoes affect election rules and sanctions policy | Track parliamentary override attempts, official justifications and government response | Open |
-| High | Verify Polish and German sabotage cases | ABW and German prosecutors describe suspected Russian-linked activity | Follow charges, evidence and court decisions; keep language process-based | Open |
-| High | Verify Ukrainian missile and holiday ceasefire | Both claims currently rely mainly on Ukrainian statements | Check independent imagery, Russian readouts, prisoner exchange and ceasefire execution | Open |
-
-## 2026-10-24 follow-up
-
-| Priority | Item | Reason | Next Step | Status |
-| --- | --- | --- | --- | --- |
-| High | Verify Oleshky humanitarian ceasefire | AP reports a local ceasefire and aid mission, but implementation is pending | Check AP, Ukrainian and Russian readouts for execution, access and casualties | Open |
-| High | Monitor Starlink/Starshield restoration | Ukraine reports restored speeds after front-line disruption | Check SpaceX, Ukrainian military and independent technical reporting for durability | Open |
-| High | Track successor to Pełczyńska-Nałęcz | Tusk has two candidates while Poland 2050 claims the ministry | Watch KPRM, Poland 2050 and next Sejm votes for nomination and coalition impact | Open |
-| Medium | Track Black Sea shipping incidents | The Romania vessel sinking follows earlier incidents near NATO members | Check Romanian authorities, operators and maritime advisories for attribution and route changes | Open |
+| High | Track Abu Dhabi trilateral talks format consolidation | First substantive USA-Russia-Ukraine round since early 2026; Russia shows "flexibility" on Donbas, EU prepares a parallel independent peace treaty | Check White House, Kremlin and Downing Street readouts for confirmed participants, agenda, ceasefire conditions; verify if NATO-Russia Council reconvenes | Open |
+| High | Monitor Kramatorsk frontline after Siverske fall | Russian offensive concentrates in Donbas (56 casualties); Siverske's loss opens a ~40 km advance path | Compare daily casualty reports from Institute for the Study of War and Ukrainian General Staff; watch for counteroffensive announcements | Open |
+| High | Track EU "independent peace treaty" with Kyiv format | European leaders signal an EU+Ukraine track separate from US-Russia dealmaking pressure on Ukraine | Check French Government statement, German foreign ministry, and EU Council meeting agenda for publication of a draft or roadmap | Open |
 
 ## 2026-10-23 follow-up
 
@@ -700,12 +660,6 @@
 - Sprawdzić, czy administracja USA oficjalnie potwierdziła zakres i trwałość wznowionego udostępniania danych wywiadowczych Ukrainie.
 - Monitorować komunikaty Dowództwa Operacyjnego RSZ, RCB i PAŻP po dzisiejszych prewencyjnych działaniach lotnictwa oraz ewentualne powtórzenie ograniczeń na lotniskach wschodniej Polski.
 - Zweryfikować niezależnie skalę szkód w rosyjskiej infrastrukturze naftowej po ukraińskim ataku dronowym; nie utożsamiać pożarów z trwałym wyłączeniem obiektów bez danych operacyjnych.
-
-## 2026-12-27
-
-- [ ] High: Zweryfikować końcowy raport służb o typie i pochodzeniu drona znalezionego pod Hrubieszowem oraz stanowisko NATO.
-- [ ] High: Monitorować bilans ofiar i szkód po wznowieniu rosyjskich ataków na Kijów, Słowiańsk i inne miasta.
-- [ ] Medium: Śledzić kolejne okna rozejmu przełomu roku i prawosławnych świąt oraz ewentualny mechanizm monitoringu.
 
 ## 2026-10-19
 
