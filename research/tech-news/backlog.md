@@ -577,3 +577,6 @@
 | High | Track EU text provenance rollout | OpenAI will introduce text watermarking in the EU, but detection has known limits | Watch editing resilience, detector governance, user disclosure and interoperability | Open |
 | Medium | Validate Mistral Large 4 independently | Mistral's open-weight model is announced before the planned weight release and independent testing | Watch license, red-team results, external benchmarks and serving cost | Open |
 | Medium | Evaluate independent agent guardrails | NVIDIA's OpenShell/Sentry pattern separates agent authority from runtime monitoring | Watch source audit, IAM/SIEM integrations, false positives and external deployments | Open |
+| High | Verify US chip export implementation | Ustawa ma wejść w życie 1 stycznia, ale praktyczne wymagania dla licencji, lokalizacji chipów i zdalnego compute są jeszcze nieznane | Sprawdzić wytyczne BIS i pierwsze decyzje licencyjne | Open |
+| High | Track China AI Law draft | Pierwsze czytanie 81-artykułowego projektu rozpoczyna proces kompleksowej regulacji AI | Pobrać pełny tekst po publikacji i porównać zakres odpowiedzialności dostawców | Open |
+| High | Test Gemini cryptanalysis safeguards | Google ogłosił rollout bez wskaźnika odmów i niezależnego benchmarku | Monitorować zakres API, testy zewnętrzne i wpływ na defensywne badania | Open |

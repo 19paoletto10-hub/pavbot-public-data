@@ -1,5 +1,11 @@
 # Topic Index: tech-news
 
+## Poranny update 2026-12-28
+
+Nowa oś regulacyjno-infrastrukturalna: amerykańska ustawa Export Controls Modernization Act ma wejść w życie 1 stycznia mimo odmowy podpisu przez prezydenta; Chiny rozpoczęły pierwsze czytanie kompleksowej ustawy AI; Google DeepMind wdraża w Gemini Carbon i Neon zabezpieczenia ograniczające użycie do osłabiania powszechnej kryptografii. Wszystkie trzy elementy są na etapie wdrożenia lub legislacji, więc skuteczność trzeba mierzyć po wytycznych wykonawczych, pełnym tekście chińskiego projektu i niezależnych testach zabezpieczeń.
+
+Last updated: 2026-12-28
+
 ## Poranny update 2026-11-10 08:02
 
 34 dni przerwy. Krajobraz przesunął się od "agenci działają" do "agenci działają w produkcji". 
