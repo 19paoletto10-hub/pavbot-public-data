@@ -1,6 +1,27 @@
 # Topic Index: llm-ai-jobs-wroclaw
 
-Last updated: 2026-12-28 01:40 CET
+Last updated: 2026-12-29 04:11 CET
+
+## Recent report 2026-12-29 04:11
+
+Runda dodała świeże karty EPAM dla agentic Python/LangGraph i architektury GenAI, potwierdziła salary-bearing sygnały Sigmoidal i JobNonStop oraz aktualny hub AI Opera. [Raport](runs/2026-12-29-0411.md).
+
+### Material changes
+
+- EPAM: Senior AI Solutions Engineer with Python, Senior Python / LangGraph Engineer i Generative AI Systems Architect; Wrocław/remote, brak widełek.
+- Sigmoidal: AI Engineer / Senior AI Engineer, remote, 7 260–8 711 USD/mies. B2B, LLM/RAG/MCP.
+- JobNonStop: Machine Learning Engineer, Wrocław + inne, hybryda, 3 859–10 854 USD/mies., RAG/LLM/MLOps/NLP/agenci.
+- Opera: kanoniczna strona nadal pokazuje cztery role AI security i on-device inference we Wrocławiu/Warszawie.
+
+## Seen Opportunities Added 2026-12-29 04:11
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| epam-senior-ai-solutions-engineer-python-wroclaw-remote | EPAM Systems | Senior AI Solutions Engineer with Python | Wrocław / remote | 2026-12-29-0411 | 2026-12-29-0411 | Open | LLM, LangChain, RAG, NLP, agentic workflows, AWS/Azure; brak widełek. | [Just Join IT](https://justjoin.it/job-offers/wroclaw) |
+| epam-senior-python-langgraph-engineer-wroclaw-remote | EPAM Systems | Senior Python / LangGraph Engineer | Wrocław / remote | 2026-12-29-0411 | 2026-12-29-0411 | Open | LangGraph, asyncio, agent orchestration, observability, AWS; brak widełek. | [Just Join IT](https://justjoin.it/job-offers/wroclaw) |
+| epam-generative-ai-systems-architect-wroclaw-remote | EPAM Systems | Generative AI Systems Architect | Wrocław / remote | 2026-12-29-0411 | 2026-12-29-0411 | Open | GenAI operations, LLMOps, Kubernetes, Terraform, security by design; brak widełek. | [Just Join IT](https://justjoin.it/job-offers/wroclaw) |
+| sigmoidal-ai-engineer-senior-ai-engineer-wroclaw-remote-20261229 | Sigmoidal | AI Engineer / Senior AI Engineer | Wrocław +4 / remote | 2026-12-29-0411 | 2026-12-29-0411 | Open | Python, LLM, RAG, MCP; 7 260–8 711 USD/mies. B2B. | [Just Join IT](https://justjoin.it/job-offers/all-locations/ai) |
+| jobnonstop-machine-learning-engineer-wroclaw-ai-20261229 | JobNonStop | Machine Learning Engineer | Wrocław +4 / hybrydowo | 2026-12-29-0411 | 2026-12-29-0411 | Open | RAG, LLM, MLOps, NLP, agentic AI; 3 859–10 854 USD/mies. | [Just Join IT](https://justjoin.it/job-offers/wroclaw?sortBy=salary) |
 
 ## Recent report 2026-12-28 01:40
 

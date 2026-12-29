@@ -252,3 +252,8 @@
 ## 2026-12-28
 
 - [ ] Przy kolejnej rundzie potwierdzić status i warunki kart SQUAD, Moondigo, Link Group i Addepto na stronach pracodawców lub aktualnych boardach.
+
+## Follow-up 2026-12-29 04:11
+
+- [ ] EPAM: znaleźć kanoniczne karty pracodawcy i potwierdzić klienta, typ umowy oraz znaczenie remote dla nowych ról agentic/LangGraph/GenAI architecture.
+- [ ] Sigmoidal i JobNonStop: potwierdzić kanoniczny URL, walutę widełek, klienta końcowego i rzeczywistą politykę hybrydową.

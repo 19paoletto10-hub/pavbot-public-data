@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-12-29",
+  "runTime": "04:11",
+  "executiveSummary": "Najmocniejszy nowy sygnał to EPAM: kilka świeżych kart z konkretnym zakresem agentic AI, LangGraph, RAG, MCP, LLMOps i architekturą systemów GenAI, wszystkie z lokalizacją Wrocław/remote. Sigmoidal pokazuje aktywną zdalną rolę AI Engineer / Senior AI Engineer z widełkami 7 260–8 711 USD miesięcznie B2B. JobNonStop ma nową kartę Machine Learning Engineer z RAG, LLM, MLOps, NLP i agentic AI oraz widełkami 3 859–10 854 USD miesięcznie. Opera utrzymuje cztery bezpośrednie, hybrydowe role w hubie AI we Wrocławiu/Warszawie.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "EPAM Systems — Senior AI Solutions Engineer with Python",
+      "company": "Nieznana firma",
+      "location": "Wrocław, 100% remote według boardu.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "Python, LLM, LangChain, RAG, NLP, agentic workflows, prompt engineering, AWS i Azure.",
+      "whyInteresting": "szeroki, produkcyjny zakres od aplikacji RAG i agentów po integracje chmurowe; świeża karta ma krótki deklarowany czas publikacji.",
+      "uncertainty": "źródło boardowe; klient końcowy i warunki kontraktu wymagają potwierdzenia.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "Python",
+        "AWS",
+        "Azure"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "EPAM Systems — Senior Python / LangGraph Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław, 100% remote według boardu.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Senior",
+      "fitSummary": "Python, LangGraph, asyncio, agent orchestration, OpenTelemetry, AWS, Redis i PostgreSQL.",
+      "whyInteresting": "wyraźnie inżynierska rola wokół orkiestracji agentów i obserwowalności, a nie ogólnego data engineeringu.",
+      "uncertainty": "board mirror; zakres klienta i seniority do potwierdzenia w aplikacji.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw"
+      ],
+      "tags": [
+        "Python",
+        "AWS"
+      ]
+    },
+    {
+      "rank": 3,
+      "title": "EPAM Systems — Generative AI Systems Architect",
+      "company": "Nieznana firma",
+      "location": "Wrocław, 100% remote według boardu.",
+      "workMode": "Remote",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "GenAI operations, LLM, LLMOps, Terraform, Kubernetes, Docker, CI/CD i security by design.",
+      "whyInteresting": "łączy architekturę platformy GenAI z operacjonalizacją, bezpieczeństwem i infrastrukturą produkcyjną.",
+      "uncertainty": "publiczna karta nie ujawnia klienta ani modelu umowy.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw"
+      ],
+      "tags": [
+        "LLM",
+        "GenAI",
+        "LLMOps"
+      ]
+    },
+    {
+      "rank": 4,
+      "title": "Sigmoidal — AI Engineer / Senior AI Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław + inne lokalizacje, 100% remote.",
+      "workMode": "Remote",
+      "compensation": "7 260–8 711 USD/mies. B2B według publicznej karty.",
+      "seniority": "Senior",
+      "fitSummary": "Python, LLM, RAG, MCP, Claude Code, AWS i Docker.",
+      "whyInteresting": "aktualny, salary-bearing sygnał z AI-native stackiem obejmującym MCP i RAG.",
+      "uncertainty": "karta boardowa; wymaga potwierdzenia kanonicznego URL, klienta i waluty rozliczenia.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/all-locations/ai"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "Python",
+        "AWS"
+      ]
+    },
+    {
+      "rank": 5,
+      "title": "JobNonStop — Machine Learning Engineer",
+      "company": "Nieznana firma",
+      "location": "Wrocław + inne lokalizacje, hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "3 859–10 854 USD/mies. zależnie od kontraktu.",
+      "seniority": "Nieokreślony",
+      "fitSummary": "RAG, generative AI, LLM, MLOps, CI/CD, prompt engineering, NLP i agentic AI.",
+      "whyInteresting": "praktyczna rola łącząca modelowanie, wdrożenia i utrzymanie systemów GenAI.",
+      "uncertainty": "oferta agencyjna; klient końcowy, typ umowy i dokładna częstotliwość pracy z biura nie są jawne.",
+      "sourceURLs": [
+        "https://justjoin.it/job-offers/wroclaw?sortBy=salary"
+      ],
+      "tags": [
+        "Agentic AI",
+        "RAG",
+        "LLM",
+        "GenAI",
+        "MLOps"
+      ]
+    },
+    {
+      "rank": 6,
+      "title": "Opera — Senior/Principal Engineer, AI Security & Model Internals / On-Device Inference & GPU Kernels",
+      "company": "Nieznana firma",
+      "location": "Wrocław/Warszawa, hybrydowo.",
+      "workMode": "Hybrid",
+      "compensation": "Brak publicznych widełek.",
+      "seniority": "Principal",
+      "fitSummary": "bezpośredni hub AI obejmujący bezpieczeństwo modeli, internals, inference on-device i GPU kernels.",
+      "whyInteresting": "cztery aktualne karty pracodawcy tworzą rzadki lokalny klaster wokół inference i bezpieczeństwa AI.",
+      "uncertainty": "strona lokalizacji grupuje karty; szczegółowy opis odpowiedzialności i warunki są na stronach poszczególnych ofert.",
+      "sourceURLs": [
+        "https://jobs.opera.com/locations/wroclaw"
+      ],
+      "tags": []
+    }
+  ],
+  "changes": [
+    "Dodano świeże karty EPAM: Senior AI Solutions Engineer with Python, Senior Python / LangGraph Engineer oraz Generative AI Systems Architect.",
+    "Potwierdzono aktualny, salary-bearing sygnał Sigmoidal oraz nową kartę JobNonStop Machine Learning Engineer.",
+    "Opera nadal utrzymuje lokalny hub AI z czterema rolami inference/security; nie traktuję tego jako nowych ofert, lecz jako aktualne potwierdzenie źródła kanonicznego.",
+    "ITDS Senior Python AI Engineer pozostaje interesującym sygnałem z widełkami 21 000–27 300 PLN brutto/mies. i wizytą we Wrocławiu nie częściej niż raz w miesiącu, ale nie został powtórzony jako niezmieniona karta."
+  ],
+  "risks": [],
+  "recommendedActions": [],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — oferty Wrocław",
+      "url": "https://justjoin.it/job-offers/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — oferty AI/ML",
+      "url": "https://justjoin.it/job-offers/all-locations/ai",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — Wrocław jobs",
+      "url": "https://jobs.opera.com/locations/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — Upvanta Senior Software Engineer – AI & Automation",
+      "url": "https://nofluffjobs.com/job/senior-software-engineer-ai-automation-upvanta-wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Pracuj.pl — ITDS Senior Python AI Engineer – LLM & RAG",
+      "url": "https://www.pracuj.pl/praca/senior-python-ai-engineer-llm-rag-wroclaw%2Coferta%2C1005222273",
+      "status": "checked"
+    }
+  ]
+}
