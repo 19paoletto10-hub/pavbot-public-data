@@ -1,6 +1,22 @@
 # Topic Index: llm-ai-jobs-wroclaw
 
-Last updated: 2026-12-29 04:11 CET
+Last updated: 2026-12-30 03:38 CET
+
+## Recent report 2026-12-30 03:38
+
+Runda dodała Ideamotive Senior Python / AI / LLM Developer oraz zaktualizowała kartę deepsense.ai Senior Applied AI Engineer o aktywny termin, widełki i zakres produkcyjnych agentów. [Raport](runs/2026-12-30-0338.md).
+
+### Material changes
+
+- Ideamotive: remote z wizytą we Wrocławiu raz w miesiącu, 130–150 PLN + VAT/h B2B, termin 02.01.2027.
+- deepsense.ai: remote z Wrocławiem na liście lokalizacji, 20 000–30 000 PLN + VAT/mies. B2B, termin 11.01.2027, LLM/RAG/agenci/evaluation.
+
+## Seen Opportunities Added 2026-12-30 03:38
+
+| Canonical key | Company | Title | Location / remote | First seen | Last seen | Status | Material changes | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| https://nofluffjobs.com/pl/job/senior-python-ai-llm-developer-ideamotive-remote | Ideamotive | Senior Python / AI / LLM Developer | Polska / remote, Wrocław raz w miesiącu | 2026-12-30-0338 | 2026-12-30-0338 | Open / termin 02.01.2027 | Python, LLM, RAG, agenci, MCP; 130–150 PLN + VAT/h B2B. | [No Fluff Jobs](https://nofluffjobs.com/pl/job/senior-python-ai-llm-developer-ideamotive-remote) |
+| https://nofluffjobs.com/job/senior-applied-ai-engineer-deepsense-ai-west-pomeranian-1 | deepsense.ai | Senior Applied AI Engineer | Polska / 100% remote, Wrocław na liście lokalizacji | 2026-06-20-0141 | 2026-12-30-0338 | Open / termin 11.01.2027 | Potwierdzone widełki 20 000–30 000 PLN + VAT/mies. B2B oraz zakres RAG, agentów, MCP i ewaluacji. | [No Fluff Jobs](https://nofluffjobs.com/job/senior-applied-ai-engineer-deepsense-ai-west-pomeranian-1) |
 
 ## Recent report 2026-12-29 04:11
 

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "status": "Material update",
+  "runDate": "2026-12-30",
+  "runTime": "03:38",
+  "executiveSummary": "Najmocniejsza jest karta deepsense.ai: łączy produkcyjne LLM-y, RAG, agent architectures, ewaluację i pracę z klientem, a także podaje widełki 20 000–30 000 PLN + VAT miesięcznie B2B oraz termin 11 stycznia 2027. Najbardziej konkretna lokalnie alternatywa to Ideamotive: zdalny senior Python/LLM z wizytą we Wrocławiu raz w miesiącu, stawką 130–150 PLN/h B2B i terminem 2 stycznia 2027. Dzisiejszy przegląd pokazuje przewagę ról, które łączą budowę aplikacji RAG/agentów z odpowiedzialnością za produkcję i integracje, ale nie daje podstaw do wniosków o trendzie całego rynku.",
+  "opportunities": [
+    {
+      "rank": 1,
+      "title": "Senior Applied AI Engineer",
+      "company": "deepsense.ai",
+      "location": "100% remote; Wrocław znajduje się na liście lokalizacji.",
+      "workMode": "Remote",
+      "compensation": "20 000–30 000 PLN + VAT miesięcznie, B2B.",
+      "seniority": "Senior",
+      "fitSummary": "produkcyjne LLM-y, prompting, context engineering, architektury agentów, tool use, RAG, ewaluacja, Python, Kubernetes, LangGraph/CrewAI/MCP.",
+      "whyInteresting": "rola obejmuje cały cykl — od scoping workshopu i architektury po kod oraz ownership wdrożonego agenta.",
+      "uncertainty": "karta jest ofertą firmy na boardzie; przed aplikacją warto potwierdzić, czy Wrocław oznacza wyłącznie możliwość pracy zdalnej, oraz jaki udział ma presales.",
+      "sourceURLs": [
+        "https://nofluffjobs.com/job/senior-applied-ai-engineer-deepsense-ai-west-pomeranian-1"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "Python"
+      ]
+    },
+    {
+      "rank": 2,
+      "title": "Senior Python / AI / LLM Developer",
+      "company": "Ideamotive",
+      "location": "praca zdalna, z wizytą we Wrocławiu jeden dzień w miesiącu.",
+      "workMode": "Remote",
+      "compensation": "130–150 PLN + VAT za godzinę, B2B; oferta ważna do 2027-01-02.",
+      "seniority": "Senior",
+      "fitSummary": "produkcyjne aplikacje LLM/GenAI i agentów, RAG, embeddings, wyszukiwanie semantyczne i hybrydowe, vector databases, Python, LangChain/LangGraph, LiteLLM/Ollama/vLLM.",
+      "whyInteresting": "ma jawny termin i stawkę oraz jasno opisuje odpowiedzialność za architekturę, optymalizację i rozwój produkcyjnych aplikacji.",
+      "uncertainty": "projekt jest realizowany dla nieujawnionego klienta z sektora infrastruktury; trzeba zapytać o domenę, wymagany poziom bezpieczeństwa i częstotliwość wizyt.",
+      "sourceURLs": [
+        "https://nofluffjobs.com/pl/job/senior-python-ai-llm-developer-ideamotive-remote"
+      ],
+      "tags": [
+        "RAG",
+        "LLM",
+        "GenAI",
+        "Python"
+      ]
+    }
+  ],
+  "changes": [
+    "Ideamotive pojawia się jako nowa, bezpośrednia karta z terminem 2 stycznia i widełkami 130–150 PLN/h B2B.",
+    "deepsense.ai Senior Applied AI Engineer ma aktywną kartę z terminem 11 stycznia 2027, widełkami 20 000–30 000 PLN/mies. oraz doprecyzowanym zakresem produkcyjnych agentów, RAG i ewaluacji.",
+    "Opera nadal pokazuje cztery role AI we Wrocławiu/Warszawie, ale bez materialnej zmiany; nie powtarzam ich jako nowych."
+  ],
+  "risks": [
+    "Ogłoszenia No Fluff Jobs mogą zmienić status lub termin bez zachowania pełnej historii; sprawdź status bezpośrednio przed aplikacją.",
+    "W obu rolach nie jest jawny klient końcowy, a zakres wizyt/spotkań może zależeć od projektu.",
+    "Nie znaleziono niezależnej, aktualnej relacji o tych rekrutacjach; szczegóły oferty opierają się na kartach ogłoszeń, a strony firm służyły jako kontrola pracodawców i kontekstu."
+  ],
+  "recommendedActions": [
+    "deepsense.ai: aplikować przed 11 stycznia, przygotowując przykłady produkcyjnego RAG/agentów, ewaluacji i optymalizacji kosztu/latencji.",
+    "Ideamotive: przed aplikacją potwierdzić klienta, wymagania bezpieczeństwa i realny wymiar wizyty we Wrocławiu; termin jest bliski."
+  ],
+  "checkedSources": [
+    {
+      "title": "Just Join IT — Wrocław AI",
+      "url": "https://justjoin.it/job-offers/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "Just Join IT — AI/ML",
+      "url": "https://justjoin.it/job-offers/all-locations/ai",
+      "status": "checked"
+    },
+    {
+      "title": "No Fluff Jobs — AI/ML Wrocław",
+      "url": "https://nofluffjobs.com/pl/wroclaw/artificial-intelligence",
+      "status": "checked"
+    },
+    {
+      "title": "Pracuj.pl — AI Wrocław",
+      "url": "https://www.pracuj.pl/praca/ai%3Bkw/wroclaw%3Bwp",
+      "status": "checked"
+    },
+    {
+      "title": "Opera — Wrocław",
+      "url": "https://jobs.opera.com/locations/wroclaw",
+      "status": "checked"
+    },
+    {
+      "title": "deepsense.ai — Senior Applied AI Engineer",
+      "url": "https://nofluffjobs.com/job/senior-applied-ai-engineer-deepsense-ai-west-pomeranian-1",
+      "status": "checked"
+    },
+    {
+      "title": "Ideamotive — Senior Python / AI / LLM Developer",
+      "url": "https://nofluffjobs.com/pl/job/senior-python-ai-llm-developer-ideamotive-remote",
+      "status": "checked"
+    },
+    {
+      "title": "EPAM — careers",
+      "url": "https://www.epam.com/careers",
+      "status": "checked"
+    },
+    {
+      "title": "Sii — careers",
+      "url": "https://sii.pl/en/career/",
+      "status": "checked"
+    }
+  ]
+}
