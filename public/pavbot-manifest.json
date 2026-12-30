@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T17:10:58.210021+00:00",
+  "generatedAt": "2026-12-30T18:35:21.992617+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -353,6 +353,28 @@
       "itemCount": 4
     },
     {
+      "id": "research/polska-swiat/runs/2026-12-30-1931.md",
+      "type": "run",
+      "topic": "polska-swiat",
+      "title": "Ukraina bez przerwy przed rozejmem, Polska podnosi alarm",
+      "path": "research/polska-swiat/runs/2026-12-30-1931.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/runs/2026-12-30-1931.md",
+      "sizeBytes": 14690,
+      "date": "2026-12-30",
+      "time": "19:31"
+    },
+    {
+      "id": "research/polska-swiat/data/2026-12-30-1931-research.json",
+      "type": "researchData",
+      "topic": "polska-swiat",
+      "title": "Research data",
+      "path": "research/polska-swiat/data/2026-12-30-1931-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/data/2026-12-30-1931-research.json",
+      "sizeBytes": 17145,
+      "date": "2026-12-30",
+      "time": "19:31"
+    },
+    {
       "id": "research/polska-swiat/podcasts/2026-12-30/sources.md",
       "type": "podcastSources",
       "topic": "polska-swiat",
@@ -411,6 +433,17 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-30/podcast.mp3",
       "sizeBytes": 7330220,
       "date": "2026-12-30"
+    },
+    {
+      "id": "research/polska-swiat/pdfs/2026-12-30-1931-polska-swiat.pdf",
+      "type": "pdf",
+      "topic": "polska-swiat",
+      "title": "2026-12-30-1931-polska-swiat.pdf",
+      "path": "research/polska-swiat/pdfs/2026-12-30-1931-polska-swiat.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2026-12-30-1931-polska-swiat.pdf",
+      "sizeBytes": 81475,
+      "date": "2026-12-30",
+      "time": "19:31"
     },
     {
       "id": "research/llm-ai-jobs-wroclaw/runs/2026-12-30-0338.md",
@@ -35062,7 +35095,7 @@
       "title": "Topic Index: polska-swiat",
       "path": "research/polska-swiat/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/index.md",
-      "sizeBytes": 84063
+      "sizeBytes": 84288
     },
     {
       "id": "research/polska-swiat/backlog.md",
@@ -35071,7 +35104,7 @@
       "title": "Topic Backlog: polska-swiat",
       "path": "research/polska-swiat/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/backlog.md",
-      "sizeBytes": 125200
+      "sizeBytes": 125362
     },
     {
       "id": "research/llm-ai-jobs-wroclaw/topic.md",

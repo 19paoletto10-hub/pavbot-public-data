@@ -663,6 +663,8 @@
 
 ## 2026-10-19
 
+- [ ] 2026-12-31: sprawdzić, czy rozejm Rosja–Ukraina obejmuje ataki na miasta i energetykę oraz czy NATO odniosło się do dowodów Polski w sprawie drona.
+
 - [ ] Ustalić wspólnie z komunikatów Litwy, Polski i Ukrainy trasę drona, który eksplodował na Litwie; nie przedstawiać przejścia przez Polskę jako potwierdzonego.
 - [ ] Sprawdzić, czy NATO opublikuje techniczne ustalenia lub zwoła konsultacje po incydencie litewskim.
 - [ ] Monitorować przywracanie dostaw energii w Ukrainie i oficjalne wyjaśnienia dotyczące braku wcześniejszego ostrzeżenia.

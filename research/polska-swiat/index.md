@@ -1241,6 +1241,8 @@ konfliktowaniu Polaków i Ukraińców.
 - [2026-06-17](runs/2026-06-17.md)
 # Stan na 2026-10-18
 
+- 30 grudnia 2026: rosyjski atak na ukraińską energetykę poprzedził rozejm, doszło do wymiany po 350 jeńców; Polska potwierdziła rosyjskie pochodzenie drona pod Hrubieszowem, a rząd przedłużył program cen paliw.
+
 - 18 października 2026 Polska prowadziła prewencyjne działania lotnictwa w związku z rosyjskim atakiem na Ukrainę; czasowo ograniczono operacje na lotniskach w Lublinie i Rzeszowie, bez potwierdzonego w dostępnych komunikatach nowego naruszenia polskiej przestrzeni powietrznej.
 - Skala ukraińskiego ataku dronowego na Rosję i pożary infrastruktury naftowej w rejonie Petersburga zwiększają ryzyko dalszej eskalacji uderzeń w zaplecze energetyczne.
 - Według strony ukraińskiej USA wznowiły przekazywanie danych wywiadowczych; informację traktować jako wymagającą potwierdzenia i monitorować jej trwałość.
