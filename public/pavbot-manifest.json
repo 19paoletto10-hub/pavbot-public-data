@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T03:47:11.605548+00:00",
+  "generatedAt": "2026-12-30T04:02:20.289935+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -138,6 +138,13 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/topic.md"
     },
     {
+      "slug": "dzien-z-ai",
+      "title": "Dzień z AI",
+      "path": "research/dzien-z-ai",
+      "topicFilePath": "research/dzien-z-ai/topic.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/dzien-z-ai/topic.md"
+    },
+    {
       "slug": "llm-ai-jobs-wroclaw",
       "title": "Topic Contract: llm-ai-jobs-wroclaw",
       "path": "research/llm-ai-jobs-wroclaw",
@@ -206,6 +213,46 @@
       "sizeBytes": 5507,
       "date": "2026-12-30",
       "time": "03:38"
+    },
+    {
+      "id": "research/dzien-z-ai/podcasts/2026-12-30/sources.md",
+      "type": "podcastSources",
+      "topic": "dzien-z-ai",
+      "title": "Źródła — 2026-12-30",
+      "path": "research/dzien-z-ai/podcasts/2026-12-30/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/dzien-z-ai/podcasts/2026-12-30/sources.md",
+      "sizeBytes": 454,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "research/dzien-z-ai/podcasts/2026-12-30/script.md",
+      "type": "podcastScript",
+      "topic": "dzien-z-ai",
+      "title": "Dzień z AI — 2026-12-30",
+      "path": "research/dzien-z-ai/podcasts/2026-12-30/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/dzien-z-ai/podcasts/2026-12-30/script.md",
+      "sizeBytes": 7589,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "research/dzien-z-ai/podcasts/2026-12-30/render.json",
+      "type": "podcastRender",
+      "topic": "dzien-z-ai",
+      "title": "render.json",
+      "path": "research/dzien-z-ai/podcasts/2026-12-30/render.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/dzien-z-ai/podcasts/2026-12-30/render.json",
+      "sizeBytes": 220,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "research/dzien-z-ai/podcasts/2026-12-30/podcast.mp3",
+      "type": "podcastAudio",
+      "topic": "dzien-z-ai",
+      "title": "Podcast audio",
+      "path": "research/dzien-z-ai/podcasts/2026-12-30/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/dzien-z-ai/podcasts/2026-12-30/podcast.mp3",
+      "sizeBytes": 4665356,
+      "date": "2026-12-30"
     },
     {
       "id": "research/tech-news/podcasts/2026-12-29/sources.md",
@@ -34792,6 +34839,15 @@
       "path": "research/llm-ai-jobs-wroclaw/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/llm-ai-jobs-wroclaw/backlog.md",
       "sizeBytes": 34801
+    },
+    {
+      "id": "research/dzien-z-ai/topic.md",
+      "type": "topic",
+      "topic": "dzien-z-ai",
+      "title": "Dzień z AI",
+      "path": "research/dzien-z-ai/topic.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/dzien-z-ai/topic.md",
+      "sizeBytes": 178
     }
   ]
 }
