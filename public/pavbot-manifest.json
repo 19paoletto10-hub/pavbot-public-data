@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T11:12:09.687814+00:00",
+  "generatedAt": "2026-12-30T17:10:58.210021+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -167,7 +167,7 @@
     },
     {
       "slug": "reddit-radar",
-      "title": "Pavbot Reddit Radar",
+      "title": "Topic Contract: reddit-radar",
       "path": "research/reddit-radar",
       "topicFilePath": "research/reddit-radar/topic.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/topic.md"
@@ -307,6 +307,17 @@
       "time": "12:09"
     },
     {
+      "id": "research/puls-dnia-news/runs/2026-12-30-1803.md",
+      "type": "run",
+      "topic": "puls-dnia-news",
+      "title": "Pavbot Puls Dnia — 2026-12-30 18:03",
+      "path": "research/puls-dnia-news/runs/2026-12-30-1803.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/runs/2026-12-30-1803.md",
+      "sizeBytes": 1695,
+      "date": "2026-12-30",
+      "time": "18:03"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-12-30-0955.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -316,6 +327,18 @@
       "sizeBytes": 1466,
       "date": "2026-12-30",
       "time": "09:55"
+    },
+    {
+      "id": "research/puls-dnia-news/data/2026-12-30-1803-pulse-news.json",
+      "type": "pulseNewsData",
+      "topic": "puls-dnia-news",
+      "title": "Pulse news data",
+      "path": "research/puls-dnia-news/data/2026-12-30-1803-pulse-news.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/data/2026-12-30-1803-pulse-news.json",
+      "sizeBytes": 20202,
+      "date": "2026-12-30",
+      "time": "18:03",
+      "itemCount": 4
     },
     {
       "id": "research/puls-dnia-news/data/2026-12-30-0955-pulse-news.json",
@@ -34961,6 +34984,15 @@
       "sizeBytes": 106567
     },
     {
+      "id": "research/reddit-radar/topic.md",
+      "type": "topic",
+      "topic": "reddit-radar",
+      "title": "Topic Contract: reddit-radar",
+      "path": "research/reddit-radar/topic.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/topic.md",
+      "sizeBytes": 2778
+    },
+    {
       "id": "research/reddit-radar/index.md",
       "type": "index",
       "topic": "reddit-radar",
@@ -34977,6 +35009,15 @@
       "path": "research/reddit-radar/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/backlog.md",
       "sizeBytes": 13164
+    },
+    {
+      "id": "research/reddit-radar/automation-prompt.md",
+      "type": "automationPrompt",
+      "topic": "reddit-radar",
+      "title": "Automation Prompt: Pavbot Reddit Safari Humor Radar",
+      "path": "research/reddit-radar/automation-prompt.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/automation-prompt.md",
+      "sizeBytes": 5232
     },
     {
       "id": "research/puls-dnia-news/topic.md",
