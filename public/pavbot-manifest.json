@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T03:38:08.295975+00:00",
+  "generatedAt": "2026-12-30T03:40:51.095401+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -409,7 +409,7 @@
       "title": "render.json",
       "path": "research/polska-swiat/podcasts/2026-12-29/render.json",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-29/render.json",
-      "sizeBytes": 282,
+      "sizeBytes": 326,
       "date": "2026-12-29"
     },
     {
@@ -429,7 +429,17 @@
       "title": "Podcast brief PDF",
       "path": "research/polska-swiat/podcasts/2026-12-29/brief.pdf",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-29/brief.pdf",
-      "sizeBytes": 74037,
+      "sizeBytes": 74181,
+      "date": "2026-12-29"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2026-12-29/podcast.mp3",
+      "type": "podcastAudio",
+      "topic": "polska-swiat",
+      "title": "Podcast audio",
+      "path": "research/polska-swiat/podcasts/2026-12-29/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2026-12-29/podcast.mp3",
+      "sizeBytes": 4962860,
       "date": "2026-12-29"
     },
     {
