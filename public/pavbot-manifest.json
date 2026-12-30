@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T18:35:21.992617+00:00",
+  "generatedAt": "2026-12-30T18:39:25.117033+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -182,6 +182,17 @@
   ],
   "artifacts": [
     {
+      "id": "research/tech-news/runs/2026-12-30-1933.md",
+      "type": "run",
+      "topic": "tech-news",
+      "title": "Cyberataki świąteczne wymuszają rotację kluczy i pilne aktualizacje",
+      "path": "research/tech-news/runs/2026-12-30-1933.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/runs/2026-12-30-1933.md",
+      "sizeBytes": 15768,
+      "date": "2026-12-30",
+      "time": "19:33"
+    },
+    {
       "id": "research/tech-news/runs/2026-12-30-1010.md",
       "type": "run",
       "topic": "tech-news",
@@ -191,6 +202,17 @@
       "sizeBytes": 15941,
       "date": "2026-12-30",
       "time": "10:10"
+    },
+    {
+      "id": "research/tech-news/data/2026-12-30-1933-research.json",
+      "type": "researchData",
+      "topic": "tech-news",
+      "title": "Research data",
+      "path": "research/tech-news/data/2026-12-30-1933-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/data/2026-12-30-1933-research.json",
+      "sizeBytes": 17469,
+      "date": "2026-12-30",
+      "time": "19:33"
     },
     {
       "id": "research/tech-news/data/2026-12-30-1010-research.json",
@@ -272,6 +294,17 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-30/voice-studio-qvt_p9h5/fragmenty-j2u006xl/request.json",
       "sizeBytes": 10817,
       "date": "2026-12-30"
+    },
+    {
+      "id": "research/tech-news/pdfs/2026-12-30-1933-tech-news.pdf",
+      "type": "pdf",
+      "topic": "tech-news",
+      "title": "2026-12-30-1933-tech-news.pdf",
+      "path": "research/tech-news/pdfs/2026-12-30-1933-tech-news.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/pdfs/2026-12-30-1933-tech-news.pdf",
+      "sizeBytes": 83873,
+      "date": "2026-12-30",
+      "time": "19:33"
     },
     {
       "id": "research/tech-news/pdfs/2026-12-30-1010-tech-news.pdf",
