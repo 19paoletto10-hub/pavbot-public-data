@@ -1,5 +1,11 @@
 # Topic Index: tech-news
 
+## Poranny update 2026-12-30 10:10
+
+Nowa karta łączy trzy zmiany: ujawnioną kradzież kodu Gemini z testowego środowiska, grecki zakaz kont social media dla osób poniżej 15 lat oraz zapowiedź lutowego przesłuchania liderów laboratoriów AI w Kongresie. Najbliższe punkty kontrolne to pierwsze dane z Kids Wallet, aktualizacja SEC/Google oraz potwierdzenie daty i dokumentów przed przesłuchaniem.
+
+Last updated: 2026-12-30
+
 ## Poranny update 2026-12-28
 
 Nowa oś regulacyjno-infrastrukturalna: amerykańska ustawa Export Controls Modernization Act ma wejść w życie 1 stycznia mimo odmowy podpisu przez prezydenta; Chiny rozpoczęły pierwsze czytanie kompleksowej ustawy AI; Google DeepMind wdraża w Gemini Carbon i Neon zabezpieczenia ograniczające użycie do osłabiania powszechnej kryptografii. Wszystkie trzy elementy są na etapie wdrożenia lub legislacji, więc skuteczność trzeba mierzyć po wytycznych wykonawczych, pełnym tekście chińskiego projektu i niezależnych testach zabezpieczeń.

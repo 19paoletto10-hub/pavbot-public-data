@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "topic": "tech-news",
+  "runDate": "2026-12-30",
+  "runTime": "10:10",
+  "status": "Material update",
+  "leadParagraphs": [
+    "Alphabet ujawnił SEC, że napastnik skopiował kod dwóch modeli Gemini z testowego środowiska. Nie ma śladów dostępu do danych klientów ani niewydanych modeli, ale incydent pokazuje, że zabezpieczenie zaplecza rozwoju jest równie ważne jak ochrona publicznej usługi.",
+    "Grecja od 1 stycznia ma blokować konta social media osób poniżej 15 lat, a liderzy OpenAI, Anthropic, Google i Meta mają w lutym odpowiadać przed Kongresem o tempie rozwoju i bezpieczeństwie AI. W obu sprawach zapowiedź dopiero uruchamia test praktyczny."
+  ],
+  "summaryBullets": [
+    "Cyber: Alphabet ujawnia kradzież kodu dwóch modeli Gemini",
+    "Regulacje: Grecja zacznie blokować konta social media osób poniżej 15 lat",
+    "AI: Szefowie laboratoriów AI mają zeznawać przed Kongresem w lutym"
+  ],
+  "articles": [
+    {
+      "id": "tech-news-2026-12-30-1010-0-alphabet-ujawnia-kradziez-kodu-dwoch-modeli-gemini-2d9e433375",
+      "section": "Cyber",
+      "title": "Alphabet ujawnia kradzież kodu dwóch modeli Gemini",
+      "standfirst": "Alphabet zgłosił SEC, że napastnik uzyskał kopie kodu Gemini 4 Hydrogen i Gemini 4 Carbon z odseparowanego środowiska testowego. Firma nie znalazła dowodów dostępu do danych klientów, treningu ani niewydanych modeli.",
+      "whatHappened": "29 grudnia Alphabet ujawnił incydent z 24–25 grudnia, w którym wykorzystano poświadczenie pracownika do wejścia do środowiska testowego Google Cloud.",
+      "whyItMatters": "Dla zespołów korzystających z modeli to ostrzeżenie, że kontrola dostępu do narzędzi testowych i sekretów chroni własność intelektualną nawet wtedy, gdy sama usługa działa bez przerwy.",
+      "eventDate": "2026-12-29",
+      "sourceDate": "2026-12-29",
+      "deeperAnalysis": [
+        "Alphabet poinformował 29 grudnia w raporcie 8-K, że Google doświadczył 24 i 25 grudnia włamania do odseparowanego środowiska chmurowego, w którym testowano modele Gemini. Napastnik wykorzystał podatność związaną z poświadczeniem pracownika i uzyskał kopie kodu Gemini 4 Hydrogen oraz Gemini 4 Carbon. Nowym faktem nie jest awaria asystenta, lecz ujawniona utrata części kodu z zaplecza rozwoju modeli.",
+        "Raport nie podaje ilości skopiowanego kodu ani nie rozstrzyga, czy chodziło o same elementy implementacji, czy również o wagi modelu. Google twierdzi, że zablokował dostęp do środowiska testowego i nie znalazł śladów modyfikacji modeli. Nie stwierdził też dostępu do danych klientów, użytkowników ani danych treningowych. To ogranicza bezpośrednie skutki dla osób korzystających z Gemini, ale nie usuwa ryzyka dla własności intelektualnej.",
+        "Mechanizm incydentu jest istotny dlatego, że atak nie wymagał przejęcia publicznej usługi ani przerwania jej działania. Wystarczyło wykorzystać poświadczenie pracownika i dostać się do systemu pomocniczego, gdzie znajdowały się kopie kodu. Taki łańcuch wskazuje na znaczenie krótkotrwałych tokenów, uwierzytelniania wieloskładnikowego, segmentacji środowisk i rejestrowania dostępu do artefaktów modeli, choć Google nie opisał publicznie, która kontrola zawiodła.",
+        "Google przekazał, że nie ma oznak dostępu do innych modeli, w tym niewydanych modeli następnej generacji, a produkty i operacje działają normalnie. Chris Betz, szef bezpieczeństwa informacji Google, powiedział AP, że firma współpracuje z organami ścigania i identyfikuje napastnika. AP odnotowała również, że Google nie wyjaśnił, dlaczego nie zgłosił włamania wcześniej. Oba źródła opisują stanowisko firmy; niezależnie nie ustalono tożsamości sprawcy.",
+        "Punktem odniesienia jest skala użycia Gemini: Google wcześniej informował, że jego asystent osiągnął miliard użytkowników. Nie oznacza to, że miliard kont zostało naruszonych, lecz pokazuje, dlaczego granica między bezpieczeństwem modelu a bezpieczeństwem procesu jego budowy ma znaczenie dla dużej grupy odbiorców. Raport SEC jest też formalnym sygnałem dla inwestorów, że spółka uznała incydent za istotny.",
+        "Nie wiadomo, co dokładnie skopiowano, kto stał za operacją ani czy skradziony kod zostanie użyty przeciw Google lub innym laboratoriom. Rozstrzygnięcia należy szukać w dalszym komunikacie firmy, ewentualnej aktualizacji raportu SEC i ustaleniach organów ścigania. Dziś użytkownicy nie dostają polecenia resetu danych, ale administratorzy powinni sprawdzić dostęp do środowisk testowych, poświadczenia pracowników i logi eksportu artefaktów modeli.",
+        "Incydent pokazuje też różnicę między kodem modelu a gotową usługą. Sama informacja o skopiowaniu kodu nie dowodzi, że napastnik może uruchomić Gemini, odtworzyć jego parametry albo wykorzystać konto użytkownika. Jednocześnie kod może ujawnić sposób budowy systemu, zależności i słabe punkty procesu. Dlatego pełna ocena szkody wymaga odpowiedzi, jak długo sprawca miał dostęp i czy pobierał kolejne pliki."
+      ],
+      "contextPoints": [
+        "Co się stało: kod dwóch dostępnych modeli skopiowano z testowego środowiska po wykorzystaniu poświadczenia pracownika.",
+        "Dlaczego ważne: nie doszło do potwierdzonego dostępu do danych użytkowników, ale ujawniono ryzyko w łańcuchu tworzenia modeli.",
+        "Na co patrzeć dalej: aktualizacja raportu SEC lub komunikat Google o zakresie skopiowanego kodu i sprawcy."
+      ],
+      "sources": [
+        {
+          "title": "Raport Alphabet 8-K",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+        },
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "Google",
+        "Gemini",
+        "cyberbezpieczeństwo"
+      ]
+    },
+    {
+      "id": "tech-news-2026-12-30-1010-1-grecja-zacznie-blokowac-konta-social-media-osob-ponizej-15-lat-d30f6f1f00",
+      "section": "Regulacje",
+      "title": "Grecja zacznie blokować konta social media osób poniżej 15 lat",
+      "standfirst": "Od 1 stycznia Grecja chce dezaktywować konta social media osób poniżej 15 lat i przenieść obowiązek weryfikacji wieku na platformy. System Kids Wallet ma potwierdzać wiek przez QR bez ujawniania danych osobowych serwisom.",
+      "whatHappened": "Grecki rząd przedstawił 29 grudnia zasady egzekwowania ustawy przyjętej w październiku.",
+      "whyItMatters": "To jeden z najbardziej bezpośrednich europejskich testów tego, czy platformy potrafią ograniczyć dostęp niepełnoletnich bez tworzenia nowego systemu śledzenia użytkowników.",
+      "eventDate": "2026-12-29",
+      "sourceDate": "2026-12-29",
+      "deeperAnalysis": [
+        "Grecja od 1 stycznia 2027 roku ma zakazać osobom poniżej 15 lat posiadania kont w głównych serwisach społecznościowych. Associated Press opisała ten krok 29 grudnia jako pierwsze takie rozwiązanie w Unii Europejskiej obejmujące cały kraj. Euronews podał, że platformy będą musiały identyfikować i dezaktywować konta młodszych użytkowników. Nie chodzi więc wyłącznie o ostrzeżenie rodziców, lecz o obowiązek nałożony na dostawców usług.",
+        "Zakres obejmuje Facebooka, Instagrama i TikToka, a według Euronews także funkcje YouTube Shorts i Snapchat Spotlight. Zwykłe oglądanie wideo oraz X mają być wyłączone z opisywanego mechanizmu. AP podała, że firmy, które nie zastosują się do prawa, mogą dostać karę sięgającą 6 proc. globalnych przychodów. To przenosi koszt egzekwowania z pojedynczej rodziny na platformę, która musi rozpoznać wiek użytkownika i wykazać zgodność.",
+        "Mechanizmem ma być rządowa aplikacja Kids Wallet. Według AP i Euronews potwierdza ona wiek przez kod QR, bez przekazywania platformie danych osobowych użytkownika. Władze chcą również monitorować liczbę dezaktywowanych kont co dwa tygodnie, a rodzice mają móc zgłaszać aktywne konta przez portal genfree.gov.gr. Nie wiadomo jeszcze, jak system poradzi sobie z kontami założonymi wcześniej, fałszywymi danymi i usługami spoza formalnego zakresu ustawy.",
+        "Rząd uzasadnia przepisy ochroną dzieci przed usługami zaprojektowanymi wokół ciągłego przewijania i uwagi. Minister cyfryzacji Dimitris Papastergiou powiedział AP, że platformy mają ponosić odpowiedzialność za niedopuszczanie dzieci, a nie rodzice lub państwo kontrolujące telefony na ulicy. Premier Kyriakos Mitsotakis mówił Euronews, że duże firmy technologiczne tracą przewagę w sporze o regulację social mediów. Meta i TikTok nie odpowiedziały AP na prośbę o komentarz.",
+        "Punkt odniesienia stanowi Australia, która w grudniu 2025 roku wprowadziła zakaz dla osób poniżej 16 lat. Psychiatra dziecięcy Athanasios Kanellopoulos ostrzegł AP, że doświadczenie Australii pokazuje możliwość obchodzenia weryfikacji: młodzi mogą nie przestać korzystać z sieci, tylko robić to w ukryciu. To ważne zastrzeżenie do prostego założenia, że dezaktywacja kont automatycznie zmniejszy ryzyko.",
+        "Najbliższym sprawdzianem będzie 1 stycznia: wtedy będzie wiadomo, które platformy faktycznie wyłączają konta, ile odrzuceń generuje Kids Wallet i czy pojawiają się obejścia. Późniejsze dane z dwutygodniowego monitoringu pokażą skalę egzekwowania, ale nie odpowiedzą same z siebie na pytanie o bezpieczeństwo dzieci poza platformami. Dla rodziców praktyczna zmiana polega na tym, że trzeba sprawdzić ustawienia i poinformować dziecko o nowym prawie, nie zakładając, że sama aplikacja rozwiąże problem."
+      ],
+      "contextPoints": [
+        "Co się stało: od 1 stycznia platformy mają dezaktywować konta osób poniżej 15 lat.",
+        "Dlaczego ważne: kara może wynieść do 6 proc. globalnych przychodów, a weryfikacja ma działać bez ujawniania wieku platformie.",
+        "Na co patrzeć dalej: pierwsze dane o dezaktywowanych kontach i działaniu Kids Wallet po 1 stycznia."
+      ],
+      "sources": [
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/09d77cffc61021a46990db45742bf9c9"
+        },
+        {
+          "title": "Euronews",
+          "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "Grecja",
+        "dzieci",
+        "platformy"
+      ]
+    },
+    {
+      "id": "tech-news-2026-12-30-1010-2-szefowie-laboratoriow-ai-maja-zeznawac-przed-kongresem-w-lutym-2c9e1a7037",
+      "section": "AI",
+      "title": "Szefowie laboratoriów AI mają zeznawać przed Kongresem w lutym",
+      "standfirst": "Prezesi OpenAI, Anthropic, Google i Meta mają w lutym zeznawać przed komisją Kongresu USA. Przesłuchanie odbędzie się w momencie, gdy ustawodawcy łączą tempo rozwoju modeli z cyberatakami, rynkiem pracy i potrzebą nadzoru.",
+      "whatHappened": "29 grudnia przyszły przewodniczący komisji Izby Reprezentantów zapowiedział lutowe przesłuchanie liderów największych firm AI.",
+      "whyItMatters": "To sygnał przejścia od dobrowolnych deklaracji laboratoriów do publicznego rozliczania ich decyzji o wdrażaniu modeli.",
+      "eventDate": "2026-12-29",
+      "sourceDate": "2026-12-29",
+      "deeperAnalysis": [
+        "Associated Press poinformowała 29 grudnia, że prezesi OpenAI, Anthropic, Google i Meta mają zeznawać w lutym przed komisją Izby Reprezentantów zajmującą się energią i handlem. Zapowiedź przedstawił przyszły przewodniczący komisji. Nie jest to jeszcze przesłuchanie ani nowa ustawa, lecz formalny termin publicznego pytania firm o skutki ich technologii.",
+        "W skład panelu mają wejść Dario Amodei z Anthropic, Sam Altman z OpenAI, Mark Zuckerberg z Meta oraz przedstawiciel Google; AP i TIME opisały zestawienie jako pierwsze wspólne przesłuchanie takiej grupy w tym układzie. Firmy wcześniej podpisały z administracją Donalda Trumpa porozumienie o dobrowolnych środkach bezpieczeństwa, w tym audytach wewnętrznych i zewnętrznych. Kongres chce więc pytać o praktykę za tymi obietnicami.",
+        "Tłem są rosnące obawy, że możliwości modeli wyprzedzają reguły odpowiedzialności. Altman w ostatnim tygodniu wezwał do szerszego nadzoru federalnego i napisał, że modele przewyższają ludzi w niektórych ważnych zadaniach. Według AP Anthropic rozwija systemy około dwa razy szybciej niż rok wcześniej — to wynik listopadowego raportu niezależnej grupy METR, a nie deklaracja samej firmy.",
+        "Presja nie dotyczy wyłącznie rynku pracy. AP podała, że ataki wspierane przez AI dotknęły w ostatnich miesiącach systemy zasiłków dla bezrobotnych w co najmniej 17 stanach. Eksperci obawiają się także, że najbardziej zaawansowane modele mogą kiedyś pomagać w pokonywaniu zabezpieczeń kryptograficznych. Firmy będą musiały rozdzielić demonstracje możliwości od dowodów, że kontrolują zastosowania, których nie da się bezpośrednio odwrócić.",
+        "Różnica stanowisk jest polityczna. Trump promuje w dużej mierze samoregulację przemysłu, podczas gdy Demokraci, którzy 1 stycznia przejmą kontrolę nad Kongresem według AP, zapowiadają twardsze zabezpieczenia. Celem przesłuchania będzie ustalenie, czy dobrowolne audyty i deklaracje bezpieczeństwa są wystarczające, gdy decyzje laboratoriów wpływają na miliony pracowników, szkoły i systemy publiczne.",
+        "Najbliższy termin jest konkretny: przesłuchanie ma odbyć się w lutym, ale data i lista świadków mogą się jeszcze zmienić. Nie wiadomo, czy liderzy wystąpią pod przysięgą, jakie dokumenty komisja zażąda wcześniej i czy przesłuchanie przełoży się na projekt ustawy. Do tego czasu warto rozdzielać nowe zapowiedzi firm od wyników niezależnych testów oraz od realnych incydentów, których nie da się wyjaśnić samym marketingiem.",
+        "Komisja może też skonfrontować deklaracje firm z konkretnymi wskaźnikami: liczbą zgłoszonych incydentów, wynikami testów nadużyć, czasem reakcji na raporty badaczy oraz zakresem zewnętrznych audytów. Bez takich danych przesłuchanie pozostanie wydarzeniem politycznym i nie pokaże, czy dobrowolne zasady ograniczają ryzyko w działających produktach. Dla użytkowników najważniejszy będzie nie sam skład panelu, lecz dokumenty i zobowiązania opublikowane po posiedzeniu."
+      ],
+      "contextPoints": [
+        "Co się stało: komisja Kongresu zapowiedziała lutowe zeznania liderów czterech firm AI.",
+        "Dlaczego ważne: firmy mają odpowiedzieć publicznie na pytania o dobrowolne zabezpieczenia i skutki wdrażania modeli.",
+        "Na co patrzeć dalej: potwierdzenie daty, lista świadków i dokumenty przed przesłuchaniem."
+      ],
+      "sources": [
+        {
+          "title": "Associated Press",
+          "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
+        },
+        {
+          "title": "TIME",
+          "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "AI",
+        "Kongres",
+        "bezpieczeństwo"
+      ]
+    }
+  ],
+  "podcastTopics": [
+    {
+      "priority": "High",
+      "title": "Kradzież kodu Gemini",
+      "rationale": "Napięcie między skalą AI a bezpieczeństwem środowisk, które nie są widoczne dla użytkownika.",
+      "sourcesLabel": "SEC, AP"
+    },
+    {
+      "priority": "High",
+      "title": "Grecki zakaz social mediów",
+      "rationale": "Pytanie, czy weryfikacja wieku ochroni dzieci, czy tylko przeniesie ich aktywność do ukrycia.",
+      "sourcesLabel": "AP, Euronews"
+    },
+    {
+      "priority": "High",
+      "title": "Kongres pyta laboratoria AI",
+      "rationale": "Napięcie dotyczy tego, czy dobrowolne audyty wystarczą, gdy modele wpływają na bezpieczeństwo i rynek pracy.",
+      "sourcesLabel": "AP, TIME"
+    }
+  ],
+  "checkedSources": [
+    {
+      "title": "raport 8-K",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+    },
+    {
+      "title": "AP",
+      "url": "https://apnews.com/article/09d77cffc61021a46990db45742bf9c9"
+    },
+    {
+      "title": "AP",
+      "url": "https://apnews.com/article/b4fd384c4003a33f806ebacef25f53f0"
+    },
+    {
+      "title": "Associated Press",
+      "url": "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938"
+    },
+    {
+      "title": "Euronews",
+      "url": "https://www.euronews.com/2026/12/29/greece-to-enforce-social-media-ban-for-under-15s-from-january-2027"
+    },
+    {
+      "title": "TIME",
+      "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/"
+    }
+  ]
+}

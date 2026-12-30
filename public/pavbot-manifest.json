@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T09:05:19.361629+00:00",
+  "generatedAt": "2026-12-30T09:28:16.187215+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -181,6 +181,69 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "research/tech-news/runs/2026-12-30-1010.md",
+      "type": "run",
+      "topic": "tech-news",
+      "title": "Tech: kod modeli, zakaz social mediów i przesłuchanie laboratoriów AI",
+      "path": "research/tech-news/runs/2026-12-30-1010.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/runs/2026-12-30-1010.md",
+      "sizeBytes": 15941,
+      "date": "2026-12-30",
+      "time": "10:10"
+    },
+    {
+      "id": "research/tech-news/data/2026-12-30-1010-research.json",
+      "type": "researchData",
+      "topic": "tech-news",
+      "title": "Research data",
+      "path": "research/tech-news/data/2026-12-30-1010-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/data/2026-12-30-1010-research.json",
+      "sizeBytes": 17243,
+      "date": "2026-12-30",
+      "time": "10:10"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-30/sources.md",
+      "type": "podcastSources",
+      "topic": "tech-news",
+      "title": "sources.md",
+      "path": "research/tech-news/podcasts/2026-12-30/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-30/sources.md",
+      "sizeBytes": 2390,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-30/script.md",
+      "type": "podcastScript",
+      "topic": "tech-news",
+      "title": "script.md",
+      "path": "research/tech-news/podcasts/2026-12-30/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-30/script.md",
+      "sizeBytes": 8271,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-30/draft.md",
+      "type": "podcastDraft",
+      "topic": "tech-news",
+      "title": "Szkic",
+      "path": "research/tech-news/podcasts/2026-12-30/draft.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-30/draft.md",
+      "sizeBytes": 728,
+      "date": "2026-12-30"
+    },
+    {
+      "id": "research/tech-news/pdfs/2026-12-30-1010-tech-news.pdf",
+      "type": "pdf",
+      "topic": "tech-news",
+      "title": "2026-12-30-1010-tech-news.pdf",
+      "path": "research/tech-news/pdfs/2026-12-30-1010-tech-news.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/pdfs/2026-12-30-1010-tech-news.pdf",
+      "sizeBytes": 83795,
+      "date": "2026-12-30",
+      "time": "10:10"
+    },
     {
       "id": "research/puls-dnia-news/runs/2026-12-30-0955.md",
       "type": "run",
@@ -34813,7 +34876,7 @@
       "title": "Topic Index: tech-news",
       "path": "research/tech-news/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/index.md",
-      "sizeBytes": 101387
+      "sizeBytes": 101822
     },
     {
       "id": "research/tech-news/backlog.md",
@@ -34822,7 +34885,7 @@
       "title": "Topic Backlog: tech-news",
       "path": "research/tech-news/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/backlog.md",
-      "sizeBytes": 105958
+      "sizeBytes": 106567
     },
     {
       "id": "research/reddit-radar/index.md",

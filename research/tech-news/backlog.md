@@ -578,5 +578,8 @@
 | Medium | Validate Mistral Large 4 independently | Mistral's open-weight model is announced before the planned weight release and independent testing | Watch license, red-team results, external benchmarks and serving cost | Open |
 | Medium | Evaluate independent agent guardrails | NVIDIA's OpenShell/Sentry pattern separates agent authority from runtime monitoring | Watch source audit, IAM/SIEM integrations, false positives and external deployments | Open |
 | High | Verify US chip export implementation | Ustawa ma wejść w życie 1 stycznia, ale praktyczne wymagania dla licencji, lokalizacji chipów i zdalnego compute są jeszcze nieznane | Sprawdzić wytyczne BIS i pierwsze decyzje licencyjne | Open |
+| High | Verify Greece age-verification rollout | Zakaz kont dla osób poniżej 15 lat ma wejść w życie 1 stycznia 2027 | Sprawdzić dane o dezaktywowanych kontach i działanie Kids Wallet do 2027-01-15 | Open |
+| High | Track Meta Muse warning | Verbraucherzentrale zakwestionowała klauzule o zgodach, treningu i opłatach | Sprawdzić odpowiedź Meta i ewentualną zmianę warunków do 2027-01-15 | Open |
+| High | Verify Gemini incident scope | Alphabet nie podał ilości ani rodzaju skopiowanego kodu z testowego środowiska | Sprawdzić aktualizację SEC lub komunikat Google do 2027-01-15 | Open |
 | High | Track China AI Law draft | Pierwsze czytanie 81-artykułowego projektu rozpoczyna proces kompleksowej regulacji AI | Pobrać pełny tekst po publikacji i porównać zakres odpowiedzialności dostawców | Open |
 | High | Test Gemini cryptanalysis safeguards | Google ogłosił rollout bez wskaźnika odmów i niezależnego benchmarku | Monitorować zakres API, testy zewnętrzne i wpływ na defensywne badania | Open |
