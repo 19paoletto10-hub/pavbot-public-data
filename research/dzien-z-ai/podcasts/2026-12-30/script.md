@@ -22,6 +22,8 @@ Moim zdaniem prawdziwe pytanie zaczyna się dopiero za drzwiami szpitala. Zdjęc
 
 Zostawiam cię z tym na moment, bo druga historia też jest o zaufaniu. Tylko że tym razem to nie maszyna ocenia człowieka. To ludzie próbują ocenić maszynę. I mają z tym spory kłopot.
 
+Ten odcinek nagrany został przy użyciu Voice Studio.
+
 Jest takie zadanie z matematyki, za które czeka milion dolarów. Nazywa się hipoteza Bircha i Swinnertona-Dyera. W wielkim skrócie: mówi, jak przewidzieć, ile rozwiązań ma pewien rodzaj równań, bez szukania ich po kolei. Najtęższe głowy świata męczą się z nią od dziesięcioleci. Wyobraź sobie ogromny pęk kluczy i drzwi, za którymi nie wiesz, ile jest pokoi. Ta hipoteza mówi, że wystarczy dobrze przyjrzeć się zamkowi, żeby poznać liczbę pokoi.
 
 W grudniu firma OpenAI ogłosiła, że jej wewnętrzny model znalazł dowód. Najpierw opublikowała część, a tuż po świętach dorzuciła resztę. Sam pierwszy tekst miał około dziewięciuset stron. Kto to przeczyta? Spróbuj to sobie wyobrazić. Dostajesz do ręki książkę grubą jak kilka powieści. Nie ma w niej ani jednego dialogu, a każda strona opiera się na poprzedniej. Wystarczy jeden błąd gdzieś w środku i cała reszta może się posypać jak domek z kart.
@@ -38,4 +40,6 @@ Według Tencenta po dodatkowym treningu model kończył zadania wyraźnie częś
 
 Co z tego masz ty, dzisiaj? Jedną prostą rzecz. Kiedy następnym razem przeczytasz, że sztuczna inteligencja coś odkryła albo kogoś pokonała, zadaj trzy pytania. Kto to sprawdził? Na czym to sprawdzono? I czego autorzy sami jeszcze nie wiedzą? W każdej z dzisiejszych historii właśnie to trzecie pytanie okazało się najciekawsze. I nie potrzebujesz do niego żadnego dyplomu, wystarczy odrobina uporu.
 
-Wróćmy jeszcze do tego zdjęcia ze szpitala. Co komputer widzi w twojej twarzy? Najuczciwsza odpowiedź brzmi: coś ważnego, ale nikt nie umie jeszcze powiedzieć co. A ty, chciałbyś znać taki wynik, gdyby dotyczył ciebie? Pomyśl o tym do jutra. Ten odcinek przeczytał głos z aplikacji Voice Studio.
+Wróćmy jeszcze do tego zdjęcia ze szpitala. Co komputer widzi w twojej twarzy? Najuczciwsza odpowiedź brzmi: coś ważnego, ale nikt nie umie jeszcze powiedzieć co. A ty, chciałbyś znać taki wynik, gdyby dotyczył ciebie? Pomyśl o tym do jutra.
+
+Ten odcinek przeczytał głos sklonowany w aplikacji Voice Studio.
