@@ -1,5 +1,5 @@
 # Szkic
 
-Dzisiejszy odcinek łączy cztery zmiany: kradzież kodu modeli Gemini, wycofany test antyfraudowy Claude Desktop, ograniczenia Gemini dla kryptanalizy oraz rosnącą presję polityczną na liderów AI. Wspólny motyw: firmy budują coraz potężniejsze narzędzia, ale muszą jednocześnie pokazać, gdzie przebiegają granice dostępu, bezpieczeństwa i odpowiedzialności.
+Odcinek opiera się na pięciu świeżych zmianach: kradzieży kodu Gemini z testowego środowiska, greckim mechanizmie blokowania kont młodszych nastolatków, zapowiedzianym przesłuchaniu liderów AI, wyłączeniu ukrytego testu Claude Desktop oraz premierze Qwen-Audio-4. Osią odcinka jest pytanie, gdzie przebiegają granice: między laboratorium a usługą, ochroną dziecka a kontrolą wieku, bezpieczeństwem a prywatnością oraz zapowiedzią produktu a jego działaniem w praktyce.
 
-Najpierw Google i incydent w środowisku testowym. Potem Anthropic i pytanie, czy ochrona przed nadużyciami usprawiedliwia szeroką kontrolę urządzenia. Trzeci segment dotyczy kryptografii: model może pomagać obrońcom, ale nie powinien ułatwiać osłabiania zabezpieczeń. Na końcu Kongres USA zwołuje szefów największych firm AI.
+Najwięcej czasu poświęcam incydentowi Google, bo pokazuje mniej widoczną stronę bezpieczeństwa sztucznej inteligencji. Następnie przechodzę do Grecji i amerykańskiego Kongresu, a na końcu do zmian w produktach Anthropic i Alibaba.
