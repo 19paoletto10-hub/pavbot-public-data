@@ -2,7 +2,7 @@
 
 Wyobraź sobie, że trafiasz na szpitalny oddział ratunkowy. Ktoś robi ci zwykłe zdjęcie do kartoteki. I z tego jednego zdjęcia komputer próbuje odczytać, jakie masz ryzyko, że wkrótce umrzesz. Co on takiego widzi w twojej twarzy?
 
-To jest Dzień z AI, środa, trzydziesty grudnia. Mam dziś dla ciebie trzy historie: o twarzy, która mówi za dużo, o dowodzie, którego nikt jeszcze nie ogarnął, i o robocie, któremu ktoś podmienił mózg.
+To jest Dzień z AI, środa, trzydziesty grudnia. W tym odcinku czekają na ciebie trzy historie: o twarzy, która mówi za dużo, o dowodzie, którego nikt jeszcze nie ogarnął, i o robocie, któremu ktoś podmienił mózg.
 
 Zacznijmy w Danii, w szpitalu Herlev pod Kopenhagą. Tam każdemu pacjentowi robi się fotografię, żeby nikt nie pomylił go z kimś innym. Nuda, prawda? Zwykła procedura. Tyle że przez lata uzbierało się tych zdjęć prawie dwadzieścia osiem tysięcy.
 
