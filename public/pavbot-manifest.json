@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T10:15:26.346165+00:00",
+  "generatedAt": "2026-12-30T11:12:09.687814+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -285,6 +285,28 @@
       "time": "10:10"
     },
     {
+      "id": "research/reddit-radar/runs/2026-12-30-1209-reddit-radar.md",
+      "type": "run",
+      "topic": "reddit-radar",
+      "title": "Daily Research Report: Reddit Radar",
+      "path": "research/reddit-radar/runs/2026-12-30-1209-reddit-radar.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/runs/2026-12-30-1209-reddit-radar.md",
+      "sizeBytes": 3054,
+      "date": "2026-12-30",
+      "time": "12:09"
+    },
+    {
+      "id": "research/reddit-radar/pdfs/2026-12-30-1209-reddit-radar.pdf",
+      "type": "pdf",
+      "topic": "reddit-radar",
+      "title": "2026-12-30-1209-reddit-radar.pdf",
+      "path": "research/reddit-radar/pdfs/2026-12-30-1209-reddit-radar.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/pdfs/2026-12-30-1209-reddit-radar.pdf",
+      "sizeBytes": 66414,
+      "date": "2026-12-30",
+      "time": "12:09"
+    },
+    {
       "id": "research/puls-dnia-news/runs/2026-12-30-0955.md",
       "type": "run",
       "topic": "puls-dnia-news",
@@ -499,6 +521,17 @@
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-29/podcast.mp3",
       "sizeBytes": 6480812,
       "date": "2026-12-29"
+    },
+    {
+      "id": "research/reddit-radar/runs/2026-12-29-1845-reddit-radar.md",
+      "type": "run",
+      "topic": "reddit-radar",
+      "title": "Daily Research Report: Reddit Radar",
+      "path": "research/reddit-radar/runs/2026-12-29-1845-reddit-radar.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/runs/2026-12-29-1845-reddit-radar.md",
+      "sizeBytes": 800,
+      "date": "2026-12-29",
+      "time": "18:45"
     },
     {
       "id": "research/puls-dnia-news/runs/2026-12-29-2056.md",
