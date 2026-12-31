@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2026-12-30T18:39:25.117033+00:00",
+  "generatedAt": "2026-12-31T08:14:14.692425+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -181,6 +181,99 @@
     }
   ],
   "artifacts": [
+    {
+      "id": "research/tech-news/runs/2026-12-31-0800.md",
+      "type": "run",
+      "topic": "tech-news",
+      "title": "Technologia: kod modeli AI i rachunek za cyberataki",
+      "path": "research/tech-news/runs/2026-12-31-0800.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/runs/2026-12-31-0800.md",
+      "sizeBytes": 15615,
+      "date": "2026-12-31",
+      "time": "08:00"
+    },
+    {
+      "id": "research/tech-news/data/2026-12-31-0800-research.json",
+      "type": "researchData",
+      "topic": "tech-news",
+      "title": "Research data",
+      "path": "research/tech-news/data/2026-12-31-0800-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/data/2026-12-31-0800-research.json",
+      "sizeBytes": 17514,
+      "date": "2026-12-31",
+      "time": "08:00"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-31/sources.md",
+      "type": "podcastSources",
+      "topic": "tech-news",
+      "title": "sources.md",
+      "path": "research/tech-news/podcasts/2026-12-31/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-31/sources.md",
+      "sizeBytes": 2313,
+      "date": "2026-12-31"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-31/script.md",
+      "type": "podcastScript",
+      "topic": "tech-news",
+      "title": "script.md",
+      "path": "research/tech-news/podcasts/2026-12-31/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-31/script.md",
+      "sizeBytes": 9327,
+      "date": "2026-12-31"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-31/render.json",
+      "type": "podcastRender",
+      "topic": "tech-news",
+      "title": "render.json",
+      "path": "research/tech-news/podcasts/2026-12-31/render.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-31/render.json",
+      "sizeBytes": 370,
+      "date": "2026-12-31"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-31/draft.md",
+      "type": "podcastDraft",
+      "topic": "tech-news",
+      "title": "Szkic odcinka — 31 grudnia 2026",
+      "path": "research/tech-news/podcasts/2026-12-31/draft.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-31/draft.md",
+      "sizeBytes": 832,
+      "date": "2026-12-31"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-31/brief.pdf",
+      "type": "podcastBriefPdf",
+      "topic": "tech-news",
+      "title": "Podcast brief PDF",
+      "path": "research/tech-news/podcasts/2026-12-31/brief.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-31/brief.pdf",
+      "sizeBytes": 73196,
+      "date": "2026-12-31"
+    },
+    {
+      "id": "research/tech-news/podcasts/2026-12-31/podcast.mp3",
+      "type": "podcastAudio",
+      "topic": "tech-news",
+      "title": "Podcast audio",
+      "path": "research/tech-news/podcasts/2026-12-31/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/podcasts/2026-12-31/podcast.mp3",
+      "sizeBytes": 7626284,
+      "date": "2026-12-31"
+    },
+    {
+      "id": "research/tech-news/pdfs/2026-12-31-0800-tech-news.pdf",
+      "type": "pdf",
+      "topic": "tech-news",
+      "title": "2026-12-31-0800-tech-news.pdf",
+      "path": "research/tech-news/pdfs/2026-12-31-0800-tech-news.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/pdfs/2026-12-31-0800-tech-news.pdf",
+      "sizeBytes": 81851,
+      "date": "2026-12-31",
+      "time": "08:00"
+    },
     {
       "id": "research/tech-news/runs/2026-12-30-1933.md",
       "type": "run",

@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "topic": "tech-news",
+  "runDate": "2026-12-31",
+  "runTime": "08:00",
+  "status": "Material update",
+  "leadParagraphs": [
+    "Google potwierdził, że podczas świątecznego włamania skopiowano kod dwóch modeli Gemini. Firma nie znalazła dowodów na dostęp do danych użytkowników, danych treningowych ani nieopublikowanych modeli, ale nadal nie rozstrzygnęła publicznie, czy napastnik pozyskał wagi modeli. To ważne, bo kod i wagi mają różną wartość: pierwszy pomaga odtworzyć sposób działania, drugie mogą umożliwić bezpośrednie uruchomienie modelu.",
+    "Równolegle amerykańskie agencje wskazały algorytmy, które organizacje powinny priorytetowo zastępować standardami postkwantowymi. W Australii cyberataki na Woolworths ograniczyły sprzedaż o około 1 mld dolarów australijskich, a sieć oczekuje przywrócenia zakupów online w styczniu. Wspólny mianownik jest praktyczny: bezpieczeństwo infrastruktury AI i zwykłych usług cyfrowych stało się warunkiem ciągłości biznesu."
+  ],
+  "summaryBullets": [
+    "Cyber: Google potwierdził kradzież kodu dwóch modeli Gemini",
+    "Regulacje: USA przyspieszają migrację do kryptografii postkwantowej",
+    "Cyber: Cyberataki kosztowały Woolworths około miliarda dolarów sprzedaży"
+  ],
+  "articles": [
+    {
+      "id": "tech-news-2026-12-31-0800-0-google-potwierdzil-kradziez-kodu-dwoch-modeli-gemini-689e30ed73",
+      "section": "Cyber",
+      "title": "Google potwierdził kradzież kodu dwóch modeli Gemini",
+      "standfirst": "Napastnik skopiował kod dwóch świeżo wydanych modeli Gemini ze środowiska testowego. Google nie stwierdził dostępu do danych klientów ani nieopublikowanych modeli, ale nie wyjaśnił jeszcze, czy skradziono również wagi.",
+      "whatHappened": "Google ujawnił, że 24 i 25 grudnia napastnik wykorzystał podatność związaną z poświadczeniem pracownika i skopiował kod Gemini 4 Hydrogen oraz Carbon.",
+      "whyItMatters": "Incydent pokazuje, że środowiska testowe i poświadczenia pracowników są częścią ochrony własności intelektualnej modeli, nawet gdy produkcja działa bez zakłóceń.",
+      "eventDate": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "deeperAnalysis": [
+        "Google ujawnił 29 grudnia, że napastnik uzyskał dostęp do chmurowego środowiska testowego i wykonał kopie kodu dwóch modeli Gemini 4: Hydrogen oraz Carbon. Według informacji firmy zdarzenie obejmowało 24 i 25 grudnia, a wejście było związane z poświadczeniem pracownika. Google opisał je jako nieuprawnioną eksfiltrację kodu. Nie podał publicznie tożsamości sprawcy ani motywu.",
+        "Firma przekazała, że nie znalazła oznak naruszenia danych klientów, użytkowników ani danych treningowych. Nie widzi również dowodów dostępu do innych, jeszcze nieudostępnionych modeli. AP podała, że Google współpracuje w sprawie z organami ścigania. To ogranicza zakres potwierdzonych szkód, ale nie zamyka dochodzenia: brak dowodu dostępu nie jest dowodem, że każdy element środowiska został wykluczony.",
+        "Najważniejsza niewiadoma dotyczy wag modeli. Kod opisuje część konstrukcji i procesu, natomiast wagi zawierają wyuczony stan sieci i są potrzebne do bezpośredniego uruchomienia modelu. Google nie powiedział, czy zostały skopiowane. Eksperci cytowani przez AP wskazali, że wagi mogłyby mieć większą wartość niż sam kod, ale ich kradzież wymagałaby innego zakresu dostępu i transferu danych.",
+        "Incydent ma znaczenie także dlatego, że Google sam poinformował o wcześniejszych próbach uzyskania kodu modeli jego i innych firm. Nie wynika z tego, że za atakiem stało państwo ani że użyto sztucznej inteligencji. Potwierdzony jest tylko dostęp do środowiska testowego przez nadużyte poświadczenie oraz skopiowanie kodu. Każde szersze twierdzenie wymaga dalszych ustaleń śledczych.",
+        "Dla laboratoriów AI lekcja jest konkretna: ochrona modelu nie kończy się na serwerze produkcyjnym. Trzeba ograniczać uprawnienia do testów, monitorować nietypowe kopiowanie i rozdzielać sekrety, kod oraz wagi. Dla użytkownika Gemini nie ma obecnie potwierdzonego wycieku danych ani przerwy w działaniu. Najbliższym sprawdzianem będzie komunikat Google o tym, czy zakres incydentu obejmował wagi oraz jakie poprawki wprowadzono w środowisku testowym.",
+        "Warto też oddzielić ten incydent od wcześniejszych przypadków kradzieży danych przez pracowników. Tutaj publiczny opis mówi o użyciu poświadczenia pracownika w środowisku chmurowym, ale nie rozstrzyga, czy było ono przejęte, źle zabezpieczone czy wykorzystane przez osobę uprawnioną. To rozróżnienie wpłynie na zalecenia: inne środki są potrzebne przy wycieku poświadczenia, a inne przy nadmiernych uprawnieniach konta. Google nie podał jeszcze tych szczegółów.",
+        "Nie ma też podstaw, by utożsamiać skopiowanie kodu z pełnym skopiowaniem modelu. Model składa się z wielu elementów: kodu, wag, konfiguracji, danych i infrastruktury uruchomieniowej. Kradzież jednego z nich może ułatwić analizę lub odtworzenie części rozwiązania, lecz nie dowodzi, że konkurent może natychmiast uruchomić identyczny system. To właśnie dlatego dalsze ustalenia techniczne będą ważniejsze niż sama sensacyjna etykieta „kradzież modelu”."
+      ],
+      "contextPoints": [
+        "Co się stało: skopiowano kod dwóch modeli przez środowisko testowe, a firma nie potwierdziła kradzieży wag.",
+        "Dlaczego ważne: kod modeli frontier stał się strategiczną własnością intelektualną i atrakcyjnym celem.",
+        "Na co patrzeć dalej: wynik dochodzenia Google i organów ścigania oraz informacja o wagach modeli."
+      ],
+      "sources": [
+        {
+          "title": "Komunikat Alphabet o incydencie",
+          "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+        },
+        {
+          "title": "Relacja Associated Press",
+          "url": "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "Google",
+        "Gemini",
+        "cyberbezpieczeństwo"
+      ]
+    },
+    {
+      "id": "tech-news-2026-12-31-0800-1-usa-przyspieszaja-migracje-do-kryptografii-postkwantowej-5550f58343",
+      "section": "Regulacje",
+      "title": "USA przyspieszają migrację do kryptografii postkwantowej",
+      "standfirst": "Amerykańskie agencje wskazały konkretne klasy algorytmów do pilnego zastąpienia standardami postkwantowymi. NIST podkreśla, że jego standardy PQC pozostają bezpieczne.",
+      "whatHappened": "NSA, CISA, NIST, ODNI i ONCD opublikowały uzupełniające zalecenie migracji po nowych odkryciach dotyczących kryptanalizy.",
+      "whyItMatters": "Organizacje muszą potraktować inwentaryzację kryptografii i plan migracji jako zadanie operacyjne, a nie odległy projekt badawczy.",
+      "eventDate": "2026-12-30",
+      "sourceDate": "2026-12-30",
+      "deeperAnalysis": [
+        "30 grudnia amerykańskie agencje bezpieczeństwa opublikowały uzupełniające stanowisko w sprawie migracji do kryptografii postkwantowej. NSA wskazała, że należy priorytetowo zastępować określone algorytmy używane do ochrony wrażliwych informacji standardami PQC NIST. Dokument jest reakcją na nowe odkrycia laboratoriów frontier dotyczące możliwości kryptanalizy, ale nie ogłasza, że obecne szyfrowanie zostało już publicznie złamane.",
+        "NIST podał, że nadal ufa bezpieczeństwu własnych standardów postkwantowych. Jednocześnie urząd opisał harmonogram: po 31 grudnia 2027 r. część krzywych eliptycznych ma być niedopuszczona z wyjątkami dla weryfikacji istniejących podpisów i odtwarzania kluczy, a po 31 grudnia 2028 r. inne podatne algorytmy klucza publicznego, w tym RSA i większe krzywe ECC, mają zostać zdeprecjonowane.",
+        "Mechanizm ryzyka ma dwa składniki. Komputery kwantowe mogą w przyszłości podważyć część obecnej kryptografii, a postępy w kryptanalizie wspomaganej przez AI mogą przyspieszać znajdowanie słabości. To nie znaczy, że każdy system jest dziś bezbronny. Oznacza natomiast, że migracja trwa długo: organizacja musi odkryć, gdzie używa kryptografii, wymienić biblioteki i urządzenia, a następnie sprawdzić kompatybilność usług.",
+        "Zyskują dostawcy i zespoły, które już mają inwentaryzację kryptograficzną oraz procedury aktualizacji. Koszt poniosą przede wszystkim operatorzy starszych systemów, urządzeń przemysłowych i usług, których nie da się łatwo zaktualizować. NSA zachęca do ciągłego wzmacniania poświadczeń i łatania podatności, lecz samo łatanie nie zastępuje planu przejścia na PQC.",
+        "Dla polskich firm najważniejszy jest punkt odniesienia: zalecenie nie wymaga natychmiastowej wymiany każdego certyfikatu, ale podnosi priorytet analizy zależności kryptograficznych. Szczególnej uwagi wymagają dane, które mają pozostać poufne przez wiele lat. Ich przechwycenie dziś i odszyfrowanie w przyszłości jest znanym powodem, by nie czekać na gotowy komputer kwantowy.",
+        "Nie wiadomo, jakie dokładnie odkrycia laboratoriów frontier wpłynęły na listę priorytetów, ponieważ agencje nie ujawniły ich pełnego technicznego opisu. Rozstrzygające będą kolejne profile migracji, aktualizacje standardów oraz dowody z praktycznych testów. Na teraz komunikat oznacza przyspieszenie planowania i wdrożeń, nie potwierdzenie masowego złamania szyfrowania.",
+        "Firmy powinny zacząć od mapy zastosowań, a nie od kupowania pojedynczego produktu. Trzeba ustalić, które certyfikaty, połączenia, urządzenia i kopie zapasowe korzystają z algorytmów wskazanych przez agencje, a następnie sprawdzić, czy dostawcy wspierają tryby hybrydowe i rotację kluczy. Taki audyt jest użyteczny niezależnie od tego, kiedy pojawi się komputer kwantowy, bo skraca reakcję na zwykłe ujawnienie słabości kryptograficznej."
+      ],
+      "contextPoints": [
+        "Co się stało: rząd USA wskazał algorytmy do priorytetowej migracji i terminy wycofywania części z nich.",
+        "Dlaczego ważne: wymiana kryptografii w dużych systemach zajmuje lata i wymaga testów kompatybilności.",
+        "Na co patrzeć dalej: profile migracji NIST oraz terminy 31 grudnia 2027 i 31 grudnia 2028."
+      ],
+      "sources": [
+        {
+          "title": "Stanowisko NSA",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+        },
+        {
+          "title": "Harmonogram NIST",
+          "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "PQC",
+        "kryptografia",
+        "NIST"
+      ]
+    },
+    {
+      "id": "tech-news-2026-12-31-0800-2-cyberataki-kosztowaly-woolworths-okolo-miliarda-dolarow-sprzedazy-862576660a",
+      "section": "Cyber",
+      "title": "Cyberataki kosztowały Woolworths około miliarda dolarów sprzedaży",
+      "standfirst": "Australijska sieć supermarketów podała skalę strat po cyberatakach i zapowiedziała powrót zakupów online w styczniu. Sklepy stacjonarne działają, lecz łańcuch dostaw i kanały cyfrowe nadal odczuwają skutki.",
+      "whatHappened": "Woolworths poinformował giełdę, że od 8 do 30 grudnia incydenty obniżyły sprzedaż o około 1 mld AUD.",
+      "whyItMatters": "Atak na systemy cyfrowe może ograniczyć sprzedaż i logistykę nawet wtedy, gdy podstawowa działalność sklepów pozostaje otwarta.",
+      "eventDate": "2026-12-31",
+      "sourceDate": "2026-12-31",
+      "deeperAnalysis": [
+        "Woolworths Group poinformował 31 grudnia australijską giełdę, że cyberincydenty obniżyły sprzedaż o około 1 mld dolarów australijskich między 8 a 30 grudnia. Firma podała, że największy wpływ przypadł na tydzień przed Bożym Narodzeniem, gdy popyt był najwyższy, a dostępność produktów najbardziej ograniczona. Associated Press opisała sprawę jako następstwo ataków, które wyłączyły część usług online.",
+        "Sieć oczekuje wznowienia zakupów internetowych i dostaw w styczniu, ale nie przedstawiła pełnej daty przywrócenia wszystkich funkcji. Sklepy stacjonarne pozostają otwarte. Zakres zakłóceń obejmował stronę, aplikacje i program lojalnościowy, więc problem dotyczył nie tylko płatności, lecz także zamówień, dostaw, danych klientów oraz systemów wspierających zaopatrzenie.",
+        "Mechanizm szkody jest prosty, ale często niedoszacowany. Gdy retailer odcina systemy, by zatrzymać napastnika, traci możliwość przyjmowania zamówień, planowania dostaw i obsługi części benefitów. Jednocześnie musi prowadzić dochodzenie, odtworzyć środowisko i sprawdzić, czy powrót usługi nie otworzy ponownie tej samej drogi. Bezpieczne przywrócenie trwa dłużej niż samo usunięcie objawu.",
+        "Woolworths podał, że dzienna strata sprzedaży po okresie przedświątecznym nieco się zmniejszyła, gdy dostępność zaczęła się poprawiać. Nie oznacza to jeszcze normalizacji: firma ma dopiero potwierdzić pełny wpływ finansowy w wynikach półrocznych. AP wskazała, że w tym samym miesiącu także inne australijskie organizacje zgłaszały incydenty i ujawnienia danych, co zwiększa presję na cały sektor handlowy.",
+        "Dla klientów najważniejsze jest rozróżnienie między dostępnością sklepu a dostępnością usług cyfrowych. Można kupować stacjonarnie, ale nie da się założyć, że konto, historia zamówień czy program lojalnościowy działają bez zmian. Firma nie podała pełnego obrazu danych objętych incydentami. Klienci powinni korzystać z oficjalnych komunikatów i uważać na wiadomości podszywające się pod zwroty, dostawy lub reset konta.",
+        "Najbliższym terminem kontrolnym jest powrót zakupów online w styczniu oraz późniejsze ujawnienie wpływu na wynik półroczny. Dopiero wtedy będzie można ocenić, czy miliard dolarów był jednorazową utratą popytu, czy początkiem dłuższej zmiany zachowań klientów. Na dziś potwierdzone są skala sprzedażowa i ograniczenie usług, nie zaś pełna przyczyna techniczna ani ostateczny zakres wycieku.",
+        "W komunikacji po takim zdarzeniu ważne jest także tempo i precyzja aktualizacji. Klient musi wiedzieć, które kanały są dostępne, czy powinien zmienić hasło oraz jak rozpoznać prawdziwy kontakt firmy. Woolworths podał termin orientacyjny, lecz nie może obiecać pełnego powrotu przed zakończeniem testów bezpieczeństwa. To rozsądne operacyjnie, ale oznacza, że koszt incydentu może rosnąć wraz z każdym tygodniem ograniczonej sprzedaży internetowej."
+      ],
+      "contextPoints": [
+        "Co się stało: Woolworths odłączył część usług po cyberatakach, a sprzedaż spadła o około 1 mld AUD.",
+        "Dlaczego ważne: cyfrowe systemy handlu są elementem logistyki, nie tylko dodatkowym kanałem sprzedaży.",
+        "Na co patrzeć dalej: przywrócenie zakupów online w styczniu i wyniki półroczne."
+      ],
+      "sources": [
+        {
+          "title": "Komunikaty Woolworths dla ASX",
+          "url": "https://www.woolworthsgroup.com.au/au/en/investors/our-performance/asx-announcements.html"
+        },
+        {
+          "title": "Relacja Associated Press",
+          "url": "https://apnews.com/article/2e6957c3859ccddcdff5d13004335ba8"
+        }
+      ],
+      "priority": "High",
+      "tags": [
+        "cyberatak",
+        "retail",
+        "ciągłość działania"
+      ]
+    }
+  ],
+  "podcastTopics": [
+    {
+      "priority": "High",
+      "title": "Kradzież kodu Gemini",
+      "rationale": "Czy kod modelu jest dziś równie cennym celem jak dane i wagi?",
+      "sourcesLabel": "Google, AP"
+    },
+    {
+      "priority": "High",
+      "title": "Migracja do PQC",
+      "rationale": "Jak przejść od ostrzeżenia o przyszłym ryzyku do planu dla firm?",
+      "sourcesLabel": "NSA, NIST"
+    },
+    {
+      "priority": "High",
+      "title": "Woolworths po ataku",
+      "rationale": "Jak odłączenie aplikacji przełożyło się na miliard AUD utraconej sprzedaży?",
+      "sourcesLabel": "Woolworths, AP"
+    }
+  ],
+  "checkedSources": [
+    {
+      "title": "Komunikat Alphabet o incydencie",
+      "url": "https://d18rn0p25nwr6d.cloudfront.net/CIK-0001652044/b2782fc9-ba6b-4171-a9a1-c5914fc0ba97.html"
+    },
+    {
+      "title": "Relacja Associated Press",
+      "url": "https://apnews.com/article/a51f30e04f8287febea1b03cefcbf938"
+    },
+    {
+      "title": "Stanowisko NSA",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/"
+    },
+    {
+      "title": "Harmonogram NIST",
+      "url": "https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition"
+    },
+    {
+      "title": "Komunikaty Woolworths dla ASX",
+      "url": "https://www.woolworthsgroup.com.au/au/en/investors/our-performance/asx-announcements.html"
+    },
+    {
+      "title": "Relacja Associated Press",
+      "url": "https://apnews.com/article/2e6957c3859ccddcdff5d13004335ba8"
+    }
+  ]
+}
