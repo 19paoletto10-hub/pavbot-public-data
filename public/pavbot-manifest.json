@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2027-01-02T15:07:55.629834+00:00",
+  "generatedAt": "2027-01-02T15:12:21.745189+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -199,6 +199,39 @@
       "date": "2027-01-02",
       "time": "15:58",
       "itemCount": 4
+    },
+    {
+      "id": "research/polska-swiat/runs/2027-01-02-1559.md",
+      "type": "run",
+      "topic": "polska-swiat",
+      "title": "Wydanie Polska i świat — eskalacja na Bliskim Wschodzie, koniec rozejmu",
+      "path": "research/polska-swiat/runs/2027-01-02-1559.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/runs/2027-01-02-1559.md",
+      "sizeBytes": 24452,
+      "date": "2027-01-02",
+      "time": "15:59"
+    },
+    {
+      "id": "research/polska-swiat/data/2027-01-02-1559-research.json",
+      "type": "researchData",
+      "topic": "polska-swiat",
+      "title": "Research data",
+      "path": "research/polska-swiat/data/2027-01-02-1559-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/data/2027-01-02-1559-research.json",
+      "sizeBytes": 24765,
+      "date": "2027-01-02",
+      "time": "15:59"
+    },
+    {
+      "id": "research/polska-swiat/pdfs/2027-01-02-1559-polska-swiat.pdf",
+      "type": "pdf",
+      "topic": "polska-swiat",
+      "title": "2027-01-02-1559-polska-swiat.pdf",
+      "path": "research/polska-swiat/pdfs/2027-01-02-1559-polska-swiat.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/pdfs/2027-01-02-1559-polska-swiat.pdf",
+      "sizeBytes": 97979,
+      "date": "2027-01-02",
+      "time": "15:59"
     },
     {
       "id": "research/tech-news/runs/2026-12-31-0800.md",
@@ -35300,7 +35333,7 @@
       "title": "Topic Index: polska-swiat",
       "path": "research/polska-swiat/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/index.md",
-      "sizeBytes": 84288
+      "sizeBytes": 84820
     },
     {
       "id": "research/polska-swiat/backlog.md",
@@ -35309,7 +35342,7 @@
       "title": "Topic Backlog: polska-swiat",
       "path": "research/polska-swiat/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/backlog.md",
-      "sizeBytes": 125362
+      "sizeBytes": 126055
     },
     {
       "id": "research/llm-ai-jobs-wroclaw/topic.md",

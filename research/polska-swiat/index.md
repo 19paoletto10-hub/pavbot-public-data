@@ -1,6 +1,14 @@
 # Topic Index: polska-swiat
 Last updated: 2026-11-10
 
+## Update 2027-01-02 15:59
+
+USA i Izrael wznowiły uderzenia na Iran, Iran odpowiedział atakami w regionie, a noworoczny rozejm Rosja–Ukraina wygasł po wzajemnych zarzutach. W Wielkiej Brytanii od 1 stycznia działa kroczący zakaz sprzedaży tytoniu rocznikom urodzonym od 2009 r.; w USA weszły w życie nowe ograniczenia eksportu chipów AI do Chin.
+
+Raport: [2027-01-02-1559](runs/2027-01-02-1559.md)
+JSON: [2027-01-02-1559](data/2027-01-02-1559-research.json)
+PDF: [2027-01-02-1559](pdfs/2027-01-02-1559-polska-swiat.pdf)
+
 ## Update 2026-11-10
 
 Abu Dhabi Talks (10–11 XI) — trilateralna sesja USA-Rosja-Ukraina z przedstawicielami obu stron; Kreml "pewną elastyczność" w sprawie Donbasu; Europa przygotowywuje niezależny traktat pokojowy. Front: ap upadku Siewierodoniecka, Rosja koncentruje się na Kramatorsku (56 ofiar); Ukraina ataki dronowe na rafinerie w Petersburgu. Sejm nr 68: przyjęto ustaw o podatku dochodowym, Karcie Nauczyciela i uniwersytetach; odwołano nową skalę podatkową dla wyższych zarobków. Sikorski: Ukraina "ma przewagę" + planowane wsparcie finansowe (8 mln zł na generatory). Polska buduje bazę logistyczną w Rzeszowie jako hub dla sił europejskich na Ukrainie.

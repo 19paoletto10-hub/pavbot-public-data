@@ -1,5 +1,12 @@
 # Topic Backlog: polska-swiat
 
+## 2027-01-02 follow-up
+
+| Priority | Item | Reason | Next Step | Status |
+| --- | --- | --- | --- | --- |
+| High | Verify Iran escalation and Gulf shipping impact | USA and Israel resumed strikes, while Iran threatened regional military and tanker targets | Check CENTCOM, Israeli military, Iranian statements and UKMTO for confirmed damage, casualties and any navigation restrictions by 2027-01-03 | Open |
+| High | Verify implementation of new U.S. chip export law | The statute is effective, but BIS rules and China's response will determine its practical reach | Check BIS, Commerce Department and China's commerce ministry for licensing rules and countermeasures by 2027-01-04 | Open |
+
 ## 2026-11-10 follow-up
 
 | Priority | Item | Reason | Next Step | Status |
