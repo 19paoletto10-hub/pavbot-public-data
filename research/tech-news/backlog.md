@@ -1,5 +1,11 @@
 # Topic Backlog: tech-news
 
+## Added 2027-01-02
+
+- [ ] Sprawdzić po 2027-01-29, jakie obowiązki i sankcje pozostały w finalnym tekście chińskiej ustawy o AI po konsultacjach.
+- [ ] Do 2027-01-09 ustalić, czy ProjectDiscovery opublikowało pełną listę dotkniętych workflow i czy użytkownicy zgłosili nadużycie ujawnionych sekretów.
+- [ ] Do 2027-01-09 sprawdzić, czy Rocket.Chat podał skalę wykorzystania CVE-2026-162163 oraz dodatkowe wskaźniki kompromitacji instalacji.
+
 ## Added 2026-11-10
 
 - [ ] Śledzić IPO Anthropic — live stream z Amodei i Jamie Dimon, oczekiwana wycena ~70 mld USD (Q4 2026).
