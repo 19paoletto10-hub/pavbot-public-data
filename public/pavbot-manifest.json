@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2027-01-02T15:20:15.029962+00:00",
+  "generatedAt": "2027-01-02T15:41:11.516549+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -18,13 +18,26 @@
       "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/YYYY-MM-DD-HHMM-mobile-brief.pdf"
     },
     {
+      "id": "pavbot-aktualne-wydarzenia-mobile-19-33",
+      "name": "Pavbot Aktualne Wydarzenia Mobile 19:33",
+      "enabled": true,
+      "kind": "researchAudio",
+      "topic": "aktualne-wydarzenia-mobile",
+      "topicPath": "research/aktualne-wydarzenia-mobile",
+      "cadence": "daily at 19:33 local time",
+      "sourcePath": "docs/how-to-use.md",
+      "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
+      "output": "research/aktualne-wydarzenia-mobile/pdfs/YYYY-MM-DD-HHMM-mobile-brief.pdf",
+      "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/aktualne-wydarzenia-mobile/pdfs/YYYY-MM-DD-HHMM-mobile-brief.pdf"
+    },
+    {
       "id": "pavbot-llm-ai-jobs-wroclaw-research",
       "name": "Pavbot LLM/AI Jobs Wrocław Research",
       "enabled": true,
       "kind": "research",
       "topic": "llm-ai-jobs-wroclaw",
       "topicPath": "research/llm-ai-jobs-wroclaw",
-      "cadence": "twice daily; repository reports use `YYYY-MM-DD-HHMM` filenames",
+      "cadence": "daily at 03:40 local time; repository reports use `YYYY-MM-DD-HHMM` filenames",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
       "output": "research/llm-ai-jobs-wroclaw/runs/YYYY-MM-DD-HHMM.md",
@@ -44,13 +57,13 @@
       "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/YYYY-MM-DD/podcast.mp3"
     },
     {
-      "id": "pavbot-polska-wiat-research-08-30",
-      "name": "Pavbot Polska Świat Research 08:30",
+      "id": "pavbot-polska-wiat-research-19-33",
+      "name": "Pavbot Polska Świat Research 19:33",
       "enabled": true,
       "kind": "research",
       "topic": "polska-swiat",
       "topicPath": "research/polska-swiat",
-      "cadence": "daily at 08:30 local time",
+      "cadence": "daily at 19:33 local time",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md"
     },
@@ -61,11 +74,24 @@
       "kind": "automation",
       "topic": "puls-dnia-news",
       "topicPath": "research/puls-dnia-news",
-      "cadence": "06:00, 09:00, 12:00, 15:00, 18:00 and 21:00 Europe/Warsaw",
+      "cadence": "06:00, 12:00 and 18:00 Europe/Warsaw",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
       "output": "research/puls-dnia-news/data/YYYY-MM-DD-HHMM-pulse-news.json",
       "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/puls-dnia-news/data/YYYY-MM-DD-HHMM-pulse-news.json"
+    },
+    {
+      "id": "pavbot-reddit-safari-humor-radar",
+      "name": "Pavbot Reddit Safari Humor Radar",
+      "enabled": true,
+      "kind": "automation",
+      "topic": "reddit-radar",
+      "topicPath": "research/reddit-radar",
+      "cadence": "00:06, 06:06, 12:06 and 18:06 Europe/Warsaw",
+      "sourcePath": "docs/how-to-use.md",
+      "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md",
+      "output": "research/reddit-radar/data/YYYY-MM-DD-HHMM-reddit-radar.json",
+      "outputUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/reddit-radar/data/YYYY-MM-DD-HHMM-reddit-radar.json"
     },
     {
       "id": "pavbot-tech-podcast-09-00",
@@ -82,12 +108,23 @@
     },
     {
       "id": "codex-agent-automation-daily-research",
-      "name": "Pavbot Tech Research 08:00",
+      "name": "Pavbot Tech Research 07:57",
       "enabled": true,
       "kind": "research",
       "topic": "tech-news",
       "topicPath": "research/tech-news",
-      "cadence": "daily at 08:00 local time",
+      "cadence": "daily at 07:57 local time",
+      "sourcePath": "docs/how-to-use.md",
+      "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md"
+    },
+    {
+      "id": "pavbot-tech-research-19-33",
+      "name": "Pavbot Tech Research 19:33",
+      "enabled": true,
+      "kind": "research",
+      "topic": "tech-news",
+      "topicPath": "research/tech-news",
+      "cadence": "daily at 19:33 local time",
       "sourcePath": "docs/how-to-use.md",
       "sourceUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/docs/how-to-use.md"
     }
@@ -254,6 +291,66 @@
       "sizeBytes": 24765,
       "date": "2027-01-02",
       "time": "15:59"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2027-01-02/sources.md",
+      "type": "podcastSources",
+      "topic": "polska-swiat",
+      "title": "Źródła — Polska i świat, 2 stycznia 2027",
+      "path": "research/polska-swiat/podcasts/2027-01-02/sources.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2027-01-02/sources.md",
+      "sizeBytes": 4067,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2027-01-02/script.md",
+      "type": "podcastScript",
+      "topic": "polska-swiat",
+      "title": "Polska i świat. Sobota, 2 stycznia 2027 roku",
+      "path": "research/polska-swiat/podcasts/2027-01-02/script.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2027-01-02/script.md",
+      "sizeBytes": 9280,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2027-01-02/render.json",
+      "type": "podcastRender",
+      "topic": "polska-swiat",
+      "title": "render.json",
+      "path": "research/polska-swiat/podcasts/2027-01-02/render.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2027-01-02/render.json",
+      "sizeBytes": 371,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2027-01-02/draft.md",
+      "type": "podcastDraft",
+      "topic": "polska-swiat",
+      "title": "Polska i świat — 2 stycznia 2027",
+      "path": "research/polska-swiat/podcasts/2027-01-02/draft.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2027-01-02/draft.md",
+      "sizeBytes": 640,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2027-01-02/brief.pdf",
+      "type": "podcastBriefPdf",
+      "topic": "polska-swiat",
+      "title": "Podcast brief PDF",
+      "path": "research/polska-swiat/podcasts/2027-01-02/brief.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2027-01-02/brief.pdf",
+      "sizeBytes": 76931,
+      "date": "2027-01-02"
+    },
+    {
+      "id": "research/polska-swiat/podcasts/2027-01-02/podcast.mp3",
+      "type": "podcastAudio",
+      "topic": "polska-swiat",
+      "title": "Podcast audio",
+      "path": "research/polska-swiat/podcasts/2027-01-02/podcast.mp3",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/polska-swiat/podcasts/2027-01-02/podcast.mp3",
+      "sizeBytes": 7675820,
+      "date": "2027-01-02"
     },
     {
       "id": "research/polska-swiat/pdfs/2027-01-02-1559-polska-swiat.pdf",
