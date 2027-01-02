@@ -922,3 +922,4 @@ transparentność środowiskową AI.
 - [2026-06-19](runs/2026-06-19.md)
 - [2026-06-18](runs/2026-06-18.md)
 - [2026-06-17](runs/2026-06-17.md)
+- [2027-01-02 19:37 — Anthropic/Sift, exploit kit d0wnp0ur, ustawy AI Nowego Jorku i Illinois, River-1-Base](runs/2027-01-02-1937.md)

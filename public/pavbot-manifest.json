@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Pavbot Automation Manifest",
-  "generatedAt": "2027-01-02T18:38:58.577542+00:00",
+  "generatedAt": "2027-01-02T18:46:52.069366+00:00",
   "rawBaseUrl": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/",
   "automations": [
     {
@@ -145,6 +145,17 @@
   ],
   "artifacts": [
     {
+      "id": "research/tech-news/runs/2027-01-02-1937.md",
+      "type": "run",
+      "topic": "tech-news",
+      "title": "Tech: prywatność, telefony i nowe reguły dla AI",
+      "path": "research/tech-news/runs/2027-01-02-1937.md",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/runs/2027-01-02-1937.md",
+      "sizeBytes": 25935,
+      "date": "2027-01-02",
+      "time": "19:37"
+    },
+    {
       "id": "research/tech-news/runs/2027-01-02-1600.md",
       "type": "run",
       "topic": "tech-news",
@@ -167,6 +178,17 @@
       "time": "15:59"
     },
     {
+      "id": "research/tech-news/data/2027-01-02-1937-research.json",
+      "type": "researchData",
+      "topic": "tech-news",
+      "title": "Research data",
+      "path": "research/tech-news/data/2027-01-02-1937-research.json",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/data/2027-01-02-1937-research.json",
+      "sizeBytes": 29005,
+      "date": "2027-01-02",
+      "time": "19:37"
+    },
+    {
       "id": "research/tech-news/data/2027-01-02-1600-research.json",
       "type": "researchData",
       "topic": "tech-news",
@@ -187,6 +209,17 @@
       "sizeBytes": 17355,
       "date": "2027-01-02",
       "time": "15:59"
+    },
+    {
+      "id": "research/tech-news/pdfs/2027-01-02-1937-tech-news.pdf",
+      "type": "pdf",
+      "topic": "tech-news",
+      "title": "2027-01-02-1937-tech-news.pdf",
+      "path": "research/tech-news/pdfs/2027-01-02-1937-tech-news.pdf",
+      "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/pdfs/2027-01-02-1937-tech-news.pdf",
+      "sizeBytes": 94488,
+      "date": "2027-01-02",
+      "time": "19:37"
     },
     {
       "id": "research/tech-news/pdfs/2027-01-02-1600-tech-news.pdf",
@@ -35369,7 +35402,7 @@
       "title": "Topic Index: tech-news",
       "path": "research/tech-news/index.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/index.md",
-      "sizeBytes": 103825
+      "sizeBytes": 103961
     },
     {
       "id": "research/tech-news/backlog.md",
@@ -35378,7 +35411,7 @@
       "title": "Topic Backlog: tech-news",
       "path": "research/tech-news/backlog.md",
       "url": "https://raw.githubusercontent.com/19paoletto10-hub/pavbot-public-data/main/research/tech-news/backlog.md",
-      "sizeBytes": 107172
+      "sizeBytes": 107320
     },
     {
       "id": "research/reddit-radar/topic.md",

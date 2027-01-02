@@ -591,3 +591,4 @@
 | High | Verify Gemini incident scope | Alphabet nie podał ilości ani rodzaju skopiowanego kodu z testowego środowiska | Sprawdzić aktualizację SEC lub komunikat Google do 2027-01-15 | Open |
 | High | Track China AI Law draft | Pierwsze czytanie 81-artykułowego projektu rozpoczyna proces kompleksowej regulacji AI | Pobrać pełny tekst po publikacji i porównać zakres odpowiedzialności dostawców | Open |
 | High | Test Gemini cryptanalysis safeguards | Google ogłosił rollout bez wskaźnika odmów i niezależnego benchmarku | Monitorować zakres API, testy zewnętrzne i wpływ na defensywne badania | Open |
+- [2027-01-02] Sprawdzić wytyczne wdrożeniowe RAISE Act i Illinois AISMA po pierwszych rejestracjach oraz formularzach raportowych do 2027-01-15.
