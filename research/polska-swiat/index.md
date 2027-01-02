@@ -1254,4 +1254,5 @@ konfliktowaniu Polaków i Ukraińców.
 - 18 października 2026 Polska prowadziła prewencyjne działania lotnictwa w związku z rosyjskim atakiem na Ukrainę; czasowo ograniczono operacje na lotniskach w Lublinie i Rzeszowie, bez potwierdzonego w dostępnych komunikatach nowego naruszenia polskiej przestrzeni powietrznej.
 - Skala ukraińskiego ataku dronowego na Rosję i pożary infrastruktury naftowej w rejonie Petersburga zwiększają ryzyko dalszej eskalacji uderzeń w zaplecze energetyczne.
 - Według strony ukraińskiej USA wznowiły przekazywanie danych wywiadowczych; informację traktować jako wymagającą potwierdzenia i monitorować jej trwałość.
+- 2027-01-02 19:31: wznowienie operacji USA–Izrael przeciw Iranowi, litewski wyciek danych 2,9 mln użytkowników e-rządu, limity cen paliw na 1–4 stycznia oraz chiński projekt ustawy o AI.
 

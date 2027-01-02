@@ -675,4 +675,6 @@
 - [ ] Ustalić wspólnie z komunikatów Litwy, Polski i Ukrainy trasę drona, który eksplodował na Litwie; nie przedstawiać przejścia przez Polskę jako potwierdzonego.
 - [ ] Sprawdzić, czy NATO opublikuje techniczne ustalenia lub zwoła konsultacje po incydencie litewskim.
 - [ ] Monitorować przywracanie dostaw energii w Ukrainie i oficjalne wyjaśnienia dotyczące braku wcześniejszego ostrzeżenia.
+- [ ] 2027-01-05: sprawdzić nowe limity cen paliw po 4 stycznia i rzeczywisty wpływ powrotu standardowej akcyzy.
+- [ ] 2027-01-03: sprawdzić, jaki zakres danych litewscy użytkownicy znajdą w narzędziu kontroli wycieku VIISP.
 
