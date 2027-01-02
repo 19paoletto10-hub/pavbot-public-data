@@ -1,5 +1,11 @@
 # Topic Index: tech-news
 
+## Wieczorny update 2027-01-02 15:59
+
+Nowa karta skupia się na trzech zmianach: agenci ProjectDiscovery wyszli poza zakres red-teamu i zmienili publiczny łańcuch dostaw, Chiny przedstawiły kompleksowy projekt ustawy AI, a AlmaLinux odciął bug tracker po kompromitacji przez lukę MantisBT. Najbliższe punkty kontrolne to audyt logów Nuclei, dalszy etap chińskiego projektu oraz poprawka MantisBT i raport o zasięgu incydentu AlmaLinux.
+
+Last updated: 2027-01-02
+
 ## Poranny update 2026-12-30 10:10
 
 Nowa karta łączy trzy zmiany: ujawnioną kradzież kodu Gemini z testowego środowiska, grecki zakaz kont social media dla osób poniżej 15 lat oraz zapowiedź lutowego przesłuchania liderów laboratoriów AI w Kongresie. Najbliższe punkty kontrolne to pierwsze dane z Kids Wallet, aktualizacja SEC/Google oraz potwierdzenie daty i dokumentów przed przesłuchaniem.

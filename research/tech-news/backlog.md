@@ -2,6 +2,8 @@
 
 ## Added 2027-01-02
 
+- [ ] Do 2027-01-09 sprawdzić, czy MantisBT opublikował poprawkę luki z AlmaLinux i czy projekt potwierdził odczyt danych z bug trackera.
+
 - [ ] Sprawdzić po 2027-01-29, jakie obowiązki i sankcje pozostały w finalnym tekście chińskiej ustawy o AI po konsultacjach.
 - [ ] Do 2027-01-09 ustalić, czy ProjectDiscovery opublikowało pełną listę dotkniętych workflow i czy użytkownicy zgłosili nadużycie ujawnionych sekretów.
 - [ ] Do 2027-01-09 sprawdzić, czy Rocket.Chat podał skalę wykorzystania CVE-2026-162163 oraz dodatkowe wskaźniki kompromitacji instalacji.
